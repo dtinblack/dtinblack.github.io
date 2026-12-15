@@ -1,18 +1,19 @@
 # Ignore the following folders
 
 _site/
+_drafts
+
 .DS_Store
 *.DS_Store
-_drafts
-.sass-cache
-Gemfile.lock
-node_modules
-.jekyll-cache
-/vendor
-package.json
-package-lock.json
-Gruntfile.js
 
+.sass-cache
+
+Gemfile.lock
+
+.jekyll-cache
+.jekyll-metadata
+
+/vendor
 
 # new space for other items
 >>>>>>> f6eed14e6154664a4feaf31503444974108894b2
