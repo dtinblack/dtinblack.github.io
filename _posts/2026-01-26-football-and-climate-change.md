@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Football and Climate Change
-description: "The connection between climate change and football."
-modified: 2026-01-26
-tags: [Football, Climate Change]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/football-and-climate-change.jpg
-  credit: Truong Trinh
-  creditlink: https://www.facebook.com/photo/?fbid=25681580528154486&set=gm.3685737735025706&idorvanity=2718187445114078
+date: 2026-01-26
+categories:
+  - Nature & Environment
+tags:
+  - football
+  - climate-change
+  - evidence
+image: /assets/images/football-and-climate-change.jpg
+image_artist: Truong Trinh
+image_source: https://www.facebook.com/photo/?fbid=25681580528154486&set=gm.3685737735025706&idorvanity=2718187445114078
 ---
-
 What is the connection between climate change and football? Apart from the fans standing in the driving rain and supporting their team, there is very little. But dig a bit deeper and you will find an interesting comparison.
 
 Imagine it is the start of a new football season and you are beginning to think about how well your team will perform. Will they win the league? To assess their chances, you will take into account a wide range of factors: buying and selling players over the summer, strengths of the coach and background staff, size and quality of the squad, strengths and weaknesses of the other teams in the league, and so on. With all these factors bubbling in your head, mixed with gut feeling, you come up with a 50% chance of them winning the league. After about 10 games your team is 2nd in the league with 8 wins, 1 draw, and 1 loss. At this point you ask yourself a few questions: How likely is this table position if your team is really a title contender? How likely is your team not a title contender? Based on your answers, you revise your estimates to a 75% chance of winning the league. Of course table position isn't enough because the first 10 games may have been against weaker teams; therefore, it is weak evidence that your team will win the league. At midseason your team has dropped to 5th position and injuries are piling up; therefore, your estimate may fall back to, say, 50%. As the season progresses, you are gathering more information and update your beliefs about the success of your team.

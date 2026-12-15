@@ -1,11 +1,13 @@
 ---
 layout: post
 title: Job Description For A Mathematician
-description: "A career in mathematics ?"
-modified: 2017-04-26
-tags: [mathematics, job description]
+date: 2017-04-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - problem-solving
 ---
-
 <p>
 You will be joining a highly dynamic profession with a track record of success that stretches over 4000 years. Mathematicians continue to make major contributions to the development of civilisation, and remain at the centre of creating solutions that affect many aspects of people's lives.
 </p>

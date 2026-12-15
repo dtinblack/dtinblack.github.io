@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Should The Buck Stop With The Producer?
-description: "Producers taking more responsibility for the impact of their products."
-modified: 2021-06-26
-tags: [Royal Dutch Shell, Shell, Nestle, Climate Crisis]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/producer-responsibilities.jpg
-  credit: Corporate Finance Institute
-  creditlink: https://corporatefinanceinstitute.com/resources/knowledge/other/social-justice/
+date: 2021-06-26
+categories:
+  - Society & Politics
+tags:
+  - business
+  - decision-making
+  - environment
+  - politics
+image: /assets/images/producer-responsibilities.jpg
+image_artist: Corporate Finance Institute
+image_source: https://corporatefinanceinstitute.com/resources/knowledge/other/social-justice/
 ---
-
 When the news that a [Dutch Court](https://www.whitecase.com/publications/alert/milieudefensie-et-al-v-shell-climate-change-claimants-prevail-again-dutch-court) ordered the global energy company Royal Dutch Shell ( RDS ) to reduce its CO<sub>2</sub> emissions I was intrigued,  how did they lose this case and are there any consequences for other companies or even industries?
 
 In May 2021, the Hague District Court in the Netherlands ordered RDS to reduce its group-wide CO<sub>2</sub> emissions by 45% compared to 2019 levels, by the end of 2030. The class action was brought to court by a group of [NGO](https://en.wikipedia.org/wiki/Non-governmental_organization)s and it is the first case where the resulting win has forced a multinational to meet its obligations in managing the [Climate Crisis](https://en.wikipedia.org/wiki/Climate_crisis). This is not the only one. An Australian Court ruled that [the country's environment minister](https://www.reuters.com/world/asia-pacific/australian-court-says-mine-approvals-must-consider-climate-harm-2021-05-27/) has an obligation to children to consider the harm caused by climate change as part of their decision-making in approving the expansion of a new coal mine. In France a coalition of NGOs and local authorities took oil firm [Total](https://www.forbes.com/sites/davidrvetter/2020/01/30/this-french-lawsuit-is-making-oil-companies-nervous/?sh=2d822d0b2fc6) to court for alleged climate inaction. Pressure is building up. If the law is in place, then it is being applied to force companies to meet their obligations to significantly reduce their CO<sub>2</sub> emissions.  

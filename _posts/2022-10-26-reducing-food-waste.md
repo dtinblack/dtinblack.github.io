@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Saving Perishable Food
-description: "An idea for using perishable food which is at its use by date."
-modified: 2022-10-26
-tags: [Food Waste, Food Banks, Community Kitchens, Supermarkets]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/reducing-food-waste.jpg
-  credit: Wilhelmina Barnes Graham
-  creditlink: https://www.invaluable.com/auction-lot/wilhelmina-barnes-graham-cbe-british-1912-2004-su-128-c-c4244459c1
+date: 2022-10-26
+categories:
+  - Nature & Environment
+tags:
+  - food
+  - community
+  - innovation
+image: /assets/images/reducing-food-waste.jpg
+image_artist: Wilhelmina Barnes Graham
+image_source: https://www.invaluable.com/auction-lot/wilhelmina-barnes-graham-cbe-british-1912-2004-su-128-c-c4244459c1
 ---
-
 When we have milk close to its use by date it's used to bake a milk loaf. Slices of the delicious bread are quickly eaten. When I was kneading the dough for my recent loaf an idea struck me about reducing [food waste](https://www.businesswaste.co.uk/food-waste-2022-the-facts/).  
 
 The idea, which was more of a question was, could perishable food that had reached its use by date be baked or cooked into food that can be used to feed a hard pressed community? But with all ideas that seem to pop into my head it needed to be more focused.  

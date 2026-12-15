@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Can AI Learn From The Moon?
-description: "The balance between people and technology."
-modified: 2019-02-26
-tags: [Apollo 11, Neil Armstrong, Margaret Hamilton, Artificial Technology]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/lesson-from-the-moon.jpg
-  credit: Universe Today
-  creditlink: https://www.universetoday.com/13562/how-long-does-it-take-to-get-to-the-moon/
+date: 2019-02-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - computing
+  - learning
+  - mathematics
+image: /assets/images/lesson-from-the-moon.jpg
+image_artist: Universe Today
+image_source: https://www.universetoday.com/13562/how-long-does-it-take-to-get-to-the-moon/
 ---
-
 The Apollo 11 moon landing remains one of the greatest achievements in human endeavour and demonstrated what can be achieved through the combination of technology and people. But are there there any lessons for today's emerging technology that can be taken from a decades old project?
 
 I remember watching the Apollo 11 moon landing in 1969 on a black and white television and picking up on the excitement of the announcers reporting on every stage of the moon landing. Even today the whistle-beep sound punctuating communication  between the astronauts and Huston brings back memories. Since then I have always been fascinated by the technology that carried three people: Neil Armstrong, Michael Collins and Edwin "Buzz" Aldrin, in something that seemed no bigger than a large skip over 235,000 miles, land them on the moon and then bring them safely back.

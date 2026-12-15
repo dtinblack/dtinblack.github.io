@@ -1,16 +1,15 @@
 ---
 layout: post
 title: The Shipping Forecast
-description: "The enduring power of the Shipping Forecast."
-modified: 2018-08-26
-tags: [BBC, Shipping Forecast, Seamus Heaney]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/shipping-forecast.jpg
-  credit: MashupZone
-  creditlink: https://www.youtube.com/watch?v=dBJM5yV7T-M
+date: 2018-08-26
+categories:
+  - People & Learning
+tags:
+  - learning
+image: /assets/images/shipping-forecast.jpg
+image_artist: MashupZone
+image_source: https://www.youtube.com/watch?v=dBJM5yV7T-M
 ---
-
 The [Shipping Forecast](https://www.bbc.co.uk/programmes/b006qfvv) with its steady and clear voice takes our imagination out to a ship that is clinging onto a cold grey sea.
 
 <div class="quotewrapper">

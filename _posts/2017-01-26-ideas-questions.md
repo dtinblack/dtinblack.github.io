@@ -1,11 +1,13 @@
 ---
 layout: post
 title: Ideas Into Products - A Few Questions
-description: "Questions to help develop an idea into a business opportunity."
-modified: 2016-12-26
-tags: [ideas, products]
+date: 2017-01-26
+categories:
+  - Business & Innovation
+tags:
+  - innovation
+  - business
 ---
-
 There is always a point during the discussion of an idea for a new product, or service, when the killer question comes up: "But will it make any money ?" Stumble at this point and an onslaught of questions will follow: "Who is gong to buy it ?", "Why will they buy it ?", and so on until the idea is riddled and gasping. So what can be done ? - Preparation !
 
 Over years of facing a barrage of questions about ideas for new products I have gathered the following series of questions that have helped me to prepare for those tricky moments:

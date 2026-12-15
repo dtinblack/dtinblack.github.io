@@ -1,17 +1,18 @@
 ---
 layout: post
 title: Counting on A&E
-description: "Application of Little's Law to complexity of queuing in A&E."
-modified: 2018-03-26
-tags: [A&E, Little's Law, Emergency Department]
-image:
-  feature: features/mathematics-of-A&E.jpg
-  credit: The Telegraph
-  creditlink: https://www.telegraph.co.uk/news/health/news/9871612/AandE-departments-so-short-staffed-four-in-10-doctors-are-locums-warns-report.html
-  background: backgrounds/general-background.jpg
+date: 2018-06-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - mathematics
+  - business
+image: /assets/images/mathematics-of-A&E.jpg
+image_artist: The Telegraph
+image_source: https://www.telegraph.co.uk/news/health/news/9871612/AandE-departments-so-short-staffed-four-in-10-doctors-are-locums-warns-report.html
 mathjax: true
 ---
-
 The closest I have got to experiencing the demands on Accident and Emergency (A&E) is watching the TV series <a href="https://en.wikipedia.org/wiki/M*A*S*H_(TV_series))">MASH</a>, but recently I was right in the middle of it!
 
 Waiting for attention I was interested in the way that the staff were managing the wide range of medical problems that were rolling through the door. There were:

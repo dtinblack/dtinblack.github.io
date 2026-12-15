@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Where Is Farming's Voice?
-description: "Farming needs a stronger voice to guarantee our future."
-modified: 2023-09-26
-tags: [Farming, Food Systems]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/where-is-farmings-voice.jpg
-  credit: one2create
-  creditlink: https://www.one2create.co.uk/blog/advanced-social-media-24th-november-2020-time-0930-1230/
+date: 2023-09-26
+categories:
+  - Nature & Environment
+tags:
+  - farming
+  - politics
+  - food
+  - communication
+image: /assets/images/where-is-farmings-voice.jpg
+image_artist: one2create
+image_source: https://www.one2create.co.uk/blog/advanced-social-media-24th-november-2020-time-0930-1230/
 ---
-
 Farming's voice is struggling to find a clear message about the problems it is facing. Their voice is lost in a noisy media and is not attracting any serious public attention. The greatest challenge for farming over the next few decades will be to get their voice heard.
 
 Farming's voice tries to squeeze through the different types of media. At the local level it takes the form of articles in magazines and newspapers. But they come across as either a series of grumblings about farming life, promoting local farm shops, which for many people facing the current living crisis is impossible, or lecturing along the lines of 'without farmers producing food where would you be?'  On social media, TikTokers are posting cute images of animals and misty mornings across the fields, or reminiscing about the 'good old days' which based on my experience were rarely good! Then there are those with a large media presence such as Jeremy Clarkson who with his [Didley Squat farm](https://en.wikipedia.org/wiki/Clarkson%27s_Farm) has shown the battle that farmers have with bureaucracy but I doubt whether his efforts will sweep any of it away. Amongst the major broadcasters, there is a muddle of voices.  [BBC’s Radio 4 Farming Today](https://www.bbc.co.uk/programmes/b006qj8q/episodes/player) has very little good news which confirms the view that there is never a happy farmer, and [Countryfile](https://www.bbc.co.uk/programmes/b006t0bv), which gives a chocolate box presentation of farming.  All of these voices fail to show that farming is struggling to overthrow images of its past  whilst being slowly crushed between the supermarkets and the heavy handed bureaucracy of the government.

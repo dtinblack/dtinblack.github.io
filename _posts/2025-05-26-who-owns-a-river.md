@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Who Owns A River?
-description: "Landowners and their responsibility for river health"
-modified: 2016-11-26
-tags: [tag 1, tag 2]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/who-owns-a-river.jpg
-  credit: Kellie Congues
-  creditlink: https://indigenousartcode.org/member/kellie-congues-iartc00008194
+date: 2025-05-26
+categories:
+  - Nature & Environment
+tags:
+  - rivers
+  - accountability
+  - biodiversity
+  - health
+image: /assets/images/who-owns-a-river.jpg
+image_artist: Kellie Congues
+image_source: https://indigenousartcode.org/member/kellie-congues-iartc00008194
 ---
-
 I came across the word 'riparian' when trying to answer a question about river ownership.  I thought I had stumbled across a word used in the film [Jurasic Park](https://en.wikipedia.org/wiki/Jurassic_Park_(film)). But the word describes an important role in managing the health of a river.
 
 As an angler, I have often been made aware of who owns a river through the many signs saying 'no fishing allowed'. Also, shouts from annoyed landowners when I have transgressed onto their river bank. Even worse is when they run across fields to shout warnings about crossing an imaginary boundary in the middle of a river. However, the matter is clear. The water in the river is not owned, it is a public resource. Parts of a river such as the riverbed and banks are owned, and the owners can have rights to use the water such as abstraction. These rights are regulated by public agencies e.g. the Environment Agency in England. The word riparian describes the land along a river bank and can cover surrounding wetlands and lakes. The term 'riparian ownership' identifies the owner of the land.

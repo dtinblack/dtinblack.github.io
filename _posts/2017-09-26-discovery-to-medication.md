@@ -1,11 +1,13 @@
 ---
 layout: post
 title: But Where Is The Medicine ?
-description: "Seperating the hype from reality about the development of new medication"
-modified: 2017-09-26
-tags: [science, aspirin, drugs, technology, Intellectual Property, Personalised Medicine, Genome]
+date: 2017-09-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - science
 ---
-
 <p>Headlines regularly announce the latest scientific breakthroughs which promise radical improvements in the fight against illness.</p>
 
 They are eye catching: <b>[DEMENTIA BUSTER New wonder drug hailed as a ‘game changer’ in battle against Alzheimer’s](https://www.thesun.co.uk/news/1706085/new-alzheimers-disease-drug-hailed-as-a-game-changer-in-battle-against-illness/)</b>, or

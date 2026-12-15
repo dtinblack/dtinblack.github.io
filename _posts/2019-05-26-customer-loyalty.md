@@ -1,16 +1,16 @@
 ---
 layout: post
 title: The Price of Customer Loyalty
-description: "My experience of customer loyalty schemes."
-modified: 2019-05-26
-tags: [Loyalty Schemes, CO-OP]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/customer-loyalty.jpg
-  credit: CONVERSATION AGENT
-  creditlink: https://www.conversationagent.com/2011/05/parity-brand-and-customer-programs.html
+date: 2019-05-26
+categories:
+  - Business & Innovation
+tags:
+  - business
+  - environment
+image: /assets/images/customer-loyalty.jpg
+image_artist: CONVERSATION AGENT
+image_source: https://www.conversationagent.com/2011/05/parity-brand-and-customer-programs.html
 ---
-
 Approaching the counter I unlocked my smart phone and pressed on the icon for the loyalty app. Then it all went wrong!
 
 I had meticulously planned my journeys so that I arrived on the forecourt of a well know company to earn some loyalty points. Filling up the fuel tank I started to wonder what the loyalty points would earn me: hopefully money off my next fill and not a packet of crisps and coke that were on the adverts by the pump.

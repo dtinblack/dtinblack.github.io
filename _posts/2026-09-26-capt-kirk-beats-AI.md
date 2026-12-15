@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Captain Kirk Beats AI!
-description: "Consequences of AI being hacked."
-modified: 2026-09-26
-tags: [AI, Startrek]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/capt-kirk-beats-ai.jpg
-  credit: ChatGPT
-  creditlink: https://chatgpt.com/
+date: 2026-09-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - learning
+  - evidence
+image: /assets/images/capt-kirk-beats-ai.jpg
+image_artist: ChatGPT
+image_source: https://chatgpt.com/
 ---
-
 Many years ago I wrote a post about a scene in [*Star Trek II: The Wrath of Khan*](https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan) in which Captain Kirk is confronted with a training simulator designed to test his ability to survive a battle against the Klingons.
 
 He was the only person in the history of Starfleet Academy to beat it. As the film progresses, we discover how. Kirk had not simply outmanoeuvred the simulator. He had reprogrammed it.

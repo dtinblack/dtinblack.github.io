@@ -1,16 +1,16 @@
 ---
 layout: post
 title: The Maths Punchline
-description: "TBD"
-modified: 2022-06-26
-tags: [Maths, BBC, Probability]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-maths-punchline.jpg
-  credit: Yuni Lee
-  creditlink: https://www.artsy.net/artwork/yuni-lee-probability-current
+date: 2022-06-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - risk
+image: /assets/images/the-maths-punchline.jpg
+image_artist: Yuni Lee
+image_source: https://www.artsy.net/artwork/yuni-lee-probability-current
 ---
-
 Maths is the last thing you would expect to find in the middle of a popular TV programme. But during an episode of a BBC show there it was hiding behind the jokes.
 
 [Would I lie To You](https://www.bbc.co.uk/programmes/b007r3n8) is a comedy panel show that was first broadcast in 2007. It consists of two teams of three people that are captained by well known comedians. A team gains a point for correctly guessing whether a statement from the opposing team is true or not, but if they guess incorrectly the opposing team gets the point. In one particular episode [Lee Mack](https://en.wikipedia.org/wiki/Lee_Mack), one of the captains, read out a statement about an object that he owned, his lucky dice: ”This is my lucky dice. I can always roll a six with it in three goes.” During the next five minutes he joked his way through three attempts to roll a 6. Behind the humour there was some maths at work which show some misconceptions about chance and how probability could answer a deeper question.
@@ -25,7 +25,16 @@ Behind the 'lucky dice' part of the show there is a much more interesting questi
 
 Lee's lucky dice shows how maths can be used to clarify ideas such as chance as well as ask some interesting questions. Picking up ideas from popular TV programmes, and social media, is a good way to introduce maths concepts to a wider audience. Maybe the mathematics community could adopt this approach?
 
-&nbsp;
-&nbsp;
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/qxTi0OXb3q4"
+    title="YouTube video"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
 
+<!--
 <iframe width="560" height="315" src="//www.youtube.com/embed/qxTi0OXb3q4?enablejsapi=1&origin=https://dtinblack.github.io/" frameborder="0"></iframe>
+-->

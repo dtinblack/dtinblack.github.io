@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Searching For The 'Killer App'
-description: "Killer Apps are found retrospectively."
-modified: 2024-02-26
-tags: [Computer Technology, Augmented Reality]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-killer-app.jpg
-  credit: Dave Holt
-  creditlink: https://www.saatchiart.com/art/Painting-Beyond-Logic-and-Reason/1337455/7412653/view
+date: 2024-02-26
+categories:
+  - AI & Computing
+tags:
+  - computing
+  - engineering
+  - business
+  - mathematics
+image: /assets/images/the-killer-app.jpg
+image_artist: Dave Holt
+image_source: https://www.saatchiart.com/art/Painting-Beyond-Logic-and-Reason/1337455/7412653/view
 ---
-
 Each day there seems to be the launch of a new product claiming that it will change our lives. If computer technology is involved then the sales pitch stretches reality to breaking point. Apple's latest product, [Vision Pro](https://www.apple.com/apple-vision-pro/) fits neatly into this category. But will it really change our lives?
 
 Vision Pro is the latest iteration in [Augmented Reality](https://en.wikipedia.org/wiki/Augmented_reality) ( AR ) which first saw the light of day at [Harvard in 1968](https://hbr.org/2016/10/the-mainstreaming-of-augmented-reality-a-brief-history). The product consists of a headset that shows a mix of the real world and computer generated content. We are probably familiar with some of the technology's ideas through its use on the web: superimposing different styles of spectacles onto a  face or fit a sofa, or wallpaper onto a room in our homes. It has a lot of potential applications in a broad range of industries. But I suspect the thought of walking around wearing something the size of diving face mask will put most people off.

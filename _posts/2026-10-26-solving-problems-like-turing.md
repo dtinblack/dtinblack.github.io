@@ -1,16 +1,19 @@
 ---
 layout: post
-title: Alan Turing - How to Think Like a Problem Solver
-description: “Learn how to solve problems like Alan Turing.”
-modified: 2026-10-26
-tags: [AI, Alan Turing]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/solving-problems-like-turing.jpg
-  credit: ChatGPT
-  creditlink: https://chatgpt.com/
+title: "Alan Turing - How to Think Like a Problem Solver"
+date: 2026-10-26
+categories:
+  - Mathematics
+tags:
+  - Turing
+  - innovation
+  - mathematics
+  - problem-solving
+image: /assets/images/solving-problems-like-turing.jpg
+image_alt: "ChatGPT interpretation"
+image_artist: "ChatGPT"
+image_source: "https://chatgpt.com/"
 ---
-
 In May 1926, a thirteen-year-old boy set off from Southampton on his bicycle, heading towards the rolling hills of Dorset and his new school. The General Strike had disrupted transport, so he cycled the more than sixty miles to Sherborne School. His name was Alan Turing, and his mathematical ideas would help shape the world we live in today.
 
 But what can we learn from him that might inspire us to follow his example?

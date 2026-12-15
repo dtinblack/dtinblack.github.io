@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Cooking The World Green
-description: "A cooking book that is a climate change manifesto."
-modified: 2020-06-26
-tags: [Environment, Cooking, Baking]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/manifesto-recipe-book.jpg
-  credit: CNN Health
-  creditlink: https://edition.cnn.com/2016/05/05/health/healthy-vegetable-cooking/index.html
+date: 2020-06-26
+categories:
+  - Nature & Environment
+tags:
+  - reading
+  - climate-change
+  - food
+  - politics
+image: /assets/images/manifesto-recipe-book.jpg
+image_artist: CNN Health
+image_source: https://edition.cnn.com/2016/05/05/health/healthy-vegetable-cooking/index.html
 ---
-
 Every second of the day millions of people around the world are preparing and cooking food. It is an activity that has been going on since the beginning of time. But if we are going to win the battle against [climate change](https://www.bbc.co.uk/news/science-environment-24021772) then what we eat and how we prepare it will have to change. Could a book about cooking ignite that change?
 
 Over the years have I gathered a couple of shelves of cookery books. In amongst the collection are the 'go to books' from Delia Smith, Marry Berry and Jamie Oliver which I head for when struggling to prepare an interesting meal. But these books reinforce our existing lifestyle with enticing pictures of food and text that reflect either how we live or how we would like to live. All of these books fail to make any comment about the environmental impact of the food that that is being prepared. There are a few cooking books available that claim [environmental credentials](https://theecologist.org/2011/jun/13/five-best-environmentally-friendly-cookbooks) with titles such as: [Seaweed and Eat It: A Family Foraging and Cooking Adventure](https://books.google.co.uk/books/about/Seaweed_and_Eat_It.html?id=8PMb-EeRG9QC&redir_esc=y), [The Acorn House Cookbook: Good Food from Field to Fork](https://books.google.co.uk/books?id=ooW0GQAACAAJ&dq=The+Acorn+House+Cookbook:+Good+Food+from+Field+to+Fork&hl=en&sa=X&ved=2ahUKEwjf24aK7ZTqAhXFrHEKHe3ZAyUQ6AEwAXoECAEQAg) and some by celebrities such as Hugh Fearnley Whittingstall's [River Cottage Everday](https://books.google.co.uk/books?id=5p_EDq4rWz4C&dq=River+Cottage+Everyday&hl=en&sa=X&ved=2ahUKEwiFyPbG7ZTqAhUCSxUIHeOvAPcQ6AEwAHoECAAQAg) but it is not clear whether they are selling a utopian life rather than changing what we grow and eat.

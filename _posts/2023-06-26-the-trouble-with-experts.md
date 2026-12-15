@@ -1,16 +1,16 @@
 ---
 layout: post
 title: We Need To Talk About Experts
-description: "Making expertise more accountable."
-modified: 2016-11-26
-tags: [Expertise, Economics]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-trouble-with-experts.jpg
-  credit: Koola Adams
-  creditlink: https://www.saatchiart.com/print/Painting-Perpendicular-Curve/764852/7985221/view
+date: 2023-11-26
+categories:
+  - Society & Politics
+tags:
+  - evidence
+  - politics
+image: /assets/images/the-trouble-with-experts.jpg
+image_artist: Koola Adams
+image_source: https://www.saatchiart.com/print/Painting-Perpendicular-Curve/764852/7985221/view
 ---
-
 Waking up to some expert on the radio analysing the state of the economy is never a good start to the day. They are mostly negative and don't tell me what I already could have guessed. During a recent discussion, I was reminded of a government minister's comment about experts.  
 
 In 2016 [Michael Gove](https://en.wikipedia.org/wiki/Michael_Gove), the then Justice Minister, was interviewed by [Faisal Islam](https://en.wikipedia.org/wiki/Faisal_Islam) about the case for the UK leaving the EU.  During the [interview](https://www.youtube.com/watch?v=GGgiGtJk7MA) he was misquoted as saying that the British people "have had enough of experts". The quote spread through the media like wildfire. He later clarified the quote in a follow up [interview](https://www.chathamhouse.org/2017/03/michael-gove-trouble-experts) where he said "... people have had enough of experts from organisations with acronyms that have got things so wrong in the past."  He went on to discuss how the consensus on an issue should be challenged and tested and that things should not be taken simply on trust because of someone’s position.

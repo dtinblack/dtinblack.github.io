@@ -1,16 +1,15 @@
 ---
 layout: post
 title: We Need More Passionate People
-description: "The effect passionate people can have on us."
-modified: 2018-04-26
-tags: [Passionate People, David Attenborough, Brian Cox]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/passionate-people.jpg
-  credit: Wikiart
-  creditlink: https://www.wikiart.org/en/wassily-kandinsky/composition-viii-1923
+date: 2018-04-26
+categories:
+  - People & Learning
+tags:
+  - learning
+image: /assets/images/passionate-people.jpg
+image_artist: Wikiart
+image_source: https://www.wikiart.org/en/wassily-kandinsky/composition-viii-1923
 ---
-
 I am interested in a wide range of subjects: the philosopher Wittgenstein, baking, poetry, mathematics, fishing. Quite a mix. But I claim no in-depth knowledge in any of these subjects.  However, when I meet people who are passionate about a subject they inspire me to add it to my already long list!
 
 An example cropped up recently when I was attending a fly fishing show. The show was full of stands selling hooks, feathers, furs, tying tools, books and many other things that I wasn't aware that I needed to tie a fly. In amongst the stands were tables where experienced fly tyers patiently answered my very basic questions. In the middle of one hall there was a large square where fly tyers were seated demonstrating their skill. As I slowly walked around them, asking myself whether I would ever reach their level of skill, a small group had gathered around one tyer so I joined in. He was delicately tying a fly that was so small we were all straining forward to try and see. At each each stage he explained why he was selecting the materials, how he was using the tools and enjoyed answering questions. Later in the day he was giving a talk about the history of the type of fly that he was interested in and how its design had developed over the years from the introduction of new materials, tools and techniques. The talk was packed and in my opinion it was the best of the day. After the show I bought the fly tyers book which opened my eyes to new things to be learned and is so well written that I am sure that a non fly tyer would enjoy it: [The North Country Fly – Yorkshire's Soft Hackle Tradition](https://www.northcountryflies.com/the-north-country-fly/).

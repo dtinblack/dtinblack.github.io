@@ -1,16 +1,15 @@
 ---
 layout: post
 title: Capt. James T. Kirk's Insights On Rule Breaking
-description: "Captain Kirk sets the example of a rule changer."
-modified: 2017-01-05
-image:
-   background: backgrounds/business_insights.jpg
-   feature: features/business_insights.jpg
-   credit: Nerdist
-   creditlink: https://nerdist.com/william-shatner-star-trek-wrath-of-khan-interview/
-tags: [Rule Changers, Star Trek, Capt. James T. Kirk, Business]
+date: 2016-12-26
+categories:
+  - Business & Innovation
+tags:
+  - business
+image: /assets/images/business_insights.jpg
+image_artist: Nerdist
+image_source: https://nerdist.com/william-shatner-star-trek-wrath-of-khan-interview/
 ---
-
 In the opening scene of
 <a href="https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan">Star Trek II: The Wrath of Khan</a>,
 the familiar characters are in position on the deck of the USS Enterprise:  McCoy, Sulu, Uhura and Spock. All present except Kirk. There is a new captain in charge.

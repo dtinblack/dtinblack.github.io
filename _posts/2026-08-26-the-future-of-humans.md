@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Future of Humans
-description: "The future of people in an AI world."
-modified: 2026-08-26
-tags: [AI]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-future-of-humans.jpg
-  credit: Richard Shaw
-  creditlink: https://www.saatchiart.com/en-de/art/Sculpture-Ancient-Machine/1326221/12630227/view
+date: 2026-08-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - innovation
+  - learning
+  - creativity
+image: /assets/images/the-future-of-humans.jpg
+image_artist: Richard Shaw
+image_source: https://www.saatchiart.com/en-de/art/Sculpture-Ancient-Machine/1326221/12630227/view
 ---
-
 It struck me recently, while our plumber fixed a leaking toilet, that neither AI nor a robot could simply replace him. I started thinking about the skilled people we rely on every day: electricians, metalworkers, car mechanics, builders and many others.
 
 As the world changes, these jobs will change too, and AI will become another tool of the trade. But we will still need people who can work with their hands, make decisions, solve problems and, above all, build relationships and interact with other people.

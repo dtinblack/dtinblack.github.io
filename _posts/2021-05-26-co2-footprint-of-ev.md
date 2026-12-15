@@ -1,16 +1,15 @@
 ---
 layout: post
 title: Electric Vehicles - The Wrong Picture?
-description: "Looking at Electric Vehicles the wrong way."
-modified: 2021-05-26
-tags: [EV, Climate Crisis, UK Government, CO2 Equivelent]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/co2-footprint-of-ev.jpg
-  credit: The Verge
-  creditlink: https://www.theverge.com/2016/12/6/13852860/honda-teases-electric-concept-car-with-ai-powered-emotions
+date: 2021-05-26
+categories:
+  - Nature & Environment
+tags:
+  - politics
+image: /assets/images/co2-footprint-of-ev.jpg
+image_artist: The Verge
+image_source: https://www.theverge.com/2016/12/6/13852860/honda-teases-electric-concept-car-with-ai-powered-emotions
 ---
-
 As part of the UK Government's [green revolution](https://www.bbc.co.uk/news/science-environment-54981425) there will be a ban on the sale of [petrol and diesel cars  from 2030](https://www.bbc.co.uk/news/science-environment-54981425).  From then only cars for sale will be Electric Vehicles ( EV ). But given the Government's track record in combating the [climate crisis](https://www.un.org/en/un75/climate-crisis-race-we-can-win) - how effective will the policy be?
 
 There are many instances of governement policies not delivering its aims. In 2001, the UK chancellor, Gordon Brown introduced tax breaks for diesel cars because they emit less CO2 than petrol-powered cars, but it is now known that they emit other [harmful pollutants](https://www.theguardian.com/business/2015/oct/01/uk-government-wrong-to-subsidise-diesel-says-former-minister). This government policy resulted in 40% of the cars on the road being diesel and an on-going investigation on their [impact on health](https://erj.ersjournals.com/content/erj/17/4/733.full.pdf).

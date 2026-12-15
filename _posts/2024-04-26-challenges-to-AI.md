@@ -1,16 +1,18 @@
 ---
 layout: post
 title: 5 Things AI Will Never Do
-description: "Discussing the limits of Artificial Intelligence."
-modified: 2024-04-26
-tags: [AI, Creativity]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/challenges-to-AI.jpg
-  credit: deepai.org
-  creditlink: https://deepai.org/machine-learning-model/cubist-art-generator
+date: 2024-04-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - computing
+  - learning
+  - evidence
+image: /assets/images/challenges-to-AI.jpg
+image_artist: deepai.org
+image_source: https://deepai.org/machine-learning-model/cubist-art-generator
 ---
-
 The technology of the moment is Artificial Intelligence ( AI ). News of its development is everywhere. The gathering opinion is that we are going to be made redundant or even worse, humanity will be eliminated. But there are certain areas in our lives that it will never replace.
 
 Computers have become an integral part of our lives; they are in our bags and pockets. Over the decades software has been developed to cover every moment of the day and night from managing our money to finding a partner. AI is the latest development which is changing how we live and work. But AI works in a different way compared to the current technology. Normally a computer programmer writes an algorithm in software, which is a series of instructions, to solve a particular problem. When data is input into the algorithm it returns with an answer. An example is your bank account where the input data includes your salary and bills, then an algorithm is used to output the amount available that you can spend. [AI](https://www.forbes.com/sites/bernardmarr/2023/09/19/what-is-generative-ai-a-super-simple-explanation-anyone-can-understand/?sh=7238032233e2), in a sense, programmes itself. It finds patterns in amongst very large amounts of data. Then when a questions is asked uses the patterns that it has found to match it up an answer.  In the case of the latest version of AI, Generative AI such as ChatGPT, the computer takes more text than can be imagined, and works out the meaning of the words by looking at their context within sentences. When the user asks a question it will return with a written reply that looks as though you are having a conversation with 'somebody' the other side of the screen. The claim by most commentators about Generative AI is that it simulates human cognitive processes - learning, decision-making, problem-solving and even creativity. Hence the near hysteria in the media about the future of humanity. However, as the system is based on the quality of the data then there are many problems.  The most obvious example is [bias and prejudice](https://www.mdpi.com/2413-4155/6/1/3), and the old maxim "rubbish in - rubbish out" still applies. However, I am sure that these problems will eventually be solved.

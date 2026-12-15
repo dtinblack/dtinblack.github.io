@@ -1,14 +1,17 @@
 ---
 layout: post
 title: No More Muddy Visions For Farming
-description: "TBD"
-modified: 2025-01-26
-tags: [Farming, Biodiversity]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/a-vision-for-farming.jpg
-  credit: Michael Hartstein
-  creditlink: https://www.saatchiart.com/en-gb/art/Painting-What-Will-Our-future-Look-Like/1823619/8695183/view
+date: 2025-01-26
+categories:
+  - Nature & Environment
+tags:
+  - farming
+  - food
+  - politics
+  - environment
+image: /assets/images/a-vision-for-farming.jpg
+image_artist: Michael Hartstein
+image_source: https://www.saatchiart.com/en-gb/art/Painting-What-Will-Our-future-Look-Like/1823619/8695183/view
 ---
 I've always been sceptical about the use of visions, and subscribed to Germany's Chancellor, [Helmut Schmidt's](https://futuristgerd.com/2021/03/if-you-have-visions-you-should-go-see-a-doctor-those-were-different-days/), opinion that "anyone who has visions should go to the doctor". However, I recently came across one that could be useful for thinking about the future of farming and food production.
 

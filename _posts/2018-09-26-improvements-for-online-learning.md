@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Three Improvements for Online Learning
-description: "Improvements to the quality of online learning."
-modified: 2018-09-26
-tags: [Online Learning, Kaggle, Rosalind, Open University, Digital Business Academy]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/improvements-for-online-learning.jpg
-  credit: Student Brands
-  creditlink: https://www.studentbrands.co.za/news/student-news/digitally-enhanced-learning-future-education-innovation-online-learning/attachment/online-learning/
+date: 2018-09-26
+categories:
+  - People & Learning
+tags:
+  - learning
+  - computing
+  - mathematics
+  - reading
+image: /assets/images/improvements-for-online-learning.jpg
+image_artist: Student Brands
+image_source: https://www.studentbrands.co.za/news/student-news/digitally-enhanced-learning-future-education-innovation-online-learning/attachment/online-learning/
 ---
-
 Online learning is increasing the access to education and training.  However the quality of the courses is very mixed. I have gathered some of the problems that I have experienced and suggested some solutions.
 
 Over the years I have used online learning to increase my knowledge about a wide range of subjects and  develop new skills. The online courses that I have taken include: creative writing, journalism and film making courses through the [Open University](https://www.open.ac.uk/)  and [FutureLearn](https://www.futurelearn.com/), developing business skills using digital technology with [Digital Business Academy](https://www.digitalbusinessacademyuk.com/), learning about the underlying algorithms of Artificial Intiligence by entering into [Kaggle](https://www.kaggle.com/) competitions, and the impact functional programming on bioinformatics by solving problems on the  [Rosalind](https://rosalind.info/problems/locations/) website. I have enjoyed these courses and learned a lot but there are some key changes that could be implemented to improve the quality of future online course:

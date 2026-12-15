@@ -1,16 +1,18 @@
 ---
 layout: post
 title: After The Great Pause
-description: "A strong future for UK manufacturing if it turns green."
-modified: 2020-05-26
-tags: [Mental Health, Manufacturing, Training, Education, Government, Covid-19, 3D Printing]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/after-the-great-pause.jpg
-  credit: Make it British
-  creditlink: https://makeitbritish.co.uk/opinion/manufacture-your-product-in-the-uk/
+date: 2020-05-26
+categories:
+  - Society & Politics
+tags:
+  - politics
+  - health
+  - business
+  - environment
+image: /assets/images/after-the-great-pause.jpg
+image_artist: Make it British
+image_source: https://makeitbritish.co.uk/opinion/manufacture-your-product-in-the-uk/
 ---
-
 During [lockdown](https://en.wikipedia.org/wiki/Lockdown) our kitchen was at full steam, flour availability permitting, producing cakes, chocolate biscuits and bread. But we ran into a problem.  A cupboard door wouldn't close properly because a spring had broken. The search to find a replacement part discovered weaknesses in UK manufacturing but also created thoughts about its future after the [Great Pause](https://www.opendemocracy.net/en/oureconomy/great-pause/).
 
 With some instructions off the web and pressing a few clips I took the broken part out of the cupboard. It was a [spring](https://industrialgassprings.com/uk/) made in Germany. After deciphering a few symbols I headed back onto the web and found a few stockists in the UK. But when I approached them I received the standard get out reply of "we no longer have these in stock."  I eventually contacted the original manufacturer in Germany and ordered a new part that would take four to six weeks to arrive because it had to be made to order. Curiosity took over and I wanted to find out of if there were any UK manufacturers of equivalent springs. I found a few companies that supplied them to the [motor and aviation industry](https://industrialgassprings.com/uk/our-history/) but they didn't appear to have any for a kitchen cupboard. What has happened to the manufacturing capability in the UK?

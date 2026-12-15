@@ -1,16 +1,18 @@
 ---
 layout: post
 title: "Wittgenstein On Teaching Maths"
-description: "Wittgenstein On Teaching Maths"
-modified: 2025-11-26
-tags: [Wittgenstein, Maths]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/wittgenstein-teaches-maths.jpg
-  credit: Maths Australia
-  creditlink: https://mathsaustralia.com.au/teach-maths-through-art/
+date: 2025-11-26
+categories:
+  - Philosophy
+tags:
+  - mathematics
+  - learning
+  - Wittgenstein
+  - philosophy
+image: /assets/imageswittgenstein-teaches-maths.jpg
+image_artist: Maths Australia
+image_source: https://mathsaustralia.com.au/teach-maths-through-art/
 ---
-
 Teaching maths is a subject that is often put in the 'difficult but necessary box'. Over the last fifty years, UK governments have left a trail of initiatives, ranging from ["New Maths"](https://en.wikipedia.org/wiki/New_Math) to ["Maths to 18"](https://commonslibrary.parliament.uk/research-briefings/cbp-9780/), with little or no improvement in maths skills. What if the philosopher [Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein) designed a new maths curriculum?
 
 After the publication of the Tractatus, which he felt solved all of the problems in philosophy, Wittgenstein spent six years as a primary school teacher in Lower Austria. Wittgenstein's style of teaching had an emphasis on precision and clarity; he believed that clear language reflected clear thought. He preferred "hands-on" learning, especially in maths. Wittgenstein treated maths as a language, and he wanted pupils to <i>see</i> how numbers work, not just remember formulas.

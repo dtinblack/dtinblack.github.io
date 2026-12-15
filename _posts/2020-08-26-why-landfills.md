@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Why Do We Need Landfills?
-description: "Asking different questions about the waste that is produced."
-modified: 2020-08-26
-tags: [Landfills, Lilly Cole]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/why-landfills.jpg
-  credit: IMechE
-  creditlink: https://www.imeche.org/news/news-article/feature-taking-out-the-trash-how-engineers-could-tackle-the-landfill-problem
+date: 2020-08-26
+categories:
+  - Nature & Environment
+tags:
+  - food
+  - reading
+  - environment
+image: /assets/images/why-landfills.jpg
+image_artist: IMechE
+image_source: https://www.imeche.org/news/news-article/feature-taking-out-the-trash-how-engineers-could-tackle-the-landfill-problem
 ---
-
 In Lilly Cole's book [Who Cares Wins: Reason For Optimisim in Our Changing World](https://books.google.co.uk/books/about/Who_Cares_Wins.html?id=QTpfDwAAQBAJ&redir_esc=y) she recounts a story when Maria Carter was asked by her school to write about an environmental solution. She handed in something surprising which started me thinking about knives and landfills.
 
 While most children wrote about taking a shorter shower or using energy-efficient light bulbs, Maria submitted advice on knife sharpening. Her farther, [Murray Carter](https://www.cartercutlery.com/our-story/meet-murray-carter/), is a 17<sup>th</sup> generation Yoshimoto bladesmith living in Canada.

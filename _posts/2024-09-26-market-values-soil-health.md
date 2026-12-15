@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Can The Market Value Soil Health?
-description: "Using Market forces to value soil health."
-modified: 2024-09-26
-tags: [UK Government, Soil Health, Economics]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/market-values-soil-health.jpg
-  credit: https://www.canvasbutik.com/gallery/abstract-oil-painting-soil.html
-  creditlink: CANVASBUTIK
+date: 2024-09-26
+categories:
+  - Nature & Environment
+tags:
+  - farming
+  - soil
+  - health
+  - politics
+image: /assets/images/market-values-soil-health.jpg
+image_artist: https://www.canvasbutik.com/gallery/abstract-oil-painting-soil.html
+image_source: CANVASBUTIK
 ---
-
 When money enters a discussion it quickly focuses peoples attention. Can a price be put on soil health?
 
 By all accounts the health of our [soil is declining](https://www.soilassociation.org/media/24941/saving-our-soils-report-dec21.pdf) to the point where it will be dead within two generations. The government is blind to the issue. The recent House of Lords' proposal for a [Land Use Commission](https://committees.parliament.uk/committee/583/land-use-in-england-committee) to enable the development land use failed to address soil health which is critical for food production. Other initiatives such as the government's Environmental Land Management ( ELMs ) concentrates on biodiversity and other related issues such as countryside recovery but there appears to be no tangible support for improving soil health.

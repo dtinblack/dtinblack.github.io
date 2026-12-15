@@ -1,14 +1,16 @@
 ---
 layout: post
 title: Lessons From Armchair Campaigning
-description: "Lessons learned from email campaigning"
-modified: 2023-07-26
-tags: [The Big Issue, Politicians, Email]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/armchair-campaigning.jpg
-  credit: Wassily Kandinsky
-  creditlink: https://www.arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
+date: 2023-07-26
+categories:
+  - Society & Politics
+tags:
+  - politics
+  - campaigning
+  - community
+image: /assets/images/armchair-campaigning.jpg
+image_artist: Wassily Kandinsky
+image_source: https://www.arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
 ---
 Recently an email dropped into my inbox from The Big Issue. It was asking for my support for their [Big Futures Campaign](https://www.bigissue.com/campaigns/big-futures/) which required me to send a preprepared  email to my local MP. No problem - click and off it went. What happened next gave some important lessons about campaigning by email.
 

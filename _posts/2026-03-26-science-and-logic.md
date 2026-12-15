@@ -1,16 +1,18 @@
 ---
 layout: post
 title: A Philosopher Watching The Rain
-description: "Avoiding affirming the consequent in science."
-modified: 2026-03-26
-tags: [Climate Change, Logic, Aristotle]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/science-and-logic.jpg
-  credit: Gerhard Richter
-  creditlink: https://uk.lumas.com/pictures/gerhard_richter/abstraktes_bild/
+date: 2026-03-26
+categories:
+  - Philosophy
+tags:
+  - climate-change
+  - philosophy
+  - evidence
+  - mathematics
+image: /assets/images/science-and-logic.jpg
+image_artist: Gerhard Richter
+image_source: https://uk.lumas.com/pictures/gerhard_richter/abstraktes_bild/
 ---
-
 It is easy to look at the weather and conclude that climate change is happening. It seems to be getting either wetter or drier for longer periods of time. But drawing that conclusion would cause the philosopher [Aristotle](https://plato.stanford.edu/archives/fall2024/entries/fallacies/#:~:text=However%2C%20attributes%20that%20are%20accidents,%E2%80%9D%20(SR%205%20169b3)) to shake his head in disapproval.
 
 Let's look at an example to find out what is frustrating Aristotle. We know that if it rains, the pavement gets wet. We walk outside one day and see that the pavement is wet; therefore, we conclude that it has rained. But this is where the argument goes wrong. The ground might be wet because we live next door to a keen gardener and their sprinkler was on, or another neighbour has washed their car, or worse, a water pipe leaked; there are any number of other reasons.

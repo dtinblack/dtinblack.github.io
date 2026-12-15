@@ -1,16 +1,16 @@
 ---
 layout: post
 title: Letter To Lord Bird
-description: "Managing change to reduce poverty."
-modified: 2022-11-26
-tags: [Poverty, The Big Issue]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/letter-to-john-bird.jpg
-  credit: MoMA
-  creditlink: https://www.moma.org/calendar/exhibitions/3663
+date: 2022-11-26
+categories:
+  - Society & Politics
+tags:
+  - poverty
+  - wildlife
+image: /assets/images/letter-to-john-bird.jpg
+image_artist: MoMA
+image_source: https://www.moma.org/calendar/exhibitions/3663
 ---
-
 Dear [Lord Bird](https://members.parliament.uk/member/4564/contact),
 
 I read in an edition of [The Big Issue](https://www.bigissue.com/opinion/talking-about-how-an-emergency-came-about-is-not-very-useful-when-you-are-knee-deep-in-the-consequences/) that you had decided to stop work on your paper <i>It's Expensive Keeping People Poor</i> and concentrate your efforts on tackling the [cost of living crisis](https://www.instituteforgovernment.org.uk/explainers/cost-living-crisis). However, I would like you to reconsider your decision.

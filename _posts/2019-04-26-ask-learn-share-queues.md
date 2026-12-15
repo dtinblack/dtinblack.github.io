@@ -1,14 +1,17 @@
 ---
 layout: post
 title: Reducing Queues with Ask-Learn-Share
-description: "Using Ask-Learn-Share to improve the operation of the NHS"
-modified: 2019-04-26
-tags: [NHS, Ask-Learn-Share, Hearing Aids, Queues]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/ask-learn-share-queues.jpg
-  credit: MailOnline
-  creditlink: https://www.dailymail.co.uk/health/article-3261078/Are-30-fees-GP-way-cut-queues-couldn-t-controversial-patients-forced-beg-appointments-time-think-unthinkable.html
+date: 2019-04-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - learning
+  - reading
+  - computing
+image: /assets/images/ask-learn-share-queues.jpg
+image_artist: MailOnline
+image_source: https://www.dailymail.co.uk/health/article-3261078/Are-30-fees-GP-way-cut-queues-couldn-t-controversial-patients-forced-beg-appointments-time-think-unthinkable.html
 ---
 Queues are an integral part of a hospital: getting into a car park, waiting to see the clinician, collecting medication at the hospital pharmacy, making appointments, and finally getting out of the hospital car park. But my recent experience of attending a hospital started me wondering if there was a better way.
 

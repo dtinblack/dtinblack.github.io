@@ -1,16 +1,18 @@
 ---
 layout: post
 title: AI talks about the Legal System
-description: "AI playing an important role in the Legal System."
-modified: 2016-11-26
-tags: [AI, Legal System]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/Interview-AI.jpg
-  credit: Lex Wire
-  creditlink: https://lexwire.org/ai-authority/semantic-clarity/
+date: 2026-07-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - decision-making
+  - accountability
+  - evidence
+image: /assets/images/Interview-AI.jpg
+image_artist: Lex Wire
+image_source: https://lexwire.org/ai-authority/semantic-clarity/
 ---
-
 Like most people, there have been various points in my life where I have come into contact with the legal system. Whether buying a house or a car, dealing with matters related to home life, or handling business issues ranging from employment to intellectual property law, I have often had to rely on a solicitor or lawyer to interpret the law and advise me on the situation at hand. With AI beginning to cast a shadow over the legal field, I wonder whether there will come a time when I can simply describe a situation and receive clear, effective legal guidance in return. To explore this question, I decided to ask AI. The following is its response.
 
 <b>Me:</b> &nbsp; Why is the UK legal system so complicated that it requires expertise to provide advice?

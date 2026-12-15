@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Reading Books On Prescription
-description: "Rgular book reading could help with mental illness."
-modified: 2026-01-26
-tags: [Mental Health, Football]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-case-for-reading.jpg
-  credit: Sophie Dumont
-  creditlink: https://www.saatchiart.com/en-de/art/Painting-the-archives/63092/9141721/view
+date: 2026-02-26
+categories:
+  - Health & Wellbeing
+tags:
+  - reading
+  - health
+  - science
+image: /assets/images/the-case-for-reading.jpg
+image_artist: Sophie Dumont
+image_source: https://www.saatchiart.com/en-de/art/Painting-the-archives/63092/9141721/view
 ---
-
 The best summary of the benefits from reading is in a book about managing a football team. Reading the list of benefits, a question sprung to mind - can reading books improve [mental health](https://commonslibrary.parliament.uk/research-briefings/sn06988/)?
 
 In [Marcelo Bielsa: The Foundation of Success at Leeds United](https://books.google.co.uk/books/about/Marcelo_Bielsa.html?id=ESm0zgEACAAJ&redir_esc=y), which describes the background to their 2018/19 season, [Salim Lamrani](https://www.skysports.com/football/news/11715/12611522/marcelo-bielsas-leeds-salim-lamrani-on-how-litter-picking-and-helping-the-homeless-led-to-cultural-change) writes: "The benefits of reading are many, as it develops intelligence, consolidates memory, strengthens concentration, stimulates imagination, enriches vocabulary, improves knowledge, increases communication skills, spreads culture, strengthens reflection and analytical skills, reduces stress levels, contributes to the opening of the mind, and the development of sensitivity and empathy, represents an accessible mode of distraction and brings happiness". Some of the players were surprised by the idea while others were regular readers, but they were all willing to take part. The reading activity was integrated into the player's weekly schedule.  

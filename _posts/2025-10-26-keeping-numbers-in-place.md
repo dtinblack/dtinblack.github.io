@@ -1,14 +1,16 @@
 ---
 layout: post
 title: Taking Control Of Numbers
-description: "Overcoming the fear of numbers."
-modified: 2025-10-26
-tags: [Numeracy, Maths]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/keeping-numbers-in-place.jpg 
-  credit: Catherine Gutsche
-  creditlink: https://www.saatchiart.com/en-de/art/Painting-Counting-Appointments/2323133/12833355/view
+date: 2025-10-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - learning
+  - politics
+image: /assets/images/keeping-numbers-in-place.jpg  
+image_artist: Catherine Gutsche
+image_source: https://www.saatchiart.com/en-de/art/Painting-Counting-Appointments/2323133/12833355/view
 ---
 The fear of numbers can crop up at some unlikely times. The most recent was over a coffee with a friend, and it came as a surprise.
 

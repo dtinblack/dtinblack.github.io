@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Gambling On Prostate Cancer
-description: "The consequences of a ‘false positive’ result."
-modified: 2017-12-26
-tags: [False Positive, PSA, Prostate, Medical Tests]
-image:
-  background: backgrounds/false-positive-cancer-test.jpg
-  feature: features/false-positive-cancer-test.jpg
-  credit: Harvard Health Publishing
-  creditlink: https://www.health.harvard.edu/blog/blood-test-results-not-quite-normal-201606029718
+date: 2017-12-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - mathematics
+  - risk
+image: /assets/images/false-positive-cancer-test.jpg
+image_artist: Harvard Health Publishing
+image_source: https://www.health.harvard.edu/blog/blood-test-results-not-quite-normal-201606029718
 ---
-
 <p>
 Medical terminology is full of complicated terms. Words
 such as rhinorrhea ( runny nose), cerumen ( ear wax ) and epistaxis ( nosebleed ) map out

@@ -1,11 +1,14 @@
 ---
 layout: post
 title: More To Innovation Than "ah-hah !"  
-description: "Simple technique to improve the innovation process"
-modified: 2017-06-26
-tags: [products, innovation, analysis]
+date: 2017-06-26
+categories:
+  - Business & Innovation
+tags:
+  - innovation
+  - health
+  - problem-solving
 ---
-
 <p>
 <a href="https://www.ft.com/content/11d18136-a49a-11e3-b915-00144feab7de?mhq5j=e3">Ralph Bana</a>,
 credited with many innovations in the

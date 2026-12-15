@@ -1,16 +1,17 @@
 ---
 layout: post
 title: The Day Mathematics Became Real
-description: "My first steps towards becoming a mathematician."
-modified: 2016-02-26
-tags: [Applied Mathematics, Engineering, Equations]
-image:
-  feature: features/being-a-mathematician.jpg
-  credit: Pinterest
-  creditlink: https://www.pinterest.co.uk/pin/2392606030746737/?lp=true
-  background: backgrounds/general-background.jpg
+date: 2018-03-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - engineering
+  - problem-solving
+image: /assets/images/being-a-mathematician.jpg
+image_artist: Pinterest
+image_source: https://www.pinterest.co.uk/pin/2392606030746737/?lp=true
 ---
-
 Holding my breath I knocked on the door. Waited. I knocked again. This time a softly spoken "yes" came back; I gripped the door handle and I went in.
 
 The head of the Mathematics Department, the Prof, looked up and carefully put his Parker pen down. He was the first real mathematician that I had met. His room was lined with large glass fronted bookcases that bulged with mathematics journals. The only window in the room and it let the autumn light shine onto his desk. I was in awe. He sat upright in his neatly tailored light tweed jacket that he filled. As he started to tidy away the papers from the top of his desk and he looked up. I had never been this close to the Prof, he was usually several rows away in a lecture theatre, and the neatness of his black hair and the strong cheek bones made him look younger than he probably was. His intense eyes passed through his dark rimmed glasses and held me under scrutiny.

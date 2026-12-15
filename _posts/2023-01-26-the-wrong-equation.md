@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Using The Wrong Equation
-description: "The need for a different approach to adult numeracy"
-modified: 2023-01-26
-tags: [Mathematics, Education]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-wrong-equation.jpg
-  credit: Wilhelmina Barns-Graham
-  creditlink: https://www.tate.org.uk/art/artworks/barns-graham-eight-lines-porthmeor-t07528
+date: 2023-01-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - learning
+  - poverty
+  - politics
+image: /assets/images/the-wrong-equation.jpg
+image_artist: Wilhelmina Barns-Graham
+image_source: https://www.tate.org.uk/art/artworks/barns-graham-eight-lines-porthmeor-t07528
 ---
-
 The government has pushed adult numeracy into the headlines yet again. But their initiatives show that they don't have a grip on the underlying problems. It will only get worse for future generations unless a different approach is taken to get to the heart of the problem.
 
 The school report for the numeracy skills in UK would fall under the heading of 'must try harder'. It is in the bottom half of the [OECD numeracy skills](https://fullfact.org/education/counting-cost-poor-literacy-and-numeracy-skills/) ranking along with the US, France and Italy. [About half](https://www.nationalnumeracy.org.uk/sites/default/files/documents/Building_a_numerate_nation/building_a_numerate_nation_report.pdf) of all adults have the numeracy levels expected by the end of primary school.

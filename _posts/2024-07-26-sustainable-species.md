@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Fishing - Learning For Species Survival
-description: "Learning from the life of trout can be applied to other species."
-modified: 2016-11-26
-tags: [Fishing, Sustainable Environment]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/sustainable-species.jpg
-  credit: VINTERIOR
-  creditlink: https://www.vinterior.co/art/wall-art/paintings/abstract-fish-painting-2000s-contemporary-sku31666050?utm_productid=1543473
+date: 2024-11-26
+categories:
+  - Nature & Environment
+tags:
+  - wildlife
+  - biodiversity
+  - rivers
+  - learning
+image: /assets/images/sustainable-species.jpg
+image_artist: VINTERIOR
+image_source: https://www.vinterior.co/art/wall-art/paintings/abstract-fish-painting-2000s-contemporary-sku31666050?utm_productid=1543473
 ---
-
 Although I claim to be a fly fisherman I probably spend more time trying to locate a trout rather than hooking it. From years of studying the life of a trout, what I've learned can be applied to any other species that is facing extinction.
 
 To catch a trout takes many years of listening to and watching experts on the subject, reading lots of books and spending many hours, if not days, standing on a river bank. There are many factors that have to be pulled together before a cast can be made: how fast is the river flowing, its colour, height, width, the condition of the river bed, the time of year including the time of day, weather conditions such as

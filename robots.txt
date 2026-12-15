@@ -1,2 +1,4 @@
 User-agent: *
-Sitemap: https://dtinblack.github.io/Sitemap.xml
+Disallow:
+
+Sitemap: https://dtinblack.github.io/sitemap.xml

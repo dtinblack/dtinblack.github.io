@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Power Of An Envelope And Pen
-description: "Effectiveness of back-of-the-envelope calculations."
-modified: 2022-08-26
-tags: [Agriculture, UK Government]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/back-of-the-envelope.jpg
-  credit: Wassily Kandinsky
-  creditlink: https://arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
+date: 2022-08-26
+categories:
+  - Mathematics
+tags:
+  - food
+  - farming
+  - politics
+  - reading
+image: /assets/images/back-of-the-envelope.jpg
+image_artist: Wassily Kandinsky
+image_source: https://arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
 ---
-
 [Back-of-the-envelop](https://www.merriam-webster.com/dictionary/back-of-the-envelope) calculations can be a springboard for interesting questions about a topic. It can be used to dissect government announcements or the opinions of experts. A calculation on one of the critical elements of life - food - unearthed a lack of government action.
 
 As the name suggest a back-of-the-envelop calculation is just that: a calculation done on a piece of paper the size of an envelop. Taking some key numbers for a topic, a quick calculation can be done to to assess whether what is being claimed makes sense. If it doesn't then more details can be sought or the assumptions made to do the calculation can be checked. Back-of-the-envelope calculations are used regularly by engineers and scientists to quickly check whether their ideas are doable. But they can be seen being used on TV.  One prominent example where the use of the back-of-the-envelop calculations is [Sir John Harvey-Jones](https://en.wikipedia.org/wiki/John_Harvey-Jones) in his series [The TroubleShooter](https://en.wikipedia.org/wiki/Troubleshooter_(TV_series)), where he visited businesses that were in financial trouble. As he went around the company talking to various people he would jot down numbers in a small book then using the resulting calculations he would give advice on the best way forward. Another example is on [The Dragons Den](https://en.wikipedia.org/wiki/Dragons%27_Den_(British_TV_programme)) where the dragons are seen scribbling down numbers during a pitch for investment then based on their calculations may offer a deal for a stake in the business.

@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Environmental Jigsaw
-description: "Trying to see the bigger picture of environmental recovery."
-modified: 2026-06-26
-tags: [Climate Change, Bio-diversity]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/environment-big-picture.jpg
-  credit: Jeremy Gardiner
-  creditlink: https://en.wikipedia.org/wiki/Jeremy_Gardiner
+date: 2024-06-26
+categories:
+  - Nature & Environment
+tags:
+  - politics
+  - poverty
+  - problem-solving
+  - biodiversity
+image: /assets/images/environment-big-picture.jpg
+image_artist: Jeremy Gardiner
+image_source: https://en.wikipedia.org/wiki/Jeremy_Gardiner
 ---
-
 Over the years I have read about, and in some cases contacted, many organisations about their work on the environment.   All of them are doing great work and usually against major challenges. But it struck me that if we summed up all of their efforts, would the UK achieve its environmental goals, and would it be in time?
 
 The landscape has changed over the last couple of centuries as we have increased food production for a growing population which has pushed many species into near extinction. The increase in population has required housing which has added to lack of space for nature. All of this has brought the [UK](https://nbn.org.uk/news/state-of-nature-2023/) to the point where it is one of the world’s most nature-depleted countries. A similar picture can be drawn from over fishing around our shores. Added to this, we are leaving a trail of pollution behind us whether it is plastic in the oceans, overfilling landfills or sewage in our rivers. And with the increasing use of coal, oil and gas over the last one hundred years we have been pumping greenhouse gases into the atmosphere which is starting to bite us back with severe weather changes. Within these major environmental problems there are the on going social, political and economic problems as well as the wider issues such as trading with other countries and our security in an increasingly volatile world.

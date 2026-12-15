@@ -1,14 +1,16 @@
 ---
 layout: post
 title: 'Engineers in the Media'
-description: "Improving the general publics perception of engineering."
-modified: 2019-12-26
-tags: [Engineers, Media, TV]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/engineers-in-the-media.jpg
-  credit: Revolvy
-  creditlink: https://www.revolvy.com/page/WORST-Engineering-Mistakes-In-History!?stype=videos&cmd=list&sml=wi0QdCpEo_0
+date: 2019-12-26
+categories:
+  - Business & Innovation
+tags:
+  - engineering
+  - communication
+  - AI
+image: /assets/images/engineers-in-the-media.jpg
+image_artist: Revolvy
+image_source: https://www.revolvy.com/page/WORST-Engineering-Mistakes-In-History!?stype=videos&cmd=list&sml=wi0QdCpEo_0
 ---
 Much of the public's perception of engineering is gathered through the media, in particular the news on television, where somebody is wearing a [HI-Vis vest](https://www.hivis.net/), wearing a hard hat and discussing the failure of a large building project. It is no wonder that engineering struggles for recognition. How can this perception be changed?
 

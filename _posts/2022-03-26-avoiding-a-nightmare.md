@@ -1,16 +1,15 @@
 ---
 layout: post
 title: Avoiding A Nightmare
-description: "TBD"
-modified: 2020-03-26
-tags: [Project Management, Tradespeople ]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/avoiding-a-nightmare.jpg
-  credit: Wassily Kandinsky
-  creditlink: https://www.wassily-kandinsky.org/Yellow-Red-Blue.jsp
+date: 2020-03-26
+categories:
+  - Business & Innovation
+tags:
+  - business
+image: /assets/images/avoiding-a-nightmare.jpg
+image_artist: Wassily Kandinsky
+image_source: https://www.wassily-kandinsky.org/Yellow-Red-Blue.jsp
 ---
-
 When tradespeople carry out work on your house then it can go one of three ways: better than expected, neither good nor bad, or a nightmare. Hopefully the following tips will avoid the nightmare.
 
 Over the years we have gathered lots of experience of tradespeople carrying out work which has ranged from emergency plumbing to house extensions. Sometimes the job goes better than expected and gets a tick in the "good job well done" box. At other times the job doesn't quite meet expectations and then it falls into the "okay" box. But there is the job that starts on the wrong foot: a delay to its start, the quality of work is poor or they are messy. At each step the problems get worse and blood pressure screams off the scale.

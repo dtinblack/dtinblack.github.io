@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Flushing The Life From Our Rivers
-description: "The complexity behind saving our rivers."
-modified: 2022-05-26
-tags: [UK Government, Sewage, Rivers, The Angling Trust, Trout]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/flushing-the-life-out-of-rivers.jpg
-  credit: Jaine McCormack
-  creditlink: https://www.jainemccormack.co.uk/
+date: 2022-05-26
+categories:
+  - Nature & Environment
+tags:
+  - rivers
+  - politics
+  - community
+  - campaigning
+image: /assets/images/flushing-the-life-out-of-rivers.jpg
+image_artist: Jaine McCormack
+image_source: https://www.jainemccormack.co.uk/
 ---
-
 Recently I was asked to add my name to a campaign about reducing sewage pouring into our rivers during a storm. Rather than taking my usual approach of clicking a few buttons and sending a prepared email to my MP, I decided to read all of the material that I had been sent. What I unearthed was the complexity of the underlying problems and therefore the likelihood of the campaign's success.
 
 There is nothing better than walking along a river, whatever size, trying to spot the movement of a fish and once sighted, watching it feed. It can absorb many enjoyable hours.  But it is becoming harder to see any fish movement because of the poor state of the rivers.  After heavy rain I have seen sewage flowing through my favourite brooks and I hate to think of the pollution that can't be seen from small particles of rubber being washed from the roads.

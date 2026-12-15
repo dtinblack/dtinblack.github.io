@@ -1,16 +1,18 @@
 ---
 layout: post
 title: ChatGPT - Are You The Future?
-description: "Exploring ChatGPT's potential."
-modified: 2023-02-26
-tags: [ChatGPT, AI, Computer Science]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/future-of-ChatGPT.jpg
-  credit: Wassily Kandinsky
-  creditlink: https://www.wassilykandinsky.net/work-50.php
+date: 2023-02-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - computing
+  - mathematics
+  - learning
+image: /assets/images/future-of-ChatGPT.jpg
+image_artist: Wassily Kandinsky
+image_source: https://www.wassilykandinsky.net/work-50.php
 ---
-
 I use Google a lot to search for information on a wide range of topics. When [ChatGPT](https://openai.com/blog/chatgpt/) hit the headlines my mouse itched with curiosity. But is it up to all of the marketing hype or is it genuinely the next step in civilisation?
 
 Somebody once described searching with Google as a bit like a car boot sale where you go from stall to stall until you find what you are looking for. My experience backs this up. It can be time consuming trying to find the correct key words that returns the information that I am trying to find. Like a car boot sale there are piles and piles of rubbish to go through before I find an answer to my question.  ChatGPT operates differently. The conversational style makes it easier to ask questions and if ChatGPT is not sure what is being asked it will ask further questions for clarity, admit its mistakes, challenge incorrect premises and reject inappropriate requests.

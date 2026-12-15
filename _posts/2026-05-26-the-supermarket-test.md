@@ -1,16 +1,16 @@
 ---
 layout: post
 title: Campaigning - The Supermarket Test
-description: "The effectiveness of campaigning in a busy world."
-modified: 2026-05-26
-tags: [Campaigns]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/what-if.jpg
-  credit: Altin Furxhi
-  creditlink: https://www.saatchiart.com/en-de/art/Painting-Supermarket/396399/7658844/view
+date: 2026-05-26
+categories:
+  - Society & Politics
+tags:
+  - campaigning
+  - communication
+image: /assets/images/what-if.jpg
+image_artist: Altin Furxhi
+image_source: https://www.saatchiart.com/en-de/art/Painting-Supermarket/396399/7658844/view
 ---
-
 My inbox is full of campaign emails asking for donations, volunteers, or other forms of support. The problem is that most of them fail to inspire action. They may be worthy causes, but their communications rarely make a convincing case for me to set aside a few hours or reach for my credit card. To separate the campaigns that truly deserve support from those that don't, I have developed “The Supermarket Test.”
 
 We are all busy juggling competing demands and priorities. As a result, campaign communications must be clear, concise, and immediately relevant to the interests of the audience they are trying to reach. But relevance alone is not enough. Effective communication must also inspire people to act. It must create a sense of urgency, importance, or personal connection that moves someone from simply reading the message to supporting the cause.

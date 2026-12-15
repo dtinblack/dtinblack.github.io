@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Poverty - Ask The Past About Its Future
-description: "Learning from the effectiveness of previous policies."
-modified: 2023-05-26
-tags: [Poverty, The Big Issue]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/making-poverty-history.jpg
-  credit: Chioma Ebinama
-  creditlink: https://salon94.com/artists/chioma-ebinama/
+date: 2023-05-26
+categories:
+  - Society & Politics
+tags:
+  - poverty
+  - politics
+  - wildlife
+  - business
+image: /assets/images/making-poverty-history.jpg
+image_artist: Chioma Ebinama
+image_source: https://salon94.com/artists/chioma-ebinama/
 ---
-
 Will poverty ever be made history? [Lord Bird](https://www.bigissue.com/opinion/john-birds-all-party-parliamentary-group-is-coming-together-to-make-poverty-history/) hopes so and in an attempt to eradicate poverty he has created an all party group in Westminster to tackle the problem. However, the group must ask some searching questions about previous government policies so that the same mistakes will not be repeated.
 
 [The all party group's](https://publications.parliament.uk/pa/cm/cmallparty/230517/business-responses-to-social-crises.htm) stated aim is to: "... bring entrepreneurialism to the heart of government, looking at how funding structures could break the cycle of poverty rather than reinforce it. We work with business-minded organisations invested in creating long-term solutions that lift people out of poverty and into self-sufficiency." For many years [Lord Bird](https://www.appgfuturegenerations.com/post/time-to-tackle-the-difficult-social-problems-which-are-the-root-cause-of-poverty-lord-john-bird) has argued that instead of pouring taxpayer’s money into tackling the symptoms of poverty, it should solve the more difficult social problems at their root cause. He illustrates his argument with the statistic that [80% of the social pound](https://www.london.edu/news/big-issue-founder-dismantle-poverty-1133) is spent on helping the poor get through that day or that month. His approach to eliminating poverty aligns with its aim of the The Big Issue, which he started in 1991, to give people a "hand up, not a hand out". In general, tax papers money should be spent on developing peoples potential so that they can contribute to the rest of society rather than keeping them stuck in poverty.

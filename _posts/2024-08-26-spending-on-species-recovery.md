@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Government Spending on Species Recovery
-description: "Efficient use of tax payers money in species recovery."
-modified: 2024-08-26
-tags: [Biodiversity, UK Government]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/spending-on-species-recovery.jpg
-  credit: Lucia Lovatt
-  creditlink: https://www.paintingsbylucia.co.uk/product-page/dormouse
+date: 2024-08-26
+categories:
+  - Nature & Environment
+tags:
+  - biodiversity
+  - politics
+  - community
+  - decision-making
+image: /assets/images/spending-on-species-recovery.jpg
+image_artist: Lucia Lovatt
+image_source: https://www.paintingsbylucia.co.uk/product-page/dormouse
 ---
-
 Standing in the middle of a local wood wondering how it could be managed to recover its biodiversity, a thought suddenly came to mind - is there any help from the UK government? Trying to answer the question proved to be as complex as the habitat I was standing in.
 
 As a tax payer I am always interested in where our money is going. The decision about how it is spent is down to politicians and civil servants; I have very little say. One area that I am interested in is how much of tax payer's money is being spent on recovering the UK's badly depleted biodiversity. When a £25 m [Species Survival Fund](https://www.gov.uk/government/news/putting-nature-on-road-to-recovery-with-species-survival-fund) was announced, I was intrigued about how much of the money was going to reach the frontline of nature conservation. What was behind my interest is a simple question: for every pound that the government spends how much of it actually gets to the people who are working hard to try and save our biodiversity? For example, it costs [HMRC](https://assets.publishing.service.gov.uk/media/64e34f1c3309b700121c9baa/HMRC_annual_report_and_accounts_2022_to_2023.pdf) just under one pence to collect and redistribute our money. For £1 taken in tax, 99p is available to go onto the next stage in its expenditure but how much actually gets to the frontline - is it 75p, 50p, or less? There are three broad questions: how is funding allocated to particular problems, how much of every pound announced actually gets to the people on the frontline, and once it get there how well is it being spent?

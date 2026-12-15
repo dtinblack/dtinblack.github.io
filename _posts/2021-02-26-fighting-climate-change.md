@@ -1,14 +1,15 @@
 ---
 layout: post
 title: We Can All Fight Climate Change
-description: "What individuals can do to fight climate change."
-modified: 2021-02-26
-tags: [Climate Change, Greta Thunberg]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/fighting-climate-change.jpg
-  credit: Richard Mia
-  creditlink: https://www.nrdc.org/stories/resistance-your-backyard
+date: 2021-02-26
+categories:
+  - Nature & Environment
+tags:
+  - climate-change
+  - politics
+image: /assets/images/fighting-climate-change.jpg
+image_artist: Richard Mia
+image_source: https://www.nrdc.org/stories/resistance-your-backyard
 ---
 In 2018 the [IPPC confirmed that climate change](https://www.theguardian.com/environment/2018/oct/08/global-warming-must-not-exceed-15c-warns-landmark-un-report) is having an impact on the weather.  In response, governments and large multinational companies have been making plans to meet a net-zero carbon target by 2050. But is it going to be too late?
 

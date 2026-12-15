@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Lessons For The Future
-description: "What I have learned from writing my blog for over five years."
-modified: 2021-04-26
-tags: [Blog, Wittgenstein, Jekyll, Google]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/lessons-and-future-of-blog.jpg
-  credit: Anca Szilagyi
-  creditlink: https://blog.pshares.org/writing-with-abstract-art/
+date: 2021-04-26
+categories:
+  - People & Learning
+tags:
+  - innovation
+  - communication
+  - computing
+  - business
+image: /assets/images/lessons-and-future-of-blog.jpg
+image_artist: Anca Szilagyi
+image_source: https://blog.pshares.org/writing-with-abstract-art/
 ---
-
 After writing this blog for over five years I felt that it was a good time to look back and gather a few lessons for its future direction.
 
 When I started the blog I had two aims: improve my writing skills and develop the discipline of publishing something on a regular basis. I am from a generation whose education missed out on the importance of grammar to express ideas clearly.  I have struggled ever since. The title of the blog is - Thinking Out Loud - which describes the impact of ideas on how we live and therefore it is important to describe those ideas clearly. Also, talking to many would-be-bloggers it was clear that after about three or four posts they'd run out of steam and stopped. I wanted to challenge myself to keep going. I was not targeting any particular audience which is at odds with the normal motivation of a blogger who is trying to establish the writer in the public consciousness either to promote themselves or a business that is related to them. There are thousands, if not  millions, of posts published every minute on the web.  Therefore, I decided to keep mine down to a two to three minute read; in other words something that could be read while having a coffee. This meant that each post had to engage the reader quickly and make its point clearly - another challenge! To give myself a chance of maintaining the post frequency I kept them at one post per month. This gave me enough time to explore ideas before putting pen to paper ( yes I draft ideas on paper! ).

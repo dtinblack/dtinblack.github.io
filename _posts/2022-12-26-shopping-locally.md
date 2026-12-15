@@ -1,16 +1,16 @@
 ---
 layout: post
 title: Investing In Local Shops
-description: "The benefits of shopping locally."
-modified: 2016-11-26
-tags: [Carbon Miles, Independent Businesses, Local Shops]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/shopping-locally.jpg
-  credit: Henri Matisse
-  creditlink: https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540
+date: 2022-11-26
+categories:
+  - Society & Politics
+tags:
+  - community
+  - business
+image: /assets/images/shopping-locally.jpg
+image_artist: Henri Matisse
+image_source: https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540
 ---
-
 It is that time of the year when Christmas presents need to be bought. But the decision as to whether to buy online or from our local shops was a dilemma.
 
 On the surface the dilemma is easily resolved. Online shopping is cheaper and convenient. Click on the web site and a few days later a package appears on the doorstep. No walking along the high street searching for a present. But with the recent disruption to the mail by the postal strikes and delivery companies failing to deliver parcels on time then the convenience part of the online shopping equation was under question.

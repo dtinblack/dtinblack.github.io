@@ -1,11 +1,15 @@
 ---
 layout: post
 title: Using The Web To Learn
-description: "Advice on using the web to learn about a subject"
-modified: 2016-11-26
-tags: [Learning, Self-Learning, WWW, BBC]
+date: 2017-07-26
+categories:
+  - People & Learning
+tags:
+  - computing
+  - learning
+  - business
+  - reading
 ---
-
 <p>On a good day I can answer two of the questions that come up during the BBC's programme <a href="https://www.bbc.co.uk/programmes/b006t6l0">University Challenge</a>:
 the quiz where university students answer questions on a wide range of subjects. Using my smart phone I can answer more - it depends on how fast and accurate I can type ! Answering questions using the web is a powerful thing. But what if I want to learn more about a subject ?
 </p>

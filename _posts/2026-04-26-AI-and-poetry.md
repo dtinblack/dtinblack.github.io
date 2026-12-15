@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Poet or AI?
-description: "Can AI replace poets?"
-modified: 2026-04-26
-tags: [AI, Poetry]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/AI-and-poetry.jpg
-  credit: Corné Akkers
-  creditlink: https://www.saatchiart.com/en-de/art/Painting-Cubistic-Spring-at-Voorburg-05-05-16/80200/2967727/view
+date: 2026-04-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - creativity
+  - culture
+  - communication
+image: /assets/images/AI-and-poetry.jpg
+image_artist: Corné Akkers
+image_source: https://www.saatchiart.com/en-de/art/Painting-Cubistic-Spring-at-Voorburg-05-05-16/80200/2967727/view
 ---
-
 AI is taking over many aspects of our lives, including creating works of art. Can this be true? Let's go and knock on Alan Turing's door and ask him.
 
 Alan Turing, developed a test to answer the question: Can machines think? The test, called the [Imitation Game](https://phil415.pbworks.com/f/TuringComputing.pdf), replaces the question with a practical test of intelligent behaviour. It involves a human judge who communicates (usually via text) with another human and a machine behind a wall. The judge asks questions and receives answers, and shape must determine which is the machine and which is the human. Although Turing's test was about intelligent behaviour the same approach can be taken to test creativity. So let's set up an experiment where you the reader are the judge, and you have to decide which of the following poems were written by AI.

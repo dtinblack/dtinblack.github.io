@@ -1,11 +1,13 @@
 ---
 layout: post
 title: “The Nobel Prize for Mathematics is …”
-description: "The case for a Mathematics Nobel Prize."
-modified: 2017-06-26
-tags: [Mathematics, Nobel Prize]
+date: 2016-06-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - computing
 ---
-
 <p>
 Dear Nobel Prize Committee Members,
 </p>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-GB' }}">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>
+    {% if page.title %}
+      {{ page.title }} · {{ site.title }}
+    {% else %}
+      {{ site.title }}
+    {% endif %}
+  </title>
+
+  <link rel="stylesheet"
+        href="{{ '/assets/main.css' | relative_url }}">
+
+  {% if page.mathjax %}
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+  </script>
+
+  <script async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+  </script>
+  {% endif %}
+
+<!-- the following line added so that it includes custom-head.html -->
+
+  {% include custom-head.html %}
+
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="site-title"
+         href="{{ '/' | relative_url }}">
+        {{ site.title }}
+      </a>
+      <nav class="site-nav">
+
+       <a class="page-link"
+          href="{{ '/about/' | relative_url }}">
+         About
+       </a>
+
+       <a class="page-link"
+          href="{{ '/subjects/' | relative_url }}">
+         Subjects
+       </a>
+
+       <a class="page-link"
+          href="{{ '/tags/' | relative_url }}">
+         Tags
+       </a>
+
+       <a class="page-link"
+          href="{{ '/archive/' | relative_url }}">
+         Archive
+       </a>
+
+       <a class="page-link"
+          href="{{ '/licence/' | relative_url }}">
+         Licence
+       </a>
+
+     </nav>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <div class="wrapper">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="wrapper footer-inner">
+
+   <div class="footer-title">
+     {{ site.title }}
+   </div>
+
+   <div class="footer-description">
+     Exploring ideas, questioning assumptions, finding connections.
+   </div>
+
+   <div class="footer-meta">
+     © {{ 'now' | date: "%Y" }} {{ site.title }} ·
+     <a href="{{ '/licence/' | relative_url }}">
+       CC BY 4.0
+     </a>
+   </div>
+
+   </div>
+
+  </footer>
+
+<!--
+
+    <div class="wrapper footer-inner">
+
+      <div class="footer-title">
+        {{ site.title }}
+      </div>
+
+      <div class="footer-description">
+        Exploring ideas, questioning assumptions, finding connections.
+      </div>
+
+      <div class="footer-meta">
+        © {{ 'now' | date: "%Y" }} {{ site.title }}
+      </div>
+
+    </div>
+
+  </footer>
+
+-->
+
+</body>
+
+</html>

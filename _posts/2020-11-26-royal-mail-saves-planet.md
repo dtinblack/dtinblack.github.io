@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Royal Mail Could Save The Planet
-description: "How the Royal Mail could adapt to reduce carbon miles"
-modified: 2020-11-26
-tags: [Royal Mail, Carbon Miles, Environment]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/royal-mail-saves-planet.jpg
-  credit: Wired
-  creditlink: https://www.wired.com/story/electric-delivery-vans-tesla-stock-car-news/
+date: 2020-11-26
+categories:
+  - Nature & Environment
+tags:
+  - business
+  - community
+  - environment
+  - farming
+image: /assets/images/royal-mail-saves-planet.jpg
+image_artist: Wired
+image_source: https://www.wired.com/story/electric-delivery-vans-tesla-stock-car-news/
 ---
-
 The search for the perfect egg to fry with bacon and tomatoes brought us to a local farm shop. What an egg! But there is a conflict with our environmental concerns.
 
 The farm shop is about 3 miles away from where we live. On a good day it is walkable which is very enjoyable because some of the journey takes us through a countryside full of wildlife activity. But when the weather has taken a turn for the worse a hop in the car is required which is bad for the environment. The farmer can deliver to the village but a minimum order is required and they only deliver once a week. If our perfect fry up has a future then a new way needs to be developed to transport local produce at minimal [carbon footprint](https://www.carbonfootprint.com/).

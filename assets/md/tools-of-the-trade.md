@@ -2,13 +2,10 @@
 layout: post
 title: Tools Of The Trade
 description: "List of helpful websites to improve writing."
-modified: 2016-11-26
-tags: [Word Count, Point Of View, Titles, Punctuation]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/ten-tips-for-blogs.jpg
-  credit: Unsplash
-  creditlink: https://unsplash.com/search/photos/pen-and-paper
+modified: 2016-01-26
+image: /assets/images/ten-tips-for-blogs.jpg
+image_artist: Unsplash
+image_source: https://unsplash.com/search/photos/pen-and-paper
 ---
 
 I have found the following information useful in improving the readability of my posts:

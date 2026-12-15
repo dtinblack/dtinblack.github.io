@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Revolution In The Hedgerow
-description: "Recovering biodiversity through improved hedgerow management."
-modified: 2016-11-26
-tags: [Farming, Hedgerows, Biodiversity]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/hedgerow-revolution.jpg
-  credit: Gerry Halpin
-  creditlink: https://gerryhalpin.co.uk/paintings/winter-hedgerow/
+date: 2024-11-26
+categories:
+  - Nature & Environment
+tags:
+  - biodiversity
+  - farming
+  - wildlife
+  - politics
+image: /assets/images/hedgerow-revolution.jpg
+image_artist: Gerry Halpin
+image_source: https://gerryhalpin.co.uk/paintings/winter-hedgerow/
 ---
-
 Over the years of cycling through the countryside I have seen many changes in farming practice.  Recently I have picked up on a trend which could be the solution to the conflict between producing food and recovering biodiversity.
 
 Cycling along the hilly Dorset lanes it is clear that there is a wide variation in the height and width of the hedgerows. They can range from what I call a 'crew cut', where they are cut to within an inch of their lives, to a 'I need to get the job done' when I usually get a puncture from the sharp thorns. Trees are dotted about the countryside, but their position looks random.  It is all very haphazard.  The current state of the hedgerows offer some habitat for the usual suspects: robins, blackbirds, sparrows and chaffinches. The trees are dominated by wood pigeons and crows. If I ever came across a [yellow hammer](https://www.rspb.org.uk/birds-and-wildlife/yellowhammer) I would fall off my bike in shock! Over the last two to three years I have seen more deer than rabbits, and I have yet to spot a hedgehog or fox. But what I am starting to see is that a few hedgerows are being laid which is where the hedge stems are laid at an angle to thicken their base which invigorates growth. I believe this is an early sign that some farmers and landowners are beginning to take hedgerow management seriously.

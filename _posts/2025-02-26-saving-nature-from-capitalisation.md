@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Saving Nature From Capitalisation?
-description: "Capitalisation of nature will fail biodiversity."
-modified: 2025-02-26
-tags: [Biodiversity]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/saving-nature.jpg
-  credit: Andrew Walaszek
-  creditlink: https://www.saatchiart.com/en-gb/art/Painting-Biodiversity-loss/966125/8546611/view
+date: 2025-02-26
+categories:
+  - Nature & Environment
+tags:
+  - biodiversity
+  - politics
+  - risk
+image: /assets/images/saving-nature.jpg
+image_artist: Andrew Walaszek
+image_source: https://www.saatchiart.com/en-gb/art/Painting-Biodiversity-loss/966125/8546611/view
 ---
-
 There's growing concern that the decline in nature will have an adverse effect on the UK's financial system. But managing this risk is based on a flawed analysis.
 
 The UK government has started to wake up to the decline in nature because of its affect the stability of the financial system. In a recent [letter](https://cieem.net/bank-of-england-told-to-consider-nature-related-risks/) from the UK [Chancellor of the Exchequer](https://www.gov.uk/government/people/rachel-reeves), to the [Governor of the Bank of England](https://www.bankofengland.co.uk/about/people/andrew-bailey/biography) it was stressed that the climate and nature crisis is the greatest long-term global challenge that the UK faces and that it should be included in their analysis of risk to the financial stability of the country.  Along with government concerns there is a growing consultancy industry with companies whose names include ['Nature Capital'](https://www.worldbank.org/en/topic/natural-capital) or 'Green Finance', which is a sign that the topic is slowly moving up the country's political and business agendas.  

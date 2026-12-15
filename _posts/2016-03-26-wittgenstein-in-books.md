@@ -1,16 +1,17 @@
 ---
 layout: post
 title: The Best Books About Wittgenstein
-description: "Book recommendations for an introduction to Wittgenstein."
-modified: 2016-01-26
-tags: [Wittgenstein, Philosophy, Books]
-image:
-  feature: features/wittgenstein-in-books.jpg
-  credit:
-  creditlink:
-  background: backgrounds/wittgenstein-in-books.jpg
+date: 2016-03-26
+categories:
+  - Philosophy
+tags:
+  - reading
+  - Wittgenstein
+  - philosophy
+image: /assets/images/wittgenstein-in-books.jpg
+image_artist:
+image_source:
 ---
-
 <p>
 There is a danger when recommending books on a subject: too difficult and the reader will not get
 past the first few pages, too easy and they will start to get bored and wonder why they should bother. This fine line becomes precarious when recommending books about the philosopher Ludwig Wittgenstein.

@@ -1,14 +1,17 @@
 ---
 layout: post
 title: No Future Without Science
-description: "Environmental campaigners need to refocus on science."
-modified: 2025-12-26
-tags: [Climate Change, Biodiversity Loss, Environment]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/science-and-action.jpg
-  credit: Duwamish River Community Hub
-  creditlink: https://smea.uw.edu/currents/the-power-of-visualizing-environmental-science-through-art/
+date: 2025-12-26
+categories:
+  - People & Learning
+tags:
+  - science
+  - campaigning
+  - climate-change
+  - mathematics
+image: /assets/images/science-and-action.jpg
+image_artist: Duwamish River Community Hub
+image_source: https://smea.uw.edu/currents/the-power-of-visualizing-environmental-science-through-art/
 ---
 In an interview with broadcaster and environmental campaigner [Chris Packham](https://en.wikipedia.org/wiki/Chris_Packham), many themes emerged about the lack of progress in combating climate change and biodiversity loss. One stood out; most MPs ignore science. How can environmental campaigners change the situation?
 

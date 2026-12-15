@@ -1,16 +1,15 @@
 ---
 layout: post
 title: The Barista Paradox
-description: "paradoxes are examples of philosophical problems."
-modified: 2025-08-26
-tags: [Wittgenstein, Paradoxes]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-barista-paradox.jpg
-  credit: Coffee Bean Shop
-  creditlink: https://coffeebeanshop.co.uk/products/deluxe-hessian-sack
+date: 2025-08-26
+categories:
+  - Business & Innovation
+tags:
+  - philosophy
+image: /assets/images/the-barista-paradox.jpg
+image_artist: Coffee Bean Shop
+image_source: https://coffeebeanshop.co.uk/products/deluxe-hessian-sack
 ---
-
 When I came across The Barista Paradox, I started to imagine a queue of puzzled people standing outside my favourite café. Would it's door open or not?
 
 The Barista Paradox is as follows: in a small town there is one [barista](https://en.wikipedia.org/wiki/Barista), where the rule is that they make coffee for those people, and only those people, who don't make it for themselves. But, who makes coffee for the barista? There are two situations:

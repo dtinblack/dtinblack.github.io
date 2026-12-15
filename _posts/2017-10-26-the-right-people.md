@@ -1,12 +1,13 @@
 ---
 layout: post
 title: A Formula From Success
-description: "A formula for successfully managing people and assets."
-modified: 2016-11-26
-tags: [People, Assets, Value]
+date: 2017-10-26
+categories:
+  - Business & Innovation
+tags:
+  - business
 mathjax: true
 ---
-
 <p>A formula for a successful business is a very rare thing - it is never that simple! But when a successful one emerges then it is worth a look.
 </p>
 

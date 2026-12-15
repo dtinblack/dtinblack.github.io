@@ -1,14 +1,14 @@
 ---
 layout: post
 title: Climate Crisis Is Not Covid
-description: "Arguments that Covid and Climate change are the same is fallacious."
-modified: 2021-12-26
-tags: [Covid, Climate Crisis, Critical Analysis]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/covid-and-climate-crisis.jpg
-  credit: Columbia Public Policy Review
-  creditlink: https://www.columbiapublicpolicyreview.org/2020/05/covid-19-and-climate-change-understanding-the-pandemic-to-carry-out-climate-action/
+date: 2021-12-26
+categories:
+  - Nature & Environment
+tags:
+  - health
+image: /assets/images/covid-and-climate-crisis.jpg
+image_artist: Columbia Public Policy Review
+image_source: https://www.columbiapublicpolicyreview.org/2020/05/covid-19-and-climate-change-understanding-the-pandemic-to-carry-out-climate-action/
 ---
 The quick response of governments around the the world to the Covid pandemic is generating arguments that their response to the Climate Crisis should be the same. But how strong are the arguments?
 

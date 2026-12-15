@@ -1,16 +1,15 @@
 ---
 layout: post
 title: The Skill Of Listening
-description: "The importance of listening"
-modified: 2019-06-26
-tags: [Listening, Aristotle]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/art-of-listening.jpg
-  credit: Executive Secretary
-  creditlink: https://executivesecretary.com/the-art-of-listening/
+date: 2019-06-26
+categories:
+  - People & Learning
+tags:
+  - communication
+image: /assets/images/art-of-listening.jpg
+image_artist: Executive Secretary
+image_source: https://executivesecretary.com/the-art-of-listening/
 ---
-
 Every time I take our car in for its annual [MOT](https://en.wikipedia.org/wiki/MOT_test) I am always intrigued about what the retailer will try and sell me. But recently I misheard their latest sales pitch which created lots of frustration.
 
 The service assistant spotted that our vehicle was over four years old and they would look to see if there were any deals. I immediately launched into why I wasn't interested in buying a new car at the moment and if I was it would probably be all electric. They replied that the technology continues improving however they would send me some offers via email.

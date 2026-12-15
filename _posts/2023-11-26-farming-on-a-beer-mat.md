@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Future Of Farming On A Beer Mat
-description: "Identifying the key issues facing farming."
-modified: 2023-11-26
-tags: [Farming, Climate Crisis, Inequality]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/farming-on-a-beer-mat.jpg
-  credit: WIRED
-  creditlink: https://www.wired.com/story/abandoned-farms-are-a-hidden-resource-for-restoring-biodiversity/
+date: 2023-11-26
+categories:
+  - Nature & Environment
+tags:
+  - farming
+  - politics
+  - food
+  - biodiversity
+image: /assets/images/farming-on-a-beer-mat.jpg
+image_artist: WIRED
+image_source: https://www.wired.com/story/abandoned-farms-are-a-hidden-resource-for-restoring-biodiversity/
 ---
-
 Rather than writing another post about farming I decided to set myself a challenge. Could I write a strategy for faming that would fit onto a beer mat?
 
 Farming is a complex activity which can range from the daily routine of feeding animals to making long term decisions about investing in new buildings and equipment. It is the first stage in an even more complex food chain that eventually delivers food, mainly via supermarkets, to our plates. Therefore trying to develop a strategy that can be scribbled on something the size of a beer mat would seem foolhardy. But if farming is ever going to have its fare share in the ongoing discussion about its future it needs to have a clear view on what it needs to achieve.  The 'strategy on a beer mat' exercise forces this discussion to concentrate on what is really important rather than being pulled in different directions by the swirl of self-opinionated noise that fills the media.

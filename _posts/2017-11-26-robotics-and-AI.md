@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Limits Of Robotics and AI
-description: "The limits of Robotics and AI."
-modified: 2017-11-26
-image:
-  background: backgrounds/robotics-and-AI.jpg
-  feature: features/robotics-and-AI.jpg
-  credit: SiNGLEGADGET
-  creditlink: https://medium.com/singlegadget/the-future-of-humanoid-autonomous-robots-1ae6ff808f29
-tags: [Robotics, AI, Driverless Cars, Education, Health]
+date: 2017-11-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - learning
+  - computing
+  - decision-making
+image: /assets/images/robotics-and-AI.jpg
+image_artist: SiNGLEGADGET
+image_source: https://medium.com/singlegadget/the-future-of-humanoid-autonomous-robots-1ae6ff808f29
 ---
-
 I knew that I had asked the wrong question. The toolbox thumped onto the floor and the top was slammed open. I would not ask again.
 
 It was Friday morning and there had been a slow drip of water through the light fitting in the sitting room. I guessed it was from the upstairs shower. But I am no expert so I called our plumber Paul who arrived promptly. He has repaired many leaks over the years as well as installing new showers and bathrooms in our house. However, just that morning, I had been reading about robotics and Artificial Intelligence ( AI ) and how they would take over all of our jobs. This had prompted me to ask "Do you think plumbers will ever be replaced by a robot?"

@@ -1,16 +1,16 @@
 ---
 layout: post
 title: The Future Of Food
-description: "Returning to local produce."
-modified: 2022-07-26
-tags: [Food, Keith Floyd, Potatoes]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/floyd-on-the-future.jpg
-  credit: Hester Coetzee
-  creditlink: Hester Coetzee
+date: 2022-07-26
+categories:
+  - Nature & Environment
+tags:
+  - food
+  - community
+image: /assets/images/floyd-on-the-future.jpg
+image_artist: Hester Coetzee
+image_source: Hester Coetzee
 ---
-
 In a search to find something to watch on the TV we stumbled across an old programme about cooking. It was [Floyd In France](https://www.bbc.co.uk/iplayer/episodes/b03j86yd/floyd-on-france), where Keith Floyd cooked his way around various regions of France. Although first broadcast over 30 years ago there is one theme running through it that is very relevant today.
 
 [Keith Floyd](https://en.wikipedia.org/wiki/Keith_Floyd) was a restaurateur and television personality who hosted televison cooking shows and wrote many books that combined cooking and travel.  His flambouyant presentation style opened up cooking to many millions.  Aided by a glass of wine and catch phrases such as "camera on the food Clive not me!" he is still remembered by many people to this day. His breakthrough series was Floyd on France which brought him into mainstream televison.  In the series he cooked regional dishes in family kitchens, restaurants and on boats! He made cooking fun. A major theme that came through the programme, and all of the others that the he presented over a [25 year period](https://en.wikipedia.org/wiki/Works_of_Keith_Floyd), was producing delicious meals using local produce bought at local markets and produced by local farmers. Spin the clock forward to today where the world is in the grip of a Climate Crisis then the word 'local' means very low carbon miles.

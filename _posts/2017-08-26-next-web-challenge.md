@@ -1,11 +1,13 @@
 ---
 layout: post
 title: The Next Challenge For The Web ?
-description: "A challenge to search engine companies to improve the educational potential of the web."
-modified: 2016-11-26
-tags: [World Wide Web, Learning, Knowledge]
+date: 2017-08-26
+categories:
+  - AI & Computing
+tags:
+  - computing
+  - learning
 ---
-
 <p>
 I use the web as a source for learning - see
 <a href="https://dtinblack.github.io/learn-to-learn/">Using The Web To Learn</a> - about a wide range of subjects: making sourdough bread;  writing software to analyse a shopping basket; or understanding why football teams are no longer using the 4-4-2 formation. However, there is one area that needs to be improved: access to relevant information based on my level of knowledge about a subject.

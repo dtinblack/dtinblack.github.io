@@ -1,27 +1,33 @@
 source "https://rubygems.org"
 
-gem "json"
-gem "jekyll", "3.9.0" # may need to switch to a specific version
-gem "jekyll-sitemap"
-gem "jekyll-feed"
-gem "jekyll-paginate"
-gem "jekyll-gist"
-gem "faraday-retry"
+# Hello! This is where you manage which Jekyll version is used to run.
+# When you want to use a different version, change it below, save the
+# file and run `bundle install`. Run Jekyll with `bundle exec`, like so:
+#
+#     bundle exec jekyll serve
+#
+# This will help ensure the proper Jekyll version is running.
+# Happy Jekylling!
+gem "jekyll", "3.9.0"
 
-#  gem "jekyll", "3.9.0" - version that works with Github Pages
+# This is the default theme for new Jekyll sites. You may change this to anything you like.
+gem "minima", "~> 2.0"
 
-# added after update of operating system
+# If you want to use GitHub Pages, remove the "gem "jekyll"" above and
+# uncomment the line below. To upgrade, run `bundle update github-pages`.
+# gem "github-pages", group: :jekyll_plugins
+
+# If you have any plugins, put them here!
+group :jekyll_plugins do
+  gem "jekyll-feed", "~> 0.6"
+end
+
+# kramdown v2 ships without the gfm parser by default. If you're using
+# kramdown v1, comment out this line.
+gem "kramdown-parser-gfm"
 
 gem "csv"
 gem "base64"
-
-# overcoming specifc errors
-
-gem "logger"
-gem "ostruct"
 gem "bigdecimal"
-
-# to overcome an error reading a method
-
-gem "webrick", "1.9.2"
-gem "kramdown-parser-gfm"
+gem "webrick"
+gem "jekyll-sitemap"

@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Sustainable Consumer
-description: "TBD"
-modified: 2020-03-26
-tags: [Davos, Economic Forum]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-sustainable-consumer.jpg
-  credit: UTZ
-  creditlink: https://utz.org/better-business-hub/sourcing-sustainable-products/sustainability-no-longer-novelty-outstrips-conventional-markets/
+date: 2020-03-26
+categories:
+  - Nature & Environment
+tags:
+  - sustainability
+  - business
+  - environment
+  - farming
+image: /assets/images/the-sustainable-consumer.jpg
+image_artist: UTZ
+image_source: https://utz.org/better-business-hub/sourcing-sustainable-products/sustainability-no-longer-novelty-outstrips-conventional-markets/
 ---
-
 At a recent meeting of the World Economic Forum in Davos, HRH Prince of Wales delivered a [keynote speech](https://www.princeofwales.gov.uk/speech/keynote-speech-delivered-hrh-prince-wales-world-economic-forum-davos-switzerland) about combating climate change. In the speech one statistic caught my attention: "With consumers controlling an estimated 60% of global G.D.P., people around the world have the power to drive the transformation to [sustainable markets](https://en.wikipedia.org/wiki/Sustainable_markets)." As a consumer do I really have the power to change the world for the better?
 
 The speech was aimed at governments, businesses and other organisations and was strategic in nature but what is needed is a translation from the high level ideas into to what it means for how we spend our money. The first question that I asked was do I really control 60% of my income? A quick [back-of-the-envelop calculation](https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation) using some average numbers:

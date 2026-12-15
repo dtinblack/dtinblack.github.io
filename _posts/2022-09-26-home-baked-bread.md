@@ -1,16 +1,18 @@
 ---
 layout: post
 title: The Great Bread Challenge
-description: "Advantages of home baked bread."
-modified: 2022-09-26
-tags: [Bread, Supermarkets, Health, Wellbeing]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/home-baked-bread.jpg
-  credit: maha rukab
-  creditlink: https://www.saatchiart.com/en-gb/art/Painting-The-Bread-of-Life/671805/7485871/view
+date: 2022-09-26
+categories:
+  - Nature & Environment
+tags:
+  - food
+  - business
+  - farming
+  - health
+image: /assets/images/home-baked-bread.jpg
+image_artist: maha rukab
+image_source: https://www.saatchiart.com/en-gb/art/Painting-The-Bread-of-Life/671805/7485871/view
 ---
-
 I enjoy baking my own bread for myself and family but with the [cost of living crisis](https://www.theguardian.com/business/cost-of-living-crisis) is it a luxury that we can still afford?
 
 How I started baking bread is lost in the past. It probably was when somebody in a newspaper praised bread made from a bread machine.  Eventually we bought one and the taste and texture of the loaf was much better than anything bought.  After a couple of years I started wondering if I could bake my own bread without a machine.  I bought a few second hand books  on the subject and turned out my first loaf which was well received by my family.   After a while, I started reading books by famous bakers such as [Richard Bertinet](https://www.thebertinetkitchen.com/) then milk loaves, seeded bread and brioche started to appear on the table. Feeling confident in my bread production I took a deep breath and had a go at the holy grail of baking bread - sourdough! Now I enjoy experimenting with my own recipes. But with increasing costs of flour, butter and electricity is it a luxury?

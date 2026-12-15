@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Ten Tips For Blogging
-description: "Lessons learned from blogging."
-modified: 2016-11-26
-tags: [Blogging, Posts]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/ten-tips-for-blogs.jpg
-  credit: Unsplash
-  creditlink: https://unsplash.com/search/photos/pen-and-paper
+date: 2016-01-26
+categories:
+  - People & Learning
+tags:
+  - reading
+  - innovation
+  - communication
+  - business
+image: /assets/images/ten-tips-for-blogs.jpg
+image_artist: Unsplash
+image_source: https://unsplash.com/search/photos/pen-and-paper
 ---
-
 <p>
 Over the years of writing posts for this blog I have learned lots of lessons. The following are the ones that I return to when my posts have lost their way.
 </p>

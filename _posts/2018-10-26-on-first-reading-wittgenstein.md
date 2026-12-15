@@ -1,14 +1,17 @@
 ---
 layout: post
 title: On First Reading Wittgenstein
-description: "TBD"
-modified: 2018-10-26
-tags: [Wittgenstein, Tractatus Logico-Philosophicus, Philosophical Investigations, Mathematics]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/on-first-reading-wittgenstein.jpg
-  credit: Delaware County Library
-  creditlink: https://www.delcolibraries.org/book-clubs-bag
+date: 2018-10-26
+categories:
+  - Philosophy
+tags:
+  - mathematics
+  - reading
+  - philosophy
+  - Wittgenstein
+image: /assets/images/on-first-reading-wittgenstein.jpg
+image_artist: Delaware County Library
+image_source: https://www.delcolibraries.org/book-clubs-bag
 ---
 Over the years, a handful of books have pointed my curiosity in new directions. But there is one book that is still opening up new areas to explore.
 

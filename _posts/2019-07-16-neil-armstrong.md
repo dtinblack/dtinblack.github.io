@@ -1,16 +1,16 @@
 ---
 layout: post
 title: The First Engineer on the Moon
-description: "The inspiration of Neil Armstrong's engineering background."
-modified: 2019-07-26
-tags: [Neil Armstrong, Apollo 11, Engineering, Climate Change]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/neil-armstrong.jpg
-  credit: BBC News
-  creditlink: https://www.bbc.co.uk/news/science-environment-48232627
+date: 2019-07-26
+categories:
+  - People & Learning
+tags:
+  - engineering
+  - computing
+image: /assets/images/neil-armstrong.jpg
+image_artist: BBC News
+image_source: https://www.bbc.co.uk/news/science-environment-48232627
 ---
-
 When Neil Armstrong safely landed himself and Buzz Aldrin on the surface of the moon in 1969, he was rightly hailed as one of the great astronauts. But he was also an inspiration for engineers both young and old and his example is needed even more today for the challenges we face in combating climate change.  
 
 Throughout his life Neil Armstrong was passionate about engineering, in particular aeronautical engineering.  An old school friend recounts the time when they were trying to make their rubber powered model aeroplanes fly longer. His friend gave his plane a few extra turns on the propellor. But Neil wanted a deeper understanding of how the plane flew and built a small wind tunnel in the basement of his home to test his ideas. When it was switched on it shook the house!  His first flight was at age 16 years and he continued flying through his time at university where he studied aerodynamics. He was a combat pilot during the Korean War and when it ended he was a test pilot flying experimental planes such as the [X-15](https://en.wikipedia.org/wiki/North_American_X-15) where he caught the attention of NASA. After the successful moon landing he went back to academia and headed the Department of Aeronautics at [Cincinati University](https://digital.libraries.uc.edu/exhibits/ceas/armstrong/).

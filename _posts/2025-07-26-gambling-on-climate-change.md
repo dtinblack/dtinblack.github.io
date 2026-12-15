@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Gambling on Climate Change
-description: "TBD"
-modified: 2025-07-26
-tags: [Climate Change, Gambling]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/gambling-on-climate-change.jpg
-  credit: Julie-AnneGatehouse
-  creditlink: https://www.foundmyself.com/Julie-AnneGatehouse/art/dice-game-abstract/201083
+date: 2025-07-26
+categories:
+  - Nature & Environment
+tags:
+  - climate-change
+  - mathematics
+  - risk
+image: /assets/images/gambling-on-climate-change.jpg
+image_artist: Julie-AnneGatehouse
+image_source: https://www.foundmyself.com/Julie-AnneGatehouse/art/dice-game-abstract/201083
 ---
-
 Increasing swings in extreme weather are happening globally: it is clear that climate change is underway. If I was a gambling person, what odds would be favourable enough to place a bet that we would reach the global target of net-zero greenhouse gases by the end of the century?
 
 Taking up a pen and paper I started carry out a [back-of-the-envelope calculation](https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation) to estimate the odds of reaching net-zero greenhouse gases by the end of the century. As [Sir David Attenborough](https://www.bbc.co.uk/news/science-environment-51123638) constantly reminds us, greenhouse gases are driving climate change which is a product of human activity. [To get a handle](https://www.merriam-webster.com/dictionary/get%2Fhave%20a%20handle%20on) on calculating our impact, I broke it into the following factors: population growth, technology development, climate policy, energy transition, and geopolitical stability.

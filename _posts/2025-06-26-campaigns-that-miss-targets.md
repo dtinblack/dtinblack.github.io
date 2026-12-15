@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Why Do Campaigns Miss Their Target?
-description: "Why do many campaigns fail?"
-modified: 2025-06-26
-tags: [Farming, UK Government]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/campaigns-that-miss-targets.jpg
-  credit: Kit Wolf Ghost
-  creditlink: https://www.saatchiart.com/en-mx/print/Painting-Fruits-and-vegetableetables/818599/3589906/view
+date: 2025-06-26
+categories:
+  - Society & Politics
+tags:
+  - campaigning
+  - politics
+  - farming
+  - food
+image: /assets/imagescampaigns-that-miss-targets.jpg
+image_artist: Kit Wolf Ghost
+image_source: https://www.saatchiart.com/en-mx/print/Painting-Fruits-and-vegetableetables/818599/3589906/view
 ---
-
 Most of the campaigns that I have supported have fallen at their early stages. Many have turned out to be sound-bite issues: a lot of coverage in the socials and then they go silent. What is going wrong?
 
 At the end of 2023, I signed up to the campaign [Get Fair About Farming](getfairaboutfarming.co.uk). Its [aim](getfairaboutfarming.co.uk) was to ensure supermarkets buy the UK fruit and vegetables that they were committed to, payed on time, confirmed long-term agreements, defined fair specifications, and honoured agreed prices. It was an important issue because around 49% of UK fruit and vegetable growers feared collapse within the year. A petition with 113,000+ signatures was collected and it was supported by public figures such as Dragon's Den star Deborah Meaden, chef Rick Stein and wildlife TV presenter Chris Packham. The target of the campaign was to strengthen the [Groceries Code Adjudicator](https://www.gov.uk/government/organisations/groceries-code-adjudicator) who is responsible for regulating the relationships between the UK’s largest grocery retailers and their direct suppliers.

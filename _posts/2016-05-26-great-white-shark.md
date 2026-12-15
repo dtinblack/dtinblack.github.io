@@ -1,11 +1,14 @@
 ---
 layout: post
 title: The Great White Shark In 200 Years
-description: "What makes a sustainable business?"
-modified: 2017-09-26
-tags: [sustainability, business, organisations, golf]
+date: 2016-05-26
+categories:
+  - Nature & Environment
+tags:
+  - business
+  - sustainability
+  - wildlife
 ---
-
 <p>
 Sustainability seems to be everywhere: from fish to farming and everything in between. But what does it mean to be a 'sustainable' business ?
 </p>

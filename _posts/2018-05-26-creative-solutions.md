@@ -1,14 +1,17 @@
 ---
 layout: post
 title: Being Creative With A Bear And Honey
-description: "Group creativity technique to solve business problems"
-modified: 2018-05-26
-tags: [Creativity, Problem Solving, Group Techniques, Business Problems]
-image:
-  feature: features/creative-solutions.jpg
-  credit: Brandon T. Brown
-  creditlink: https://brandontbrown.com/products/grizzly-bear-in-snow
-  background: backgrounds/creative-solutions.jpg
+date: 2018-05-26
+categories:
+  - Business & Innovation
+tags:
+  - problem-solving
+  - innovation
+  - creativity
+  - business
+image: /assets/images/creative-solutions.jpg
+image_artist: Brandon T. Brown
+image_source: https://brandontbrown.com/products/grizzly-bear-in-snow
 ---
 Over the years I have been involved in group sessions to develop solutions to business problems but when I heard about a session using a bear I had to find out more.
 
@@ -35,5 +38,20 @@ The group session was a success and PP&L used a helicopter to blow the ice off t
 
 <i>See the attached video for a helicopter blowing snow and ice off a power line using a steam hose:</i>
 
+<div class="video-container">
+  <iframe
+      src="https://www.youtube.com/embed/Q1RsP_yKxek"
+      title="YouTube video"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+</div>
+
+
+<!--
+
 <iframe width="560" height="315" src="//www.youtube.com/embed/Q1RsP_yKxek?enablejsapi=1&origin=https://dtinblack.github.io/"
-frameborder="0"></iframe>  
+frameborder="0"></iframe>
+
+-->

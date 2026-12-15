@@ -1,11 +1,14 @@
 ---
 layout: post
 title: Every Pint Counts!  
-description: "My experience of donating blood"
-modified: 2017-03-26
-tags: [blood, NHS, social media]
+date: 2017-03-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - mathematics
+  - reading
 ---
-
 It was a big decision - should I give up or carry on.
 
 Due to illness, where I needed antibiotics, I could not donate a pint of blood for over a year. However, feeling fit and no signs of the illness returning it was time to get back to regular blood donations. I booked in to my nearest donation centre and was getting ready to attend. But close to the day the session was cancelled and although the <a href="https://www.blood.co.uk/">NHS Give Blood</a>kindly booked me into a session the following week I couldn't attend due to other commitments. So I reached for my trusty <a href="https://itunes.apple.com/gb/app/nhs-give-blood/id534496135?mt=8">NHS Give Blood mobile app<a/>

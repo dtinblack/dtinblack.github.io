@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Dear Wildlife Trusts ...
-description: "Letter to the Wildlife Trusts about biodiversity."
-modified: 2024-11-26
-tags: [Biodiversity, UK Government, The Wildlife Trusts]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/dear-wildlife-trusts.jpg
-  credit: Fine Art Prints
-  creditlink: https://www.amazon.co.uk/Fine-Art-Prints-Abstract-Expressionism/dp/B07N97HW96
+date: 2024-11-26
+categories:
+  - Nature & Environment
+tags:
+  - biodiversity
+  - wildlife
+  - politics
+  - business
+image: /assets/images/dear-wildlife-trusts.jpg
+image_artist: Fine Art Prints
+image_source: https://www.amazon.co.uk/Fine-Art-Prints-Abstract-Expressionism/dp/B07N97HW96
 ---
-
 Dear Wildlife Trusts,
 
 We enjoyed your daily updates from [COP16](https://www.cbd.int/conferences/2024). It was clear from all the people involved that there was a lot optimism about the recovery of [biodiversity](https://www.worldwildlife.org/pages/what-is-biodiversity) around the world. However, as mentioned several times during the updates, there needs to be less talking and more action.

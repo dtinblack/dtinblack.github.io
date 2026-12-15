@@ -1,16 +1,17 @@
 ---
 layout: post
 title: Advice About Discovering Ideas
-description: "Advice about discovering new ideas."
-modified: 2019-09-26
-tags: [Brian MacGee, Philosophy, Ideas]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/brian-macgee-and-ideas.jpg
-  credit: BBC
-  creditlink: https://www.youtube.com/watch?v=L6gocvGMWDs
+date: 2019-09-26
+categories:
+  - Philosophy
+tags:
+  - innovation
+  - philosophy
+  - reading
+image: /assets/images/brian-macgee-and-ideas.jpg
+image_artist: BBC
+image_source: https://www.youtube.com/watch?v=L6gocvGMWDs
 ---
-
 I recently read about the death of [Brain Magee](https://en.wikipedia.org/wiki/Bryan_Magee) the TV presenter, philosopher, broadcaster, politician and author best known for bringing philosophy to a popular audience. I never met him but I wrote to him and he replied.
 
 In the late seventies television had only a couple of channels and the Radio Times could get all of the programmes on two pages! One day I was quickly scanning through the schedule when I came  across [Men of Ideas](https://en.wikipedia.org/wiki/Men_of_Ideas) with Brian Magee. The series introduced the audience to philosophy and particular areas such as Marxist philosophy, the Frankfurt School, the ideas of Noam Chomsky and modern Existentialism; all names that sounded strange to me. During each programme, Brian Magee discussed the ideas of the philosophers with a prominent contemporary philosopher in a way that made it accessible. In the late eighties there was a follow up sreies [The Great Philosophers](https://en.wikipedia.org/wiki/The_Great_Philosophers), which discussed the major historical figures of Western philosophy with fifteen contemporary philosophers. The series covered the philosophies of Plato, Aristotle, and Descartes, among others, ending with a discussion on the philosophy of Wittgenstein. Both series had a big impact on me and I have read philosophy ever since.

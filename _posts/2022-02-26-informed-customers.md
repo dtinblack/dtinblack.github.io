@@ -1,16 +1,17 @@
 ---
 layout: post
 title: The Customer As An Expert
-description: "Increasingly customers are more knowledgable about products."
-modified: 2022-02-26
-tags: [Customer Service, Informed Customer]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/informed-customers.jpg
-  credit: Wolfgang Bellingradt
-  creditlink: https://www.saatchiart.com/art/Painting-IRRATIONAL/967296/4773900/view
+date: 2022-02-26
+categories:
+  - Business & Innovation
+tags:
+  - business
+  - computing
+  - evidence
+image: /assets/images/informed-customers.jpg
+image_artist: Wolfgang Bellingradt
+image_source: https://www.saatchiart.com/art/Painting-IRRATIONAL/967296/4773900/view
 ---
-
 Sometimes I run into a customer service whose attitude is arrogant. Their approach is we-know-best with a tone of and-this-is-going-to-cost. This happened to me recently but in my frustration I picked up on a trend that will change a company's attitude to its customers.
 
 Recently I opened the boot of our car to find the the well where the spare wheel sits was full of water. A bit of searching on the web identified the problem and armed with the information I contacted the dealership of a well known global car manufacturer to book it in for the repair. The dealership was about twenty miles away with next to no public transport. However, I was prepared to spend a few hours in the town while the repair work was being carried out. As I picked up the phone to book the car in for the repair I did a rough calculation for the part and the time it would take it to replace it and I arrived at a budget of between £60 to £80. But being fully aware that they can charge more to cover their overheads I was bracing myself for £100. But for that price I felt that the job would be done in a way that I wouldn't have to return for follow up work ( yes - repair of a repair has happened a few times in my motoring career ).  After reception passed me through to the service department I explained the problem and the work that I wanted them carry out but the conversation slewed in a totally different direction: "It will cost £168 for the first hour while we diagnose the problem then we will need to keep the car for three days while we test it by showering it with water to make sure that the leak has been repaired." What! So I tried again but I got the same reply. After mumbling something along the lines of I needed time to think about it I put the phone down and took a deep breath.

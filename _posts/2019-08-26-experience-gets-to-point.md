@@ -1,16 +1,15 @@
 ---
 layout: post
 title: Experience Sharpens The Point
-description: "How experience can sharpen the point being made in a post."
-modified: 2019-08-26
-tags: [Jon Stewart, Malala Yousafzai, Education, Teaching, Terrorism]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/experience-gets-to-point.jpg
-  credit: Comedy Central
-  creditlink: https://www.youtube.com/watch?v=gjGL6YY6oMs
+date: 2019-08-26
+categories:
+  - People & Learning
+tags:
+  - learning
+image: /assets/images/experience-gets-to-point.jpg
+image_artist: Comedy Central
+image_source: https://www.youtube.com/watch?v=gjGL6YY6oMs
 ---
-
 When researching for a post I sometimes come across an item where a point is made in a clear and precise way that is much better than anything I can pen. This is what happened recently when I was gathering material on a topic about education.
 
 Searching on the web for some background material on the effect of education on peoples lives, I came across a YouTube clip from [The Daily Show](https://en.wikipedia.org/wiki/The_Daily_Show) in 2012 with one of my favourite American comedians [Jon Stewart](https://en.wikipedia.org/wiki/Jon_Stewart). In the show he usually lambasts rival TV network commentators, celebrities and politicians. But in this clip he was interviewing

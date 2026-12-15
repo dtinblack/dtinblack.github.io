@@ -1,16 +1,18 @@
 ---
 layout: post
 title: "Could Alexa Write Poetry?"
-description: "Could a computer be creative?"
-modified: 2019-03-26
-tags: [Poetry, Creativity, Alexa, Amazon]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/computer-writing-poetry.jpg
-  credit: WIRED
-  creditlink: https://www.youtube.com/watch?v=BqgT_Nu0QnY
+date: 2019-03-26
+categories:
+  - AI & Computing
+tags:
+  - creativity
+  - computing
+  - culture
+  - AI
+image: /assets/images/computer-writing-poetry.jpg
+image_artist: WIRED
+image_source: https://www.youtube.com/watch?v=BqgT_Nu0QnY
 ---
-
 Can a computer be creative? This question has been asked since the invention of the machine and each breakthrough in the technology increases the speculation. But can a computer match, or even succeed, the creativity of a human?
 
 In Marcus du Sautoy's recent book [The Creativity Code](https://www.theguardian.com/books/2019/mar/12/the-creativity-code-marcus-du-sautoy-review)

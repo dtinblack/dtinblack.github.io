@@ -1,16 +1,17 @@
 ---
 layout: post
 title: From High Street to My Street
-description: "Reclaiming and rebuilding the high street"
-modified: 2020-09-26
-tags: [Community, Environment, High Street]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/future-of-the-high-street.jpg
-  credit: Weston Williamson + Partners
-  creditlink: https://www.westonwilliamson.com/projects/letchworth-garden-city
+date: 2020-09-26
+categories:
+  - Society & Politics
+tags:
+  - community
+  - environment
+  - food
+image: /assets/images/future-of-the-high-street.jpg
+image_artist: Weston Williamson + Partners
+image_source: https://www.westonwilliamson.com/projects/letchworth-garden-city
 ---
-
 Walk around any high street in the UK and you'll be struck by two things: they all look the same and the increasing number of empty shops. It is clear that government studies and pronouncements from retail experts hasn't worked. It is time for local communities to take back their high streets.
 
 Out-of-town supermarkets, hypermarkets, retail parks and online shopping have sucked the life out of the [high street](https://www.historyextra.com/period/modern/a-history-of-the-high-street/) which once served communities’ material needs and were a focus for many of their activities. The majority of independent shops have gone and the space has been filled by national chains that have turned the the look and feel of the high street into the same throughout the UK.

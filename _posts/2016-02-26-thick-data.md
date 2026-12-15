@@ -1,11 +1,17 @@
 ---
 layout: post
 title: Will Big Data Ever Be Thickened?
-description: "A development challenge for Big Data."
-modified: 2016-01-26
-tags: [Big Data, ethnography, Thick Data]
+date: 2016-02-26
+categories:
+  - AI & Computing
+tags:
+  - evidence
+  - computing
+  - communication
+image: /assets/images/thick-data.jpg
+image_artist: Thabata Romanowski
+image_source: https://nightingaledvs.com/data-art-self-portrait/
 ---
-
 <a href="https://en.wikipedia.org/wiki/Big_data" >Big Data </a> is the big news. Many businesses, universities and other organisations are investing large amounts of money into developing technology that exploits the many pieces of data that
 we generate from our lives. In amongst the marketing frenzy for Big Data I came across  
 the term

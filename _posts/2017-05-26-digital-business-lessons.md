@@ -1,11 +1,14 @@
 ---
 layout: post
 title: Lessons From The Digital Frontline
-description: "Key lessons from the development of the digital business RentHop"
-modified: 2017-05-26
-tags: [digital business, startups, Kaggle, RentHop, entrepreneurs]
+date: 2017-05-26
+categories:
+  - AI & Computing
+tags:
+  - business
+  - computing
+  - evidence
 ---
-
 <p>
 A new digital business seems to hit the headlines everyday. The news report suggest that the entrepreneurs had a sudden flash of insight, and after a few coffee fuelled weeks of writing code, a product was launched and truck loads of money rolled in. Reality can be very different.
 </p>

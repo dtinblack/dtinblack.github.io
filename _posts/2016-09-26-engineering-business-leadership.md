@@ -1,11 +1,14 @@
 ---
 layout: post
 title: Engineering Business Leadership  
-description: "Engineering skills that can be used to lead a business."
-modified: 2017-03-26
-tags: [engineering, business leadership, change management]
+date: 2016-09-26
+categories:
+  - Business & Innovation
+tags:
+  - engineering
+  - business
+  - leadership
 ---
-
 There is always an awkward moment when meeting people for the first time and the conversation
 turns to “What do you do ?”.  I am thrown into a dilemma: do I include in my reply that I am an Engineer ( or worse a Systems Engineer! ). When I blurt out something about being an Engineer their reply is usually along the lines of  “Good we need lots of Engineers to get us out of this recession” and then they quickly move onto the price of houses or the weather.
 

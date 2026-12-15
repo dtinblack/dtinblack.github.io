@@ -1,17 +1,17 @@
 ---
 layout: post
 title: Playing With Numbers
-description: "Given more time for maths education to explore ideas."
-modified: 2023-02-26
-tags: [Maths, Education, Problem Solving]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/playing-with-numbers.jpg
-  credit: Jerzy Grabowski
-  creditlink: https://www.retroavangarda.com/math-and-color-geometrical-abstract-art-of-jerzy-grabowski/
+date: 2023-02-26
+categories:
+  - Mathematics
+tags:
+  - mathematics
+  - learning
+image: /assets/images/playing-with-numbers.jpg
+image_artist: Jerzy Grabowski
+image_source: https://www.retroavangarda.com/math-and-color-geometrical-abstract-art-of-jerzy-grabowski/
 mathjax: true
 ---
-
 One day a teacher set a problem for the class that he thought would keep them busy for at least an hour. But a student solved the problem in about a minute. How he solved the problem is a reminder of how maths should be taught.
 
 The story goes that in the 1780's a provincial German teacher wanted to keep his class busy for a while. So he set them the problem of adding up the first 100 numbers i.e. $$1 + 2 + 3 + 4 + 5 ... 100$$. After about a minute, [Carl Friedrich Gauss](https://www.sciencenews.org/article/young-gauss), walked to the front of the class with the number $$5055$$ written on a piece of paper. The teacher thought he had cheated but didn't know how. There appears to be no record of how Gauss solved the problem therefore the story has taken on mythical proportions and [speculation](https://www.americanscientist.org/article/gausss-day-of-reckoning) has been rife as to how the young Gauss solved the problem.   Although he had the ability to carryout complicated calculations, something that he had from the age of 3, I suspect that he used his ability to look at maths problems in a different way.

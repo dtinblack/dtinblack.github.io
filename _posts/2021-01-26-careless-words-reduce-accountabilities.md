@@ -1,14 +1,17 @@
 ---
 layout: post
 title: Careless Words Reduce Accountability
-description: "Not being precise with words lets accountability for actions off the hook."
-modified: 2021-01-26
-tags: [Biodiversity, Words, Meaning, Accountabiliy]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/careless-words-reduce-accountability.jpg
-  credit: The New York Times
-  creditlink: https://www.nytimes.com/2019/05/08/climate/nyt-climate-newsletter.html
+date: 2021-01-26
+categories:
+  - People & Learning
+tags:
+  - biodiversity
+  - accountability
+  - politics
+  - computing
+image: /assets/images/careless-words-reduce-accountability.jpg
+image_artist: The New York Times
+image_source: https://www.nytimes.com/2019/05/08/climate/nyt-climate-newsletter.html
 ---
 In a previous [post](https://dtinblack.github.io/biodiversity-in-crisis/) I made the mistake that I suspect many bloggers make which is not being clear about what I was discussing. Rereading the post I realised that I was using a key word - biodiversity - in a way that was clouding the main point I was making.
 

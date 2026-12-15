@@ -1,11 +1,14 @@
 ---
 layout: post
 title: Who Needs Business Leadership ?
-description: "Some examples of leadership."
-modified: 2016-11-26
-tags: [leadership, business management]
+date: 2016-11-26
+categories:
+  - Business & Innovation
+tags:
+  - leadership
+  - business
+  - reading
 ---
-
 Lack of leadership is the cry that goes up when a business starts to struggle or fails. It
 is cited as the single cause that has led to its downfall ( similar cries can
 be heard in public organisations: health and social care, police etc. ). But what is this

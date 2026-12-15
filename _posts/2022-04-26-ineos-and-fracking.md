@@ -1,16 +1,18 @@
 ---
 layout: post
 title: To Frack or not to Frack?
-description: "Arguments for fracking."
-modified: 2022-04-26
-tags: [Fracking, Energy Security]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/ineos-and-fracking.jpg
-  credit: Artsy
-  creditlink: https://www.artsy.net/artwork/sybil-andrews-sledgehammers-7
+date: 2022-04-26
+categories:
+  - Nature & Environment
+tags:
+  - politics
+  - science
+  - community
+  - mathematics
+image: /assets/images/ineos-and-fracking.jpg
+image_artist: Artsy
+image_source: https://www.artsy.net/artwork/sybil-andrews-sledgehammers-7
 ---
-
 With energy prices on a steep [upward curve](https://www.theecoexperts.co.uk/blog/reasons-for-uk-gas-price-increase) fracking for gas has re-entered the energy debate. [Ineos](https://www.ineos.com/about/), a global petrochemicals manufacturer, has written to the [UK government](https://www.theguardian.com/environment/2022/apr/11/ineos-wants-to-drill-uk-fracking-test-site-in-attempt-to-show-it-is-safe-jim-ratcliffe) arguing that it should be allowed to restart fracking. But how strong is their argument?
 
 On 11th April 2022 a Director of Ineos was interviewed during the business section of Radio 4's Today programme. He put forward a number of points for restarting fracking ( for a transcript of the interview <a href="/assets/downloads/Ineos-Interview.pdf"><b>click here</b></a> ).

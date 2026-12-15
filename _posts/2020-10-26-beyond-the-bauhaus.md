@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Beyond The Next Bauhaus
-description: "A new Bauhaus for climate change."
-modified: 2016-11-26
-tags: [Bauhaus, EU, engineering, Science, Environment, Product Development]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/beyond-the-bauhaus.jpg
-  credit: People's World
-  creditlink: https://www.peoplesworld.org/article/100-years-of-bauhaus-building-for-a-society-of-equals/
+date: 2020-11-26
+categories:
+  - Business & Innovation
+tags:
+  - design
+  - business
+  - science
+  - learning
+image: /assets/images/beyond-the-bauhaus.jpg
+image_artist: People's World
+image_source: https://www.peoplesworld.org/article/100-years-of-bauhaus-building-for-a-society-of-equals/
 ---
-
 In a recent state of the union address by [Ursula von der Leyen](https://ec.europa.eu/commission/presscorner/detail/en/SPEECH_20_1655), President of the European Commission, a call for a new European Bauhaus reverberated around the web.
 
 This was within the context of transforming the EU into a leader of the [circular economy](https://www.ellenmacarthurfoundation.org/circular-economy/concept). The aim of a circular economy is to design waste out of economic activity and therefore reduce the impact of our consumption on the environment. There is very little detail on the shape of the new Bauhaus apart from it " ... needs to be a new cultural project for Europe. Every movement has its own look and feel. And we need to give our systemic change its own distinct aesthetic – to match style with sustainability.

@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Biodiversity in Crisis
-description: "The case for averting a Biodiversity Crisis"
-modified: 2020-12-26
-tags: [Environmental Policy, Sir David Attenborough, Biodiversity, Hedgehogs]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/biodiversity-in-crisis.jpg
-  credit: Interdisciplinary Centre for Conservation Science
-  creditlink: https://www.iccs.org.uk/content/current-activities
+date: 2020-12-26
+categories:
+  - Nature & Environment
+tags:
+  - biodiversity
+  - politics
+  - wildlife
+  - farming
+image: /assets/images/biodiversity-in-crisis.jpg
+image_artist: Interdisciplinary Centre for Conservation Science
+image_source: https://www.iccs.org.uk/content/current-activities
 ---
-
 An incident happened over forty years ago that is still fresh in my mind and is a reminder of the impact that we have on our environment.
 
 Back then, I was renting a room in a friend's home until I could find a permanent place to stay. At the end of the working day we usually visited one of the many fine pubs in the Kent town of Faversham. Returning home in the quiet of a summer's evening, the only sound that could be heard was the rattling of an articulated lorry in the distance. Suddenly, my friend, who had never shown any athletic prowess other than lifting heavy pints of beer, shot off into the middle of the road and scooped up something in his hands. He quickly jumped back onto the pavement just as the lorry thundered past. In his hands was a small hedgehog. After catching our breath, we found a hedge and carefully placed the hedgehog with its nose pointing towards the fields.

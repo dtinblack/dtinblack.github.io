@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Clearing Countryside Footpaths
-description: "Improving the footpaths in the UK."
-modified: 2024-01-26
-tags: [Countryside, Farming, UK Government, Pathways]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/keeping-footpaths-clear.jpg
-  credit: Sandra Haney
-  creditlink: https://www.saatchiart.com/art/Painting-Footpath/424842/8660243/view
+date: 2024-01-26
+categories:
+  - Nature & Environment
+tags:
+  - farming
+  - health
+  - politics
+  - community
+image: /assets/images/keeping-footpaths-clear.jpg
+image_artist: Sandra Haney
+image_source: https://www.saatchiart.com/art/Painting-Footpath/424842/8660243/view
 ---
-
 Hacking through over grown footpaths while searching for signs of a route across the countryside can feel like being in the film [Raiders of the Lost Ark](https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark). Do we need a new approach to making the countryside more accessible?
 
 I find most footpaths close to a town and city have clear directions and accessible footpaths. The trouble starts when I stride out to explore the countryside. I have come across finger posts, the tall posts that point the way of the footpath, that have been decimated by hedge cutting equipment or knocked over, foot stiles that haven't been repaired for years, and overgrown footpaths that are lost in amongst bramble bushes. Then there are the gates. Kissing gates, those that swing backwards and forwards, can be difficult to open and manoeuvre through with a buggy or wheelchair, and if you have to open a field gate then be prepared for some heavy lifting. Then the routes themselves can pose many challenges. The worst are those that go through people's gardens, or through the middle of a farm yard, where you are usually greeted with a [death stare](https://dictionary.cambridge.org/dictionary/english/death-stare) or a barking dog. Often a planned route can be several miles from sensible parking and therefore a few miles have to be added to the walk which can turn the day into a major hike. Then there are footpaths that cross fields full of animals, in [particular a bull](https://www.ramblers.org.uk/what-we-care-about/rights-way-and-cattle). Although there is great advice in the [The Countryside Code](https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors) about crossing fields with animals, it is still too daunting for many and then a 're-route ' is required which can add more miles to the walk. All of these small challenges can take the enjoyment out of a day walking through the  countryside.

@@ -1,16 +1,17 @@
 ---
 layout: post
 title: AI Takes Up The Fight For Biodiversity
-description: "Using AI in campaigning for an improvement in Biodiversity."
-modified: 2016-11-26
-tags: [AI, Biodiversity, UK Government]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/AI-and-biodiversity.jpg         
-  credit: Easy-Peasy.AI
-  creditlink: https://easy-peasy.ai/ai-image-generator/images/geometric-art-abstract-shapes-colors-minimalistic
+date: 2025-03-26
+categories:
+  - AI & Computing
+tags:
+  - AI
+  - biodiversity
+  - politics
+image: /assets/images/AI-and-biodiversity.jpg         
+image_artist: Easy-Peasy.AI
+image_source: https://easy-peasy.ai/ai-image-generator/images/geometric-art-abstract-shapes-colors-minimalistic
 ---
-
 Reversing the decline in biodiversity is a very complex problem. Most attempts are either struggling to improve the situation or have failed. Part of the problem comes from trying to piece together all of the issues that surround biodiversity such as [legislation](https://www.reddit.com/r/NoStupidQuestions/comments/oeybae/why_is_law_so_complicated_that_lawyers_are/?rdt=61732), government policy, and economics in a way that any actions can have an impact. AI is the latest tool that can cut through this complexity so that actions can be targeted.
 
 AI can be used to summarise a complex information about a situation. For example, I asked [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) to find all of the legislation relating to the protection of insects. Surprisingly, it returned several pieces of legislation that I had never heard of such as the Wildlife and Countryside Act 1981 and The Bees Act 1980. My follow up question asked if there had been any prosecutions under any of the legislations and it brought back a few cases. I then asked about the leading dragonfly experts in the UK and again it returned with several names and their contact details. In a matter of a few minutes I had pulled together a useful overview of some of the issues involved in the protection of insects in the UK.

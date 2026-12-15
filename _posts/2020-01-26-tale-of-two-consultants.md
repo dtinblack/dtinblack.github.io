@@ -1,14 +1,15 @@
 ---
 layout: post
 title: A Tale Of Two Consultants
-description: "The impact of different levels of expertise in the NHS."
-modified: 2020-01-26
-tags: [NHS, UTI, ISC, Consultants Patient Centric]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/tale-of-two-consultants.jpg
-  credit: NHS
-  creditlink: https://www.nhs.uk/service-search/other-services/Hospital/LocationSearch/8/Consultants
+date: 2020-01-26
+categories:
+  - Business & Innovation
+tags:
+  - business
+  - health
+image: /assets/images/tale-of-two-consultants.jpg
+image_artist: NHS
+image_source: https://www.nhs.uk/service-search/other-services/Hospital/LocationSearch/8/Consultants
 ---
 I have reached an age where urinary infections are impacting on my quality of life. But my recent experiences with managing the problem has highlighted inconsistency in the urology expertise of the [NHS](https://www.nhs.uk/).
 
@@ -20,7 +21,7 @@ Under the new catheter regime looking back I realise that I probably had a low l
 
 Looking back over my experience with both consultants I realise that I had assumed that the level of expertise of urology consultants across the NHS would have been approximately the same. I say 'approximately' because I realise that due to the complexity of the human body and we all have different medical histories. However, I felt that my condition was not uncommon in older men and therefore the diagnosis and medical support should have been the same.
 
-So what could have contributed to the difference in advice? Lack of resources between the two hospitals could have contributed to the difference in advice with consultant A not having enough time to analyse the test results and have an in-depth discussion. There could be a wider issue of the [organisation of Urology](https://www.urologynews.uk.com/features/features/post/training-to-be-a-urologist-how-risky-is-it) departments which are under increasing pressure from changing employment contracts, a challenging on-call system,  changing training requirements as well as the increasing threat of litigation. All of these factors could have contributed to the difference in advice. However, I think that the difference comes down to the approach. Consultant A viewed my medical problem as a problem where he prescribed the appropriate solution a bit like a mechanic fixing a problem on a car. Consultant B looked at the problem from the patient perspective and by increasing my knowledge of the underlying problems and taking the time to explain why the course of action would improve the situation. Consultant B took a [patient centric approach](https://www.england.nhs.uk/ourwork/patient-participation/) where I was seen as part of the solution.
+So what could have contributed to the difference in advice? Lack of resources between the two hospitals could have contributed to the difference in advice with consultant A not having enough time to analyse the test results and have an in-depth discussion. There could be a wider issue of the [organisation of Urology](https://www.urologynews.uk.com//assets/images/assets/imagespost/training-to-be-a-urologist-how-risky-is-it) departments which are under increasing pressure from changing employment contracts, a challenging on-call system,  changing training requirements as well as the increasing threat of litigation. All of these factors could have contributed to the difference in advice. However, I think that the difference comes down to the approach. Consultant A viewed my medical problem as a problem where he prescribed the appropriate solution a bit like a mechanic fixing a problem on a car. Consultant B looked at the problem from the patient perspective and by increasing my knowledge of the underlying problems and taking the time to explain why the course of action would improve the situation. Consultant B took a [patient centric approach](https://www.england.nhs.uk/ourwork/patient-participation/) where I was seen as part of the solution.
 
 I remember listening to a surgeon on the radio where he said that curing medical problems boils down to two approaches: medicine or surgery. We automatically think that medicine comes in a bottle or a tablet, but it could come in the shape of knowledge, and it is how it is applied that makes the difference.
 

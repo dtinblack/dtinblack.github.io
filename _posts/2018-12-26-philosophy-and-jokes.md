@@ -1,16 +1,16 @@
 ---
 layout: post
 title: Surely You're Joking, Prof. Wittgenstein!
-description: "Philosophical works written as jokes."
-modified: 2018-12-26
-tags: [Wittgenstein, Jokes, Spike Milligan]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/philosophy-and-jokes.jpg
-  credit: New York City Comedy
-  creditlink: https://newyorkcomedy.wordpress.com/2013/05/03/5-rules-for-the-new-stand-up-comic/
+date: 2018-12-26
+categories:
+  - Philosophy
+tags:
+  - Wittgenstein
+  - philosophy
+image: /assets/images/philosophy-and-jokes.jpg
+image_artist: New York City Comedy
+image_source: https://newyorkcomedy.wordpress.com/2013/05/03/5-rules-for-the-new-stand-up-comic/
 ---
-
 Jokes and philosophy are an odd combination. Philosophy is mainly academic in flavour; full of terminology that locks most people out. Whereas, jokes make us laugh. Norman Malcolm wrote in <i>Ludwig Wittgenstein: A Memoir</i>, that Wittgenstein remarked "that a serious and philosophical work could be written that would consist entirely of jokes  ( without being facetious )". Jokes? Philosophy? Further investigation is required.
 
 Jokes come in many forms: puns, funny gestures, pranks, irony, sarcasm, nonsense etc. Anything that in general makes us laughs. Comedians, of whom there are many fine examples, deliver jokes. Not a stand-up philosopher. Apart from a comedian's sense of timing in delivering a joke, they can use gestures. Watch any clip of Tommy Cooper and you're laughing before he speaks! All skills that a philosopher lacks.

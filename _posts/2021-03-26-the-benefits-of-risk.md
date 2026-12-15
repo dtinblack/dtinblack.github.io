@@ -1,16 +1,17 @@
 ---
 layout: post
 title: The Benefits of Risk
-description: "Blancing the risk and benefits in an activity."
-modified: 2020-03-26
-tags: [Benefits, Risk, Cycling, Covid]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/the-benefit-from-risk.jpg
-  credit: Hidden Art
-  creditlink: https://www.r4i-it.com/risks-and-benefits/
+date: 2021-03-26
+categories:
+  - Business & Innovation
+tags:
+  - risk
+  - health
+  - learning
+image: /assets/images/the-benefit-from-risk.jpg
+image_artist: Hidden Art
+image_source: https://www.r4i-it.com/risks-and-benefits/
 ---
-
 The subject of risk has hit the media in connection with the side effects of the [Oxford-AstraZenica](https://www.gov.uk/government/publications/regulatory-approval-of-covid-19-vaccine-astrazeneca) vaccine. But the benefits of the vaccine are being drowned out by the general chatter about the risk of [blood clots](https://www.bmj.com/content/372/bmj.n774). Risk makes good headlines but are we missing out when the benefits are not included in the discussion?
 
 Every activity that we undertake has both benefits and risks. We are usually motivated by the benefits whether it is joining a fitness club to improve our health, moving job for a better career or having an annual vaccination to prevent serious illness. To get a better balance between the benefits and risk I have developed the following questions:

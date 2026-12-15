@@ -1,16 +1,15 @@
 ---
 layout: post
 title: Different Perspectives
-description: "A difference in opinion on a piece of art."
-modified: 2018-11-26
-tags: [David Hockney, Royal Academy]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/different-perspectives.jpg
-  credit: Stylus
-  creditlink: https://www.stylus.com/rzdcbf
+date: 2019-01-26
+categories:
+  - Philosophy
+tags:
+  - philosophy
+image: /assets/images/different-perspectives.jpg
+image_artist: Stylus
+image_source: https://www.stylus.com/rzdcbf
 ---
-
 Although I can't draw without the aid of a ruler and the limits of my painting skills are decorating, I have always found the paintings produced by an artist fascinating. It was this fascination that took me down to [David Hockney's The Bigger Picture](https://www.royalacademy.org.uk/exhibition/david-hockney-a-bigger-picture) exhibition in the Royal Academy a few years ago.
 
 Jostling for position around the paintings, the words of the American author [Jerzy Kosinski](https://www.wtamu.edu/~mjacobsen/motto.htm) were rolling around in my mind "The principles of true art is not to portray, but to evoke." Eventually I found enough space to take in a large picture of a woodland scene. Questions started to build up: was there a wind pushing the leaves to point along the path? why the choice of colours which felt like a Walt Disney production?  What was the artist trying to evoke?

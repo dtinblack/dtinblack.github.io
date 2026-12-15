@@ -1,11 +1,13 @@
 ---
 layout: post
 title: The Difference A Medical Device Can Make  
-description: "My experience of a medical device."
-modified: 2017-03-26
-tags: [medical device, design]
+date: 2016-08-26
+categories:
+  - Health & Wellbeing
+tags:
+  - health
+  - engineering
 ---
-
 John Lennon famously said, “Life is what happens while you are busy making other plans”. And so
 it did. I had planned a week of developing ideas, gathering data for a project, business
 meetings and so on. Then life struck. With a bladder that felt like the size of a football

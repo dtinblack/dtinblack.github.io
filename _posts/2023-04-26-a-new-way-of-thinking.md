@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Thinking About The UK
-description: "A new way of thing about problems affecting the UK."
-modified: 2023-04-26
-tags: [Systems Thinking, Systems Dynamics]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/a-new-way-of-thinking.jpg
-  credit: MutualArt
-  creditlink: https://www.mutualart.com/Artwork/Untitled--Abstract-Geometric-Composition/03AD92D610E464D5
+date: 2023-04-26
+categories:
+  - Society & Politics
+tags:
+  - health
+  - leadership
+  - politics
+  - food
+image: /assets/images/a-new-way-of-thinking.jpg
+image_artist: MutualArt
+image_source: https://www.mutualart.com/Artwork/Untitled--Abstract-Geometric-Composition/03AD92D610E464D5
 ---
-
 In a recent [Big Issue](https://www.bigissue.com/opinion/in-the-face-of-this-emergency-revolutionary-thinking-is-required/) article,  Sir John Bird argued for a new way of thinking about the many problems that the UK is facing. But what would a new way of thinking look like?
 
 The article lists a wide range of problems: the on-going effects of Covid, the impact of the Ukraine war on the cost of living and the changes to the economy from Brexit. Added to the list are the impact of geopolitics on the UK such as the changing relationship between the USA and China and the erosion of the environment and climate change. Sir John identifies the root of the problems: "We have had appalling political and social leadership for much of the past 23 years, since we entered the millennium. All the big problems we have to navigate now are largely due to the decisions our global leaders have taken. The galloping rate of crisis after crisis has been orchestrated by some of the most miserable thinking imaginable". He then calls for a revolution in thinking strategically to get through the current set of emergencies. I would add that the new thinking needs to solve poverty and inequality.

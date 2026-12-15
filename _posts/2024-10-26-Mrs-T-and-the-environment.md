@@ -1,16 +1,18 @@
 ---
 layout: post
 title: Mrs T On The Global Environment
-description: "Mrs Thatchers speech to the UN about the Climate Crisis"
-modified: 2016-11-26
-tags: [Climate Crisis, Geopolitics]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/Mrs-T-and-the-environment.jpg
-  credit: NASA Explorer 1
-  creditlink: https://explorer1.jpl.nasa.gov/galleries/earth-from-space/#gallery-15
+date: 2024-11-26
+categories:
+  - Nature & Environment
+tags:
+  - environment
+  - politics
+  - problem-solving
+  - science
+image: /assets/images/Mrs-T-and-the-environment.jpg
+image_artist: NASA Explorer 1
+image_source: https://explorer1.jpl.nasa.gov/galleries/earth-from-space/#gallery-15
 ---
-
 Over 35 years ago a British Prime Minster took to the podium at a prestigious United Nations General Assembly meeting and delivered a warning about the oncoming global crisis. Was anybody listening?
 
 When Margaret Thatcher gave her speech in 1989 the world was in a different place. The threat of global annihilation from a nuclear war had receded due to a thaw in the Cold War. But a fundamental threat to human survival was gathering pace, the global environment. Today, major conflicts have returned with the shadow of nuclear warfare looming:  the on-going war in Ukraine and a possible miscalculation in the Middle East war. However, the deterioration in the global environment is beginning to reach a point where climate change maybe taking on a self-sustaining or 'runaway' quality which will become irreversible.

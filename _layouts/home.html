@@ -1,0 +1,158 @@
+---
+layout: default
+---
+
+<div class="journal-home">
+
+  <section class="journal-intro">
+    {{ content }}
+
+    <p class="journal-topics">
+      Mathematics &nbsp; · &nbsp;
+      Philosophy &nbsp; · &nbsp;
+      Science &nbsp; · &nbsp;
+      Technology &nbsp; · &nbsp;
+      Nature
+    </p>
+  </section>
+
+
+  {% comment %}
+    On the development site, separate draft posts from published posts.
+    Jekyll includes _drafts in site.posts when run with --drafts.
+  {% endcomment %}
+
+  {% assign drafts = site.posts | where_exp: "post", "post.path contains '_drafts/'" %}
+
+
+  {% if jekyll.environment == "development" and drafts.size > 0 %}
+
+    <section class="draft-posts">
+
+      <p class="section-label draft-label">
+        DRAFTS — WORK IN PROGRESS
+      </p>
+
+      {% for post in drafts %}
+
+        <article class="draft-post">
+
+          <p class="post-date">
+            {{ post.date | date: "%B %Y" }}
+          </p>
+
+          <h2>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title | escape }}
+            </a>
+          </h2>
+
+          {% if site.show_excerpts %}
+            {{ post.excerpt }}
+          {% endif %}
+
+        </article>
+
+      {% endfor %}
+
+    </section>
+
+  {% endif %}
+
+
+  {% if site.posts.size > 0 %}
+
+    {% comment %}
+      Find the first published post.
+      On the development site drafts have already been shown above.
+    {% endcomment %}
+
+    {% assign featured = nil %}
+
+    {% for post in site.posts %}
+      {% unless post.path contains '_drafts/' %}
+        {% assign featured = post %}
+        {% break %}
+      {% endunless %}
+    {% endfor %}
+
+
+    {% if featured %}
+
+      <section class="featured-post">
+
+        <p class="section-label">FEATURED post</p>
+
+        <h2>
+          <a href="{{ featured.url | relative_url }}">
+            {{ featured.title | escape }}
+          </a>
+        </h2>
+
+        <p class="post-date">
+          {{ featured.date | date: "%B %Y" }}
+        </p>
+
+        <div class="post-excerpt">
+          {{ featured.excerpt }}
+        </div>
+
+        <a class="read-more"
+           href="{{ featured.url | relative_url }}">
+          Read the post →
+        </a>
+
+      </section>
+
+
+      <section class="recent-posts">
+
+        <h2>Recent writing</h2>
+
+        {% assign count = 0 %}
+
+        {% for post in site.posts %}
+
+          {% unless post.path contains '_drafts/' %}
+
+            {% if count < 5 %}
+
+              <article class="recent-post">
+
+                <p class="post-date">
+                  {{ post.date | date: "%B %Y" }}
+                </p>
+
+                <h3>
+                  <a href="{{ post.url | relative_url }}">
+                    {{ post.title | escape }}
+                  </a>
+                </h3>
+
+                {% if site.show_excerpts %}
+                  {{ post.excerpt }}
+                {% endif %}
+
+              </article>
+
+              {% assign count = count | plus: 1 %}
+
+            {% endif %}
+
+          {% endunless %}
+
+        {% endfor %}
+
+        <p class="archive-link">
+          <a href="{{ '/archive/' | relative_url }}">
+            Explore the complete archive →
+          </a>
+        </p>
+
+      </section>
+
+    {% endif %}
+
+  {% endif %}
+
+</div>
