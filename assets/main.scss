@@ -195,22 +195,26 @@ h2 {
 .archive-list {
   list-style: none;
   margin-left: 0;
+  padding-left: 0;
 }
 
 .archive-list li {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  column-gap: 15px;
+  align-items: start;
   margin-bottom: 1rem;
   font-size: 1.05rem;
 }
 
 .archive-date {
-  display: inline-block;
-  width: 100px;
   color: #888;
   font-size: 0.9rem;
-  white-space: nowrap;    // stops the date wrapping and keeps it in-line
+  white-space: nowrap;
 }
 
 .archive-list a {
+  display: block;
   font-family: 'Lora', Georgia, serif;
   text-decoration: none;
   color: #302e2b;
@@ -219,7 +223,6 @@ h2 {
 .archive-list a:hover {
   text-decoration: underline;
 }
-
 
 /* =================================
    Literary journal homepage
@@ -723,7 +726,7 @@ table td {
   text-align: center;
 }
 
-// need to overide minima to 
+// need to overide minima to
 table tr.green-row td,
 table tr.green-row td * {
   color: darkgreen !important;
