@@ -13,7 +13,7 @@ image: /assets/images/careless-words-reduce-accountability.jpg
 image_artist: The New York Times
 image_source: https://www.nytimes.com/2019/05/08/climate/nyt-climate-newsletter.html
 ---
-In a previous [post](https://dtinblack.github.io/biodiversity-in-crisis/) I made the mistake that I suspect many bloggers make which is not being clear about what I was discussing. Rereading the post I realised that I was using a key word - biodiversity - in a way that was clouding the main point I was making.
+In a previous [post](https://dtinblack.github.io/nature%20&%20environment/2020/12/26/biodiversity-in-crisis.html) I made the mistake that I suspect many bloggers make which is not being clear about what I was discussing. Rereading the post I realised that I was using a key word - biodiversity - in a way that was clouding the main point I was making.
 
 In the post I discussed my worry that in their charge for a zero-carbon world governments would trample over biodiversity.  My concern was based on the way that many governments, as well as businesses and other institutions, were including biodiversity at a superficial level in their policies. The point that I was making was that we need both: a zero carbon world ( or better still a negative carbon world ) <i>and</i> an increase in biodiversity. However, I had fallen into the same trap that they are making and using the biodiversity as a brand name rather than a call to action.
 
