@@ -28,7 +28,7 @@ theme: minima
 plugins:
   - jekyll-feed     # generate an Atom (RSS-like) feed of your Jekyll posts
   - jekyll-seo-tag  # add metadata tags for search engines and social networks
-  - jekyll-sitemap  # jekyll creates a site map
+  - jekyll-sitemap  # redirects from old URLs to new URLs
 
 #header_pages:
 #  - about.md

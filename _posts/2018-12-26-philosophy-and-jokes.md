@@ -7,6 +7,8 @@ categories:
 tags:
   - Wittgenstein
   - philosophy
+redirect_from:
+  - /philosophy-and-jokes
 image: /assets/images/philosophy-and-jokes.jpg
 image_artist: New York City Comedy
 image_source: https://newyorkcomedy.wordpress.com/2013/05/03/5-rules-for-the-new-stand-up-comic/
