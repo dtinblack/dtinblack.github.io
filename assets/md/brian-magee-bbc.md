@@ -13,7 +13,6 @@ image_alt: "Books and videos of Brian Magee's work at the BBC."
 image_artist: "FT"
 image_source: https://www.ft.com/content/db735c68-bf32-11e9-89e2-41e555e96722
 ---
-
 ## BBC Radio 3 Series:  Conversations with Philosophers
 
 Conversations were published in [Modern British Philosophy](https://www.google.co.uk/books/edition/Modern_British_Philosophy/bQWvQgAACAAJ?hl=en).
