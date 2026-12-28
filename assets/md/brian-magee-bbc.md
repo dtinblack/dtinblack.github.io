@@ -1,14 +1,17 @@
 ---
 layout: post
 title: Brian Magee at the BBC
-description: "Books and videos of Brian Magee's work at the BBC."
-modified: 2016-11-26
-tags: [Brian Magee, Philosophy]
-image:
-  background: backgrounds/general-background.jpg
-  feature: features/brian-magee-bbc.jpg
-  credit: FT
-  creditlink: https://www.ft.com/content/db735c68-bf32-11e9-89e2-41e555e96722
+date: 2016-11-26
+categories:
+  - Philosophy
+tags:
+  - Wittgenstein
+  - language
+  - meaning
+image: /assets/images/brian-magee-bbc.jpg   
+image_alt: "Books and videos of Brian Magee's work at the BBC."
+image_artist: "FT"
+image_source: https://www.ft.com/content/db735c68-bf32-11e9-89e2-41e555e96722
 ---
 
 ## BBC Radio 3 Series:  Conversations with Philosophers
