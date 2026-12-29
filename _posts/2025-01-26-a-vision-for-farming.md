@@ -12,6 +12,8 @@ tags:
 image: /assets/images/a-vision-for-farming.jpg
 image_artist: Michael Hartstein
 image_source: https://www.saatchiart.com/en-gb/art/Painting-What-Will-Our-future-Look-Like/1823619/8695183/view
+redirect_from:
+  - /a-vision-for-farming
 ---
 I've always been sceptical about the use of visions, and subscribed to Germany's Chancellor, [Helmut Schmidt's](https://futuristgerd.com/2021/03/if-you-have-visions-you-should-go-see-a-doctor-those-were-different-days/), opinion that "anyone who has visions should go to the doctor". However, I recently came across one that could be useful for thinking about the future of farming and food production.
 

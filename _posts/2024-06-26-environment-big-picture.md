@@ -12,6 +12,8 @@ tags:
 image: /assets/images/environment-big-picture.jpg
 image_artist: Jeremy Gardiner
 image_source: https://en.wikipedia.org/wiki/Jeremy_Gardiner
+redirect_from:
+  - /environment-big-picture
 ---
 Over the years I have read about, and in some cases contacted, many organisations about their work on the environment.   All of them are doing great work and usually against major challenges. But it struck me that if we summed up all of their efforts, would the UK achieve its environmental goals, and would it be in time?
 

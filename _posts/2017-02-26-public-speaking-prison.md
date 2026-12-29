@@ -7,6 +7,8 @@ categories:
 tags:
   - communication
   - learning
+redirect_from:
+  - /public-speaking-prison
 ---
 I find public speaking difficult. No matter how much effort I put in behind the scenes which can range from drafting and re-drafting overheads to rehearsing the words during a walk. But I
 still get very nervous and my speech can end up like a Dalek on steroids!

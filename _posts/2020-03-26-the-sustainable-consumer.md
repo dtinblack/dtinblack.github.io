@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-sustainable-consumer.jpg
 image_artist: UTZ
 image_source: https://utz.org/better-business-hub/sourcing-sustainable-products/sustainability-no-longer-novelty-outstrips-conventional-markets/
+redirect_from:
+  - /the-sustainable-consumer
 ---
 At a recent meeting of the World Economic Forum in Davos, HRH Prince of Wales delivered a [keynote speech](https://www.princeofwales.gov.uk/speech/keynote-speech-delivered-hrh-prince-wales-world-economic-forum-davos-switzerland) about combating climate change. In the speech one statistic caught my attention: "With consumers controlling an estimated 60% of global G.D.P., people around the world have the power to drive the transformation to [sustainable markets](https://en.wikipedia.org/wiki/Sustainable_markets)." As a consumer do I really have the power to change the world for the better?
 

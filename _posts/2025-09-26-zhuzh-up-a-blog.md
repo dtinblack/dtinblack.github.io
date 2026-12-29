@@ -12,6 +12,8 @@ tags:
 image: /assets/images/zhuzh-up-a-blog.jpg
 image_artist: David O'Conner
 image_source: https://www.saatchiart.com/en-gb/art/Painting-Irish-Landscape-I-County-Carlow/669714/10698311/view
+redirect_from:
+  - /zhuzh-up-a-blog
 ---
 There is a danger when writing a blog that the words can turn into [clichés](https://en.wikipedia.org/wiki/Clich%C3%A9), overused and worn out. Looking at how other authors use words, such as poets, can add energy to a tired looking post.
 

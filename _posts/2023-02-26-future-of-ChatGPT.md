@@ -12,6 +12,8 @@ tags:
 image: /assets/images/future-of-ChatGPT.jpg
 image_artist: Wassily Kandinsky
 image_source: https://www.wassilykandinsky.net/work-50.php
+redirect_from:
+  - /future-of-ChatGPT
 ---
 I use Google a lot to search for information on a wide range of topics. When [ChatGPT](https://openai.com/blog/chatgpt/) hit the headlines my mouse itched with curiosity. But is it up to all of the marketing hype or is it genuinely the next step in civilisation?
 

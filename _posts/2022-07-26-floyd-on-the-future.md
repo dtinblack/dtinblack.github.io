@@ -10,6 +10,8 @@ tags:
 image: /assets/images/floyd-on-the-future.jpg
 image_artist: Hester Coetzee
 image_source: Hester Coetzee
+redirect_from:
+  - /floyd-on-the-future
 ---
 In a search to find something to watch on the TV we stumbled across an old programme about cooking. It was [Floyd In France](https://www.bbc.co.uk/iplayer/episodes/b03j86yd/floyd-on-france), where Keith Floyd cooked his way around various regions of France. Although first broadcast over 30 years ago there is one theme running through it that is very relevant today.
 

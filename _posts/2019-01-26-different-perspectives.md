@@ -9,6 +9,8 @@ tags:
 image: /assets/images/different-perspectives.jpg
 image_artist: Stylus
 image_source: https://www.stylus.com/rzdcbf
+redirect_from:
+  - /different-perspectives
 ---
 Although I can't draw without the aid of a ruler and the limits of my painting skills are decorating, I have always found the paintings produced by an artist fascinating. It was this fascination that took me down to [David Hockney's The Bigger Picture](https://www.royalacademy.org.uk/exhibition/david-hockney-a-bigger-picture) exhibition in the Royal Academy a few years ago.
 

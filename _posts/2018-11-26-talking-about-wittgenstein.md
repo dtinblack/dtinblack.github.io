@@ -12,6 +12,8 @@ tags:
 image: /assets/images/talking-about-wittgenstein.jpg
 image_artist: Dan Hess
 image_source: https://dribbble.com/danhess
+redirect_from:
+  - /talking-about-wittgenstein
 ---
 My interest in Wittgenstein was developed further through television. There were a few programmes about his life and work which were aimed at a broad audience and I found them very absorbing. The following is a collection of those programmes that can now be found on the web.
 

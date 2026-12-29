@@ -10,6 +10,8 @@ tags:
 image: /assets/images/anecdotal-evidence.jpg
 image_artist: Asian Scientist
 image_source: https://www.asianscientist.com/2016/07//assets/imagesgrand-challenges-for-science-21st-century-ntu-singapore/
+redirect_from:
+  - /anecdotal-evidence
 ---
 During my regular chats with my mum, the conversation quickly turns to her health problems and how her GP has not helped. Yet the health advice from her Chiropodist is fiercely defended when I challenge its scientific basis.  Why does the health advice from her Chiropodist, which is anecdotal, have such a strong influence on my mum ?
 

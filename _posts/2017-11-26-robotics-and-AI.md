@@ -12,6 +12,8 @@ tags:
 image: /assets/images/robotics-and-AI.jpg
 image_artist: SiNGLEGADGET
 image_source: https://medium.com/singlegadget/the-future-of-humanoid-autonomous-robots-1ae6ff808f29
+redirect_from:
+  - /robotics-and-AI
 ---
 I knew that I had asked the wrong question. The toolbox thumped onto the floor and the top was slammed open. I would not ask again.
 

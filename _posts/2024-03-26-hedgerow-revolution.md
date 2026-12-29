@@ -12,6 +12,8 @@ tags:
 image: /assets/images/hedgerow-revolution.jpg
 image_artist: Gerry Halpin
 image_source: https://gerryhalpin.co.uk/paintings/winter-hedgerow/
+redirect_from:
+  - /hedgerow-revolution
 ---
 Over the years of cycling through the countryside I have seen many changes in farming practice.  Recently I have picked up on a trend which could be the solution to the conflict between producing food and recovering biodiversity.
 

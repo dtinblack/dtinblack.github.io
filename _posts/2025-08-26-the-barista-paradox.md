@@ -9,6 +9,8 @@ tags:
 image: /assets/images/the-barista-paradox.jpg
 image_artist: Coffee Bean Shop
 image_source: https://coffeebeanshop.co.uk/products/deluxe-hessian-sack
+redirect_from:
+  - /the-barista-paradox
 ---
 When I came across The Barista Paradox, I started to imagine a queue of puzzled people standing outside my favourite café. Would it's door open or not?
 

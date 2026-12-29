@@ -8,6 +8,8 @@ tags:
   - innovation
   - health
   - problem-solving
+redirect_from:
+  - /more-to-innovation
 ---
 <p>
 <a href="https://www.ft.com/content/11d18136-a49a-11e3-b915-00144feab7de?mhq5j=e3">Ralph Bana</a>,

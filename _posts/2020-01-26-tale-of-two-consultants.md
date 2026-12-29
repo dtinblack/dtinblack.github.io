@@ -10,6 +10,8 @@ tags:
 image: /assets/images/tale-of-two-consultants.jpg
 image_artist: NHS
 image_source: https://www.nhs.uk/service-search/other-services/Hospital/LocationSearch/8/Consultants
+redirect_from:
+  - /tale-of-two-consultants
 ---
 I have reached an age where urinary infections are impacting on my quality of life. But my recent experiences with managing the problem has highlighted inconsistency in the urology expertise of the [NHS](https://www.nhs.uk/).
 

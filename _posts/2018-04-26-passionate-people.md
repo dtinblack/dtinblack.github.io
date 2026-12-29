@@ -9,6 +9,8 @@ tags:
 image: /assets/images/passionate-people.jpg
 image_artist: Wikiart
 image_source: https://www.wikiart.org/en/wassily-kandinsky/composition-viii-1923
+redirect_from:
+  - /passionate-people
 ---
 I am interested in a wide range of subjects: the philosopher Wittgenstein, baking, poetry, mathematics, fishing. Quite a mix. But I claim no in-depth knowledge in any of these subjects.  However, when I meet people who are passionate about a subject they inspire me to add it to my already long list!
 

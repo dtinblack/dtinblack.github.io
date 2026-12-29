@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-wrong-equation.jpg
 image_artist: Wilhelmina Barns-Graham
 image_source: https://www.tate.org.uk/art/artworks/barns-graham-eight-lines-porthmeor-t07528
+redirect_from:
+  - /the-wrong-equation
 ---
 The government has pushed adult numeracy into the headlines yet again. But their initiatives show that they don't have a grip on the underlying problems. It will only get worse for future generations unless a different approach is taken to get to the heart of the problem.
 

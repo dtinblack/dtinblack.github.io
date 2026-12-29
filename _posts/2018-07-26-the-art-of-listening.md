@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-art-of-listening.jpg
 image_artist: Erik Johansson
 image_source: https://www.inprnt.com/gallery/erikjohansson/soundscapes/
+redirect_from:
+  - /the-art-of-listening
 ---
 Could sound be a form of art?
 

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/producer-responsibilities.jpg
 image_artist: Corporate Finance Institute
 image_source: https://corporatefinanceinstitute.com/resources/knowledge/other/social-justice/
+redirect_from:
+  - /producer-responsibilities
 ---
 When the news that a [Dutch Court](https://www.whitecase.com/publications/alert/milieudefensie-et-al-v-shell-climate-change-claimants-prevail-again-dutch-court) ordered the global energy company Royal Dutch Shell ( RDS ) to reduce its CO<sub>2</sub> emissions I was intrigued,  how did they lose this case and are there any consequences for other companies or even industries?
 

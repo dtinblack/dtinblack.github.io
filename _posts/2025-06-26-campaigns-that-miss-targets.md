@@ -12,6 +12,8 @@ tags:
 image: /assets/imagescampaigns-that-miss-targets.jpg
 image_artist: Kit Wolf Ghost
 image_source: https://www.saatchiart.com/en-mx/print/Painting-Fruits-and-vegetableetables/818599/3589906/view
+redirect_from:
+  - /campaigns-that-miss-targets
 ---
 Most of the campaigns that I have supported have fallen at their early stages. Many have turned out to be sound-bite issues: a lot of coverage in the socials and then they go silent. What is going wrong?
 

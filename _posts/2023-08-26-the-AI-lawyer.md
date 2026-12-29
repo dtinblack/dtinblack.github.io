@@ -11,6 +11,8 @@ tags:
 image: /assets/images/the-AI-lawyer.jpg
 image_artist: Jackson Pollock
 image_source: https://www.tate.org.uk/art/artists/jackson-pollock-1785
+redirect_from:
+  - /the-AI-lawyer
 ---
 Imagine the situation where your neighbour keeps parking in front of your drive or the fence between your properties is falling down. You take some photos of the situation and within a few clicks, you get an answer that gives you your legal rights and what to do next. Daydreaming? Maybe not.
 

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/ten-tips-for-blogs.jpg
 image_artist: Unsplash
 image_source: https://unsplash.com/search/photos/pen-and-paper
+redirect_from:
+  - /ten-tips-for-blogs
 ---
 <p>
 Over the years of writing posts for this blog I have learned lots of lessons. The following are the ones that I return to when my posts have lost their way.

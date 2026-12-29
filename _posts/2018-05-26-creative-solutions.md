@@ -12,6 +12,8 @@ tags:
 image: /assets/images/creative-solutions.jpg
 image_artist: Brandon T. Brown
 image_source: https://brandontbrown.com/products/grizzly-bear-in-snow
+redirect_from:
+  - /creative-solutions
 ---
 Over the years I have been involved in group sessions to develop solutions to business problems but when I heard about a session using a bear I had to find out more.
 

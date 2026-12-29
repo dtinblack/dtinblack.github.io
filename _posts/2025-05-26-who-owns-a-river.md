@@ -12,6 +12,8 @@ tags:
 image: /assets/images/who-owns-a-river.jpg
 image_artist: Kellie Congues
 image_source: https://indigenousartcode.org/member/kellie-congues-iartc00008194
+redirect_from:
+  - /who-owns-a-river
 ---
 I came across the word 'riparian' when trying to answer a question about river ownership.  I thought I had stumbled across a word used in the film [Jurasic Park](https://en.wikipedia.org/wiki/Jurassic_Park_(film)). But the word describes an important role in managing the health of a river.
 

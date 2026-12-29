@@ -12,6 +12,8 @@ tags:
 images: /assets/images/how-we-are-killing-rivers.jpg
 image_artist: Catherine Kennedy
 image_source: https://www.saatchiart.com/en-gb/print/Painting-Abstract-Blue-River-III/1082691/8581369/view
+redirect_from:
+  - /how-we-are-killing-rivers
 ---
 There is nothing more disheartening than walking along a river that is dying. It is muddy, littered with rubbish and barely moving. In the UK we have have developed many ways to strangle the life out of rivers.   
 

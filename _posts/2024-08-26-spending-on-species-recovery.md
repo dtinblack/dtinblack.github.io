@@ -12,6 +12,8 @@ tags:
 image: /assets/images/spending-on-species-recovery.jpg
 image_artist: Lucia Lovatt
 image_source: https://www.paintingsbylucia.co.uk/product-page/dormouse
+redirect_from:
+  - /spending-on-species-recovery
 ---
 Standing in the middle of a local wood wondering how it could be managed to recover its biodiversity, a thought suddenly came to mind - is there any help from the UK government? Trying to answer the question proved to be as complex as the habitat I was standing in.
 

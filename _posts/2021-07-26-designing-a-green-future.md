@@ -12,6 +12,8 @@ tags:
 image: /assets/images/designing-a-green-future.jpg
 image_artist: Daniela Schweinsberg ( 1stDibs )
 image_source: https://www.1stdibs.co.uk/art/paintings/abstract-paintings/daniela-schweinsberg-color-hope-abstract-expressionism-painting/id-a_7465832/
+redirect_from:
+  - /designing-a-green-future
 ---
 The Climate Crisis has now reached ['code red for humanity'](https://www.reuters.com/business/environment/un-sounds-clarion-call-over-irreversible-climate-impacts-by-humans-2021-08-09/) and we are left with little option but to dramatically change the way that we live.  But there are certain aspects of the way I live that I will find difficult to give up.
 

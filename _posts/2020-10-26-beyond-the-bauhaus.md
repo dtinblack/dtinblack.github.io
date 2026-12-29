@@ -12,6 +12,8 @@ tags:
 image: /assets/images/beyond-the-bauhaus.jpg
 image_artist: People's World
 image_source: https://www.peoplesworld.org/article/100-years-of-bauhaus-building-for-a-society-of-equals/
+redirect_from:
+  - /beyond-the-bauhaus
 ---
 In a recent state of the union address by [Ursula von der Leyen](https://ec.europa.eu/commission/presscorner/detail/en/SPEECH_20_1655), President of the European Commission, a call for a new European Bauhaus reverberated around the web.
 

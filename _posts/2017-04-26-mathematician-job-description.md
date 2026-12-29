@@ -7,6 +7,8 @@ categories:
 tags:
   - mathematics
   - problem-solving
+redirect_from:
+  - /mathematician-job-description
 ---
 <p>
 You will be joining a highly dynamic profession with a track record of success that stretches over 4000 years. Mathematicians continue to make major contributions to the development of civilisation, and remain at the centre of creating solutions that affect many aspects of people's lives.

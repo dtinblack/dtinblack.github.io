@@ -7,6 +7,8 @@ categories:
 tags:
   - business
 mathjax: true
+redirect_from:
+  - /the-right-people
 ---
 <p>A formula for a successful business is a very rare thing - it is never that simple! But when a successful one emerges then it is worth a look.
 </p>

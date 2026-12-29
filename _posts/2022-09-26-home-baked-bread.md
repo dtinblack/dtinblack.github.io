@@ -12,6 +12,8 @@ tags:
 image: /assets/images/home-baked-bread.jpg
 image_artist: maha rukab
 image_source: https://www.saatchiart.com/en-gb/art/Painting-The-Bread-of-Life/671805/7485871/view
+redirect_from:
+  - /home-baked-bread
 ---
 I enjoy baking my own bread for myself and family but with the [cost of living crisis](https://www.theguardian.com/business/cost-of-living-crisis) is it a luxury that we can still afford?
 

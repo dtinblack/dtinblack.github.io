@@ -8,6 +8,8 @@ tags:
   - health
   - mathematics
   - reading
+redirect_from:
+  - /blood-donations
 ---
 It was a big decision - should I give up or carry on.
 

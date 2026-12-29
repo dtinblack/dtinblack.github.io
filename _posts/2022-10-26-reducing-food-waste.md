@@ -11,6 +11,8 @@ tags:
 image: /assets/images/reducing-food-waste.jpg
 image_artist: Wilhelmina Barnes Graham
 image_source: https://www.invaluable.com/auction-lot/wilhelmina-barnes-graham-cbe-british-1912-2004-su-128-c-c4244459c1
+redirect_from:
+  - /reducing-food-waste
 ---
 When we have milk close to its use by date it's used to bake a milk loaf. Slices of the delicious bread are quickly eaten. When I was kneading the dough for my recent loaf an idea struck me about reducing [food waste](https://www.businesswaste.co.uk/food-waste-2022-the-facts/).  
 

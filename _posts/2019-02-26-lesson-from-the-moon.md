@@ -12,6 +12,8 @@ tags:
 image: /assets/images/lesson-from-the-moon.jpg
 image_artist: Universe Today
 image_source: https://www.universetoday.com/13562/how-long-does-it-take-to-get-to-the-moon/
+redirect_from:
+  - /lesson-from-the-moon
 ---
 The Apollo 11 moon landing remains one of the greatest achievements in human endeavour and demonstrated what can be achieved through the combination of technology and people. But are there there any lessons for today's emerging technology that can be taken from a decades old project?
 

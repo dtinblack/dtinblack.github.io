@@ -10,6 +10,8 @@ tags:
 image: /assets/images/what-if.jpg
 image_artist: Altin Furxhi
 image_source: https://www.saatchiart.com/en-de/art/Painting-Supermarket/396399/7658844/view
+redirect_from:
+  - /the-supermarket-test
 ---
 My inbox is full of campaign emails asking for donations, volunteers, or other forms of support. The problem is that most of them fail to inspire action. They may be worthy causes, but their communications rarely make a convincing case for me to set aside a few hours or reach for my credit card. To separate the campaigns that truly deserve support from those that don't, I have developed “The Supermarket Test.”
 

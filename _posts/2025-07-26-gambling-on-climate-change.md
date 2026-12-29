@@ -11,6 +11,8 @@ tags:
 image: /assets/images/gambling-on-climate-change.jpg
 image_artist: Julie-AnneGatehouse
 image_source: https://www.foundmyself.com/Julie-AnneGatehouse/art/dice-game-abstract/201083
+redirect_from:
+  - /gambling-on-climate-change
 ---
 Increasing swings in extreme weather are happening globally: it is clear that climate change is underway. If I was a gambling person, what odds would be favourable enough to place a bet that we would reach the global target of net-zero greenhouse gases by the end of the century?
 

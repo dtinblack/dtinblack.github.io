@@ -9,6 +9,8 @@ tags:
 image: /assets/images/pointless-mathematics.jpg
 image_artist: kineticpixel.tv
 image_source: https://www.kineticpixel.tv/projects/pointless/
+redirect_from:
+  - /pointless-mathematics
 ---
 Most nights we sit down with a tea and watch the last few rounds of the TV quiz show [Pointless](https://en.wikipedia.org/wiki/Pointless). One particular round caught my attention when a question stood out as being at odds with what would be considered general knowledge.
 

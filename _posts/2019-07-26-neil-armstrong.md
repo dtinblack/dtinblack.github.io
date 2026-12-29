@@ -10,6 +10,8 @@ tags:
 image: /assets/images/neil-armstrong.jpg
 image_artist: BBC News
 image_source: https://www.bbc.co.uk/news/science-environment-48232627
+redirect_from:
+  - /neil-armstrong
 ---
 When Neil Armstrong safely landed himself and Buzz Aldrin on the surface of the moon in 1969, he was rightly hailed as one of the great astronauts. But he was also an inspiration for engineers both young and old and his example is needed even more today for the challenges we face in combating climate change.  
 

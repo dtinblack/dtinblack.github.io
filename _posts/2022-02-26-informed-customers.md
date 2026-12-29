@@ -11,6 +11,8 @@ tags:
 image: /assets/images/informed-customers.jpg
 image_artist: Wolfgang Bellingradt
 image_source: https://www.saatchiart.com/art/Painting-IRRATIONAL/967296/4773900/view
+redirect_from:
+  - /informed-customers
 ---
 Sometimes I run into a customer service whose attitude is arrogant. Their approach is we-know-best with a tone of and-this-is-going-to-cost. This happened to me recently but in my frustration I picked up on a trend that will change a company's attitude to its customers.
 

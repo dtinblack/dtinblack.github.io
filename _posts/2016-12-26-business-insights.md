@@ -9,6 +9,8 @@ tags:
 image: /assets/images/business_insights.jpg
 image_artist: Nerdist
 image_source: https://nerdist.com/william-shatner-star-trek-wrath-of-khan-interview/
+redirect_from:
+  - /business-insights
 ---
 In the opening scene of
 <a href="https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan">Star Trek II: The Wrath of Khan</a>,

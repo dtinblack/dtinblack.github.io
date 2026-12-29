@@ -11,6 +11,8 @@ tags:
 image: /assets/images/capt-kirk-beats-ai.jpg
 image_artist: ChatGPT
 image_source: https://chatgpt.com/
+redirect_from:
+  - /capt-kirk-beats-AI
 ---
 Many years ago I wrote a post about a scene in [*Star Trek II: The Wrath of Khan*](https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan) in which Captain Kirk is confronted with a training simulator designed to test his ability to survive a battle against the Klingons.
 

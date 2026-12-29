@@ -7,6 +7,8 @@ categories:
 tags:
   - mathematics
   - computing
+redirect_from:
+  - /nobel-prize-mathematics
 ---
 <p>
 Dear Nobel Prize Committee Members,

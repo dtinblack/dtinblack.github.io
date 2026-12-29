@@ -9,6 +9,8 @@ tags:
 image: /assets/images/shipping-forecast.jpg
 image_artist: MashupZone
 image_source: https://www.youtube.com/watch?v=dBJM5yV7T-M
+redirect_from:
+  - /shipping-forecast
 ---
 The [Shipping Forecast](https://www.bbc.co.uk/programmes/b006qfvv) with its steady and clear voice takes our imagination out to a ship that is clinging onto a cold grey sea.
 

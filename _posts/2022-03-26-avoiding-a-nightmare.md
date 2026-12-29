@@ -9,6 +9,8 @@ tags:
 image: /assets/images/avoiding-a-nightmare.jpg
 image_artist: Wassily Kandinsky
 image_source: https://www.wassily-kandinsky.org/Yellow-Red-Blue.jsp
+redirect_from:
+  - /avoiding-a-nightmare
 ---
 When tradespeople carry out work on your house then it can go one of three ways: better than expected, neither good nor bad, or a nightmare. Hopefully the following tips will avoid the nightmare.
 

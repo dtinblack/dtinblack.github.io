@@ -8,6 +8,8 @@ tags:
   - business
   - computing
   - evidence
+redirect_from:
+  - /digital-business-lessons
 ---
 <p>
 A new digital business seems to hit the headlines everyday. The news report suggest that the entrepreneurs had a sudden flash of insight, and after a few coffee fuelled weeks of writing code, a product was launched and truck loads of money rolled in. Reality can be very different.

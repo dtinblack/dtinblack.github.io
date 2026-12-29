@@ -12,6 +12,8 @@ tags:
 image: /assets/images/dear-wildlife-trusts.jpg
 image_artist: Fine Art Prints
 image_source: https://www.amazon.co.uk/Fine-Art-Prints-Abstract-Expressionism/dp/B07N97HW96
+redirect_from:
+  - /dear-wildlife-trusts
 ---
 Dear Wildlife Trusts,
 

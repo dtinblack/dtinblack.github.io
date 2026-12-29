@@ -12,6 +12,8 @@ tags:
 image: /assets/images/AI-and-poetry.jpg
 image_artist: Corné Akkers
 image_source: https://www.saatchiart.com/en-de/art/Painting-Cubistic-Spring-at-Voorburg-05-05-16/80200/2967727/view
+redirect_from:
+  - /AI-and-poetry
 ---
 AI is taking over many aspects of our lives, including creating works of art. Can this be true? Let's go and knock on Alan Turing's door and ask him.
 

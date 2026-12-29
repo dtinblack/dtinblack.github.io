@@ -11,6 +11,8 @@ tags:
 image: /assets/images/saving-nature.jpg
 image_artist: Andrew Walaszek
 image_source: https://www.saatchiart.com/en-gb/art/Painting-Biodiversity-loss/966125/8546611/view
+redirect_from:
+  - /saving-nature-from-capitalisation
 ---
 There's growing concern that the decline in nature will have an adverse effect on the UK's financial system. But managing this risk is based on a flawed analysis.
 

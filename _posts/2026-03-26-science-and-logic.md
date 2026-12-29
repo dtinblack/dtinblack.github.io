@@ -12,6 +12,8 @@ tags:
 image: /assets/images/science-and-logic.jpg
 image_artist: Gerhard Richter
 image_source: https://uk.lumas.com/pictures/gerhard_richter/abstraktes_bild/
+redirect_from:
+  - /science-and-logic
 ---
 It is easy to look at the weather and conclude that climate change is happening. It seems to be getting either wetter or drier for longer periods of time. But drawing that conclusion would cause the philosopher [Aristotle](https://plato.stanford.edu/archives/fall2024/entries/fallacies/#:~:text=However%2C%20attributes%20that%20are%20accidents,%E2%80%9D%20(SR%205%20169b3)) to shake his head in disapproval.
 

@@ -10,6 +10,8 @@ tags:
 image: /assets/images/customer-loyalty.jpg
 image_artist: CONVERSATION AGENT
 image_source: https://www.conversationagent.com/2011/05/parity-brand-and-customer-programs.html
+redirect_from:
+  - /customer-loyalty
 ---
 Approaching the counter I unlocked my smart phone and pressed on the icon for the loyalty app. Then it all went wrong!
 

@@ -11,6 +11,8 @@ image: /assets/images/playing-with-numbers.jpg
 image_artist: Jerzy Grabowski
 image_source: https://www.retroavangarda.com/math-and-color-geometrical-abstract-art-of-jerzy-grabowski/
 mathjax: true
+redirect_from:
+  - /playing-with-numbers
 ---
 One day a teacher set a problem for the class that he thought would keep them busy for at least an hour. But a student solved the problem in about a minute. How he solved the problem is a reminder of how maths should be taught.
 

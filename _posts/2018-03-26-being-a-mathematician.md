@@ -11,6 +11,8 @@ tags:
 image: /assets/images/being-a-mathematician.jpg
 image_artist: Pinterest
 image_source: https://www.pinterest.co.uk/pin/2392606030746737/?lp=true
+redirect_from:
+  - /being-a-mathematician
 ---
 Holding my breath I knocked on the door. Waited. I knocked again. This time a softly spoken "yes" came back; I gripped the door handle and I went in.
 

@@ -9,6 +9,8 @@ tags:
 image: /assets/images/art-of-listening.jpg
 image_artist: Executive Secretary
 image_source: https://executivesecretary.com/the-art-of-listening/
+redirect_from:
+  - /skill-of-listening
 ---
 Every time I take our car in for its annual [MOT](https://en.wikipedia.org/wiki/MOT_test) I am always intrigued about what the retailer will try and sell me. But recently I misheard their latest sales pitch which created lots of frustration.
 

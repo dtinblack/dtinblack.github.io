@@ -12,6 +12,8 @@ tags:
 image: /assets/images/improvements-for-online-learning.jpg
 image_artist: Student Brands
 image_source: https://www.studentbrands.co.za/news/student-news/digitally-enhanced-learning-future-education-innovation-online-learning/attachment/online-learning/
+redirect_from:
+  - /improvements-for-online-learning
 ---
 Online learning is increasing the access to education and training.  However the quality of the courses is very mixed. I have gathered some of the problems that I have experienced and suggested some solutions.
 

@@ -10,6 +10,8 @@ tags:
 image: /assets/images/letter-to-john-bird.jpg
 image_artist: MoMA
 image_source: https://www.moma.org/calendar/exhibitions/3663
+redirect_from:
+  - /letter-to-john-bird
 ---
 Dear [Lord Bird](https://members.parliament.uk/member/4564/contact),
 

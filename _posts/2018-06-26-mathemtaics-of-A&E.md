@@ -12,6 +12,8 @@ image: /assets/images/mathematics-of-A&E.jpg
 image_artist: The Telegraph
 image_source: https://www.telegraph.co.uk/news/health/news/9871612/AandE-departments-so-short-staffed-four-in-10-doctors-are-locums-warns-report.html
 mathjax: true
+redirect_from:
+  - /mathemtaics-of-A&E
 ---
 The closest I have got to experiencing the demands on Accident and Emergency (A&E) is watching the TV series <a href="https://en.wikipedia.org/wiki/M*A*S*H_(TV_series))">MASH</a>, but recently I was right in the middle of it!
 

@@ -9,6 +9,8 @@ tags:
 image: /assets/images/co2-footprint-of-ev.jpg
 image_artist: The Verge
 image_source: https://www.theverge.com/2016/12/6/13852860/honda-teases-electric-concept-car-with-ai-powered-emotions
+redirect_from:
+  - /co2-footprint-of-ev
 ---
 As part of the UK Government's [green revolution](https://www.bbc.co.uk/news/science-environment-54981425) there will be a ban on the sale of [petrol and diesel cars  from 2030](https://www.bbc.co.uk/news/science-environment-54981425).  From then only cars for sale will be Electric Vehicles ( EV ). But given the Government's track record in combating the [climate crisis](https://www.un.org/en/un75/climate-crisis-race-we-can-win) - how effective will the policy be?
 

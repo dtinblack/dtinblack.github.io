@@ -11,6 +11,8 @@ tags:
 image: /assets/images/why-landfills.jpg
 image_artist: IMechE
 image_source: https://www.imeche.org/news/news-article/feature-taking-out-the-trash-how-engineers-could-tackle-the-landfill-problem
+redirect_from:
+  - /why-landfills
 ---
 In Lilly Cole's book [Who Cares Wins: Reason For Optimisim in Our Changing World](https://books.google.co.uk/books/about/Who_Cares_Wins.html?id=QTpfDwAAQBAJ&redir_esc=y) she recounts a story when Maria Carter was asked by her school to write about an environmental solution. She handed in something surprising which started me thinking about knives and landfills.
 

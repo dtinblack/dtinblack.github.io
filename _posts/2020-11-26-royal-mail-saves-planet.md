@@ -12,6 +12,8 @@ tags:
 image: /assets/images/royal-mail-saves-planet.jpg
 image_artist: Wired
 image_source: https://www.wired.com/story/electric-delivery-vans-tesla-stock-car-news/
+redirect_from:
+  - /royal-mail-saves-planet
 ---
 The search for the perfect egg to fry with bacon and tomatoes brought us to a local farm shop. What an egg! But there is a conflict with our environmental concerns.
 

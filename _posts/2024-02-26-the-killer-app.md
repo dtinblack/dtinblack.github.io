@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-killer-app.jpg
 image_artist: Dave Holt
 image_source: https://www.saatchiart.com/art/Painting-Beyond-Logic-and-Reason/1337455/7412653/view
+redirect_from:
+  - /the-killer-app
 ---
 Each day there seems to be the launch of a new product claiming that it will change our lives. If computer technology is involved then the sales pitch stretches reality to breaking point. Apple's latest product, [Vision Pro](https://www.apple.com/apple-vision-pro/) fits neatly into this category. But will it really change our lives?
 

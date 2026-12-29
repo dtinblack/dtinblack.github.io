@@ -13,6 +13,8 @@ image: /assets/images/ai-vs-horse-racing.jpg
 image_alt: "Testing AI against predicting horse race winners."
 image_artist: "Bernard Simunovic"
 image_source: https://www.saatchiart.com/en-gb/art/Painting-Rapid-symphony/428746/11131663/view
+redirect_from:
+  - /ai-vs-horse-racing
 ---
 
 The media is full of claims about the power of AI and the impact it will have on our lives, not just today but in the [future](https://www.theguardian.com/technology/2026/sep/09/ai-superintelligence-risks-warnings-scientists-politicians).

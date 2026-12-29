@@ -12,6 +12,8 @@ tags:
 image: /assets/images/market-values-soil-health.jpg
 image_artist: https://www.canvasbutik.com/gallery/abstract-oil-painting-soil.html
 image_source: CANVASBUTIK
+redirect_from:
+  - /market-values-soil-health
 ---
 When money enters a discussion it quickly focuses peoples attention. Can a price be put on soil health?
 

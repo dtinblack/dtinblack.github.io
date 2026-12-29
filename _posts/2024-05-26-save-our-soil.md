@@ -12,6 +12,8 @@ tags:
 image: /assets/images/save-our-soils.jpg
 image_artist: Frank Ramspott
 image_source: https://fineartamerica.com/featured/group-of-earthworms-soil-drawing-frank-ramspott.html
+redirect_from:
+  - /save-our-soil
 ---
 Digging below the entertainment of [Clarkson's Farm](https://en.wikipedia.org/wiki/Clarkson%27s_Farm) successful third series, a fundamental problem can be found that will affect us all. But will we have enough time to find a solution?
 

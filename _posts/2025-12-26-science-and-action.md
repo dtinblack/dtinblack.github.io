@@ -12,6 +12,8 @@ tags:
 image: /assets/images/science-and-action.jpg
 image_artist: Duwamish River Community Hub
 image_source: https://smea.uw.edu/currents/the-power-of-visualizing-environmental-science-through-art/
+redirect_from:
+  - /science-and-action
 ---
 In an interview with broadcaster and environmental campaigner [Chris Packham](https://en.wikipedia.org/wiki/Chris_Packham), many themes emerged about the lack of progress in combating climate change and biodiversity loss. One stood out; most MPs ignore science. How can environmental campaigners change the situation?
 

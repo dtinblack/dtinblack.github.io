@@ -7,6 +7,8 @@ categories:
 tags:
   - health
   - engineering
+redirect_from:
+  - /medical-device-difference
 ---
 John Lennon famously said, “Life is what happens while you are busy making other plans”. And so
 it did. I had planned a week of developing ideas, gathering data for a project, business

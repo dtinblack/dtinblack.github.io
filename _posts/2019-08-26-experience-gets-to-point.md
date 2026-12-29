@@ -9,6 +9,8 @@ tags:
 image: /assets/images/experience-gets-to-point.jpg
 image_artist: Comedy Central
 image_source: https://www.youtube.com/watch?v=gjGL6YY6oMs
+redirect_from:
+  - /experience-gets-to-point
 ---
 When researching for a post I sometimes come across an item where a point is made in a clear and precise way that is much better than anything I can pen. This is what happened recently when I was gathering material on a topic about education.
 

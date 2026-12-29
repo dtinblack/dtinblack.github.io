@@ -12,6 +12,8 @@ tags:
 image: /assets/images/where-is-farmings-voice.jpg
 image_artist: one2create
 image_source: https://www.one2create.co.uk/blog/advanced-social-media-24th-november-2020-time-0930-1230/
+redirect_from:
+  - /where-is-farmings-voice
 ---
 Farming's voice is struggling to find a clear message about the problems it is facing. Their voice is lost in a noisy media and is not attracting any serious public attention. The greatest challenge for farming over the next few decades will be to get their voice heard.
 

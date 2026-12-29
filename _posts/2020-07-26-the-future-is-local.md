@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-future-is-local.jpg
 image_artist: AGRITECTURE
 image_source: https://www.agritecture.com/blog/2019/1/9/new-wave-of-agtech-startups-are-putting-robots-in-the-fields
+redirect_from:
+  - /the-future-is-local
 ---
 Walking around a field of potatoes a thought came to mind: after picking the potatoes they will probably travel tens if not hundreds of miles to be cleaned and graded before returning to my local shop where I can by them - why can they not go straight to the shop?
 

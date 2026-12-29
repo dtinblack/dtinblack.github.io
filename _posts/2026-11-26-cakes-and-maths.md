@@ -11,6 +11,8 @@ image: /assets/images/cakes-and-maths.jpg
 image_alt: "Explaining a mathematical theorem through baking."
 image_artist: "Aliaksandra Tsesarskaya"
 image_source: https://www.saatchiart.com/en-gb/print/Painting-Cupcake-s-colorful-dessert/1635258/10672159/
+redirect_from:
+  - /cakes-and-maths
 ---
 Sometimes an important mathematical insight can pop up where you least expect it. One such example is in baking.
 

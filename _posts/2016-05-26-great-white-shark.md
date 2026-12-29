@@ -8,6 +8,8 @@ tags:
   - business
   - sustainability
   - wildlife
+redirect_from:
+  - /great-white-shark
 ---
 <p>
 Sustainability seems to be everywhere: from fish to farming and everything in between. But what does it mean to be a 'sustainable' business ?

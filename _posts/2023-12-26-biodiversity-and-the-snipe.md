@@ -12,6 +12,8 @@ tags:
 image: /assets/images/biodiversity-and-the-snipe.jpg
 image_artist: PictureS
 image_source: https://liamrainsford.com/2012/04/12/wetlands-oil-painting/
+redirect_from:
+  - /biodiversity-and-the-snipe
 ---
 There is a lot of talk about biodiversity: politicians use the word to attract a few more votes, businesses use it to tick some boxes, farmers squeeze some small strips of land for to improve the wildlife, and celebrities wear it as a green badge.  But are there any real signs of a recovery in biodiversity?
 

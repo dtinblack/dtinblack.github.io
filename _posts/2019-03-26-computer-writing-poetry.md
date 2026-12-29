@@ -12,6 +12,8 @@ tags:
 image: /assets/images/computer-writing-poetry.jpg
 image_artist: WIRED
 image_source: https://www.youtube.com/watch?v=BqgT_Nu0QnY
+redirect_from:
+  - /computer-writing-poetry
 ---
 Can a computer be creative? This question has been asked since the invention of the machine and each breakthrough in the technology increases the speculation. But can a computer match, or even succeed, the creativity of a human?
 

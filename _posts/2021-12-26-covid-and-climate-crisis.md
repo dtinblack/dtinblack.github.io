@@ -9,6 +9,8 @@ tags:
 image: /assets/images/covid-and-climate-crisis.jpg
 image_artist: Columbia Public Policy Review
 image_source: https://www.columbiapublicpolicyreview.org/2020/05/covid-19-and-climate-change-understanding-the-pandemic-to-carry-out-climate-action/
+redirect_from:
+  - /covid-and-climate-crisis
 ---
 The quick response of governments around the the world to the Covid pandemic is generating arguments that their response to the Climate Crisis should be the same. But how strong are the arguments?
 

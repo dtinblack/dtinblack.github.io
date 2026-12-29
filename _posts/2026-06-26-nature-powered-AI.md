@@ -12,6 +12,8 @@ tags:
 image: /assets/images/nature-powered-AI.jpg
 image_artist: Andrew Walaszek
 image_source: https://www.saatchiart.com/en-de/art/Painting-Biodiversity-loss/966125/8546611/view
+redirect_from:
+  - /nature-powered-AI
 ---
 Many species reintroductions in the UK, including the Red Kite, Eurasian Beaver, and White-tailed Eagle, have shown promising signs of restoring biodiversity and rebuilding damaged ecosystems. Yet nature is a complex network of interactions, and even successful reintroductions can produce unexpected effects on other species. Conservation decisions are often based on limited data and observations made after changes have already occurred. What is needed is a new approach.
 

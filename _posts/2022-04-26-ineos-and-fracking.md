@@ -12,6 +12,8 @@ tags:
 image: /assets/images/ineos-and-fracking.jpg
 image_artist: Artsy
 image_source: https://www.artsy.net/artwork/sybil-andrews-sledgehammers-7
+redirect_from:
+  - /ineos-and-fracking
 ---
 With energy prices on a steep [upward curve](https://www.theecoexperts.co.uk/blog/reasons-for-uk-gas-price-increase) fracking for gas has re-entered the energy debate. [Ineos](https://www.ineos.com/about/), a global petrochemicals manufacturer, has written to the [UK government](https://www.theguardian.com/environment/2022/apr/11/ineos-wants-to-drill-uk-fracking-test-site-in-attempt-to-show-it-is-safe-jim-ratcliffe) arguing that it should be allowed to restart fracking. But how strong is their argument?
 

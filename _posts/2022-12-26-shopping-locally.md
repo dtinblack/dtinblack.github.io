@@ -10,6 +10,8 @@ tags:
 image: /assets/images/shopping-locally.jpg
 image_artist: Henri Matisse
 image_source: https://www.tate.org.uk/art/artworks/matisse-the-snail-t00540
+redirect_from:
+  - /shopping-locally
 ---
 It is that time of the year when Christmas presents need to be bought. But the decision as to whether to buy online or from our local shops was a dilemma.
 

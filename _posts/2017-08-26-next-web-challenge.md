@@ -7,6 +7,8 @@ categories:
 tags:
   - computing
   - learning
+redirect_from:
+  - /next-web-challenge
 ---
 <p>
 I use the web as a source for learning - see

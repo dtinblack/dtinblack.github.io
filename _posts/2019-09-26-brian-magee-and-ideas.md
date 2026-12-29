@@ -11,6 +11,8 @@ tags:
 image: /assets/images/brian-macgee-and-ideas.jpg
 image_artist: BBC
 image_source: https://www.youtube.com/watch?v=L6gocvGMWDs
+redirect_from:
+  - /brian-magee-and-ideas
 ---
 I recently read about the death of [Brain Magee](https://en.wikipedia.org/wiki/Bryan_Magee) the TV presenter, philosopher, broadcaster, politician and author best known for bringing philosophy to a popular audience. I never met him but I wrote to him and he replied.
 

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/biodiversity-in-crisis.jpg
 image_artist: Interdisciplinary Centre for Conservation Science
 image_source: https://www.iccs.org.uk/content/current-activities
+redirect_from:
+  - /biodiversity-in-crisis
 ---
 An incident happened over forty years ago that is still fresh in my mind and is a reminder of the impact that we have on our environment.
 

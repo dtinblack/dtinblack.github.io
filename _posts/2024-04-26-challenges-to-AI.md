@@ -12,6 +12,8 @@ tags:
 image: /assets/images/challenges-to-AI.jpg
 image_artist: deepai.org
 image_source: https://deepai.org/machine-learning-model/cubist-art-generator
+redirect_from:
+  - /challenges-to-AI
 ---
 The technology of the moment is Artificial Intelligence ( AI ). News of its development is everywhere. The gathering opinion is that we are going to be made redundant or even worse, humanity will be eliminated. But there are certain areas in our lives that it will never replace.
 

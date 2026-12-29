@@ -11,6 +11,8 @@ tags:
 image: /assets/images/AI-and-biodiversity.jpg         
 image_artist: Easy-Peasy.AI
 image_source: https://easy-peasy.ai/ai-image-generator/images/geometric-art-abstract-shapes-colors-minimalistic
+redirect_from:
+  - /AI-and-Biodiversity
 ---
 Reversing the decline in biodiversity is a very complex problem. Most attempts are either struggling to improve the situation or have failed. Part of the problem comes from trying to piece together all of the issues that surround biodiversity such as [legislation](https://www.reddit.com/r/NoStupidQuestions/comments/oeybae/why_is_law_so_complicated_that_lawyers_are/?rdt=61732), government policy, and economics in a way that any actions can have an impact. AI is the latest tool that can cut through this complexity so that actions can be targeted.
 

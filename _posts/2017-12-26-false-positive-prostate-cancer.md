@@ -11,6 +11,8 @@ tags:
 image: /assets/images/false-positive-cancer-test.jpg
 image_artist: Harvard Health Publishing
 image_source: https://www.health.harvard.edu/blog/blood-test-results-not-quite-normal-201606029718
+redirect_from:
+  - /false-positive-prostate-cancer
 ---
 <p>
 Medical terminology is full of complicated terms. Words

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/lessons-and-future-of-blog.jpg
 image_artist: Anca Szilagyi
 image_source: https://blog.pshares.org/writing-with-abstract-art/
+redirect_from:
+  - /lessons-and-future-of-blog
 ---
 After writing this blog for over five years I felt that it was a good time to look back and gather a few lessons for its future direction.
 

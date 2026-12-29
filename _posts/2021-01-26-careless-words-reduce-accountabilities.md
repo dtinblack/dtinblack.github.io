@@ -12,6 +12,8 @@ tags:
 image: /assets/images/careless-words-reduce-accountability.jpg
 image_artist: The New York Times
 image_source: https://www.nytimes.com/2019/05/08/climate/nyt-climate-newsletter.html
+redirect_from:
+  - /careless-words-reduce-accountabilities
 ---
 In a previous [post](https://dtinblack.github.io/nature%20&%20environment/2020/12/26/biodiversity-in-crisis.html) I made the mistake that I suspect many bloggers make which is not being clear about what I was discussing. Rereading the post I realised that I was using a key word - biodiversity - in a way that was clouding the main point I was making.
 

@@ -10,6 +10,8 @@ tags:
 image: /assets/images/future-of-politics.jpg
 image_artist: Popular Mechanics
 image_source: https://www.popularmechanics.com/science/a34313223/scientists-closer-to-nuclear-clock/
+redirect_from:
+  - /future-of-politics
 ---
 The rise in [global temperature](https://www.nytimes.com/2019/02/28/learning/teach-about-climate-change-with-these-24-new-york-times-graphs.html) started in the early 1970's and has now reached a point where it has created a crisis in the climate. One of the contributing factors to this temperature increase has been political short-termism. Can political short-termism ever be overcome in time to save the planet?
 

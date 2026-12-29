@@ -12,6 +12,8 @@ tags:
 image: /assets/images/the-future-of-humans.jpg
 image_artist: Richard Shaw
 image_source: https://www.saatchiart.com/en-de/art/Sculpture-Ancient-Machine/1326221/12630227/view
+redirect_from:
+  - /the-future-of-humans
 ---
 It struck me recently, while our plumber fixed a leaking toilet, that neither AI nor a robot could simply replace him. I started thinking about the skilled people we rely on every day: electricians, metalworkers, car mechanics, builders and many others.
 

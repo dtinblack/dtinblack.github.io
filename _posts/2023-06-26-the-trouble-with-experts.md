@@ -10,6 +10,8 @@ tags:
 image: /assets/images/the-trouble-with-experts.jpg
 image_artist: Koola Adams
 image_source: https://www.saatchiart.com/print/Painting-Perpendicular-Curve/764852/7985221/view
+redirect_from:
+  - /the-trouble-with-experts
 ---
 Waking up to some expert on the radio analysing the state of the economy is never a good start to the day. They are mostly negative and don't tell me what I already could have guessed. During a recent discussion, I was reminded of a government minister's comment about experts.  
 

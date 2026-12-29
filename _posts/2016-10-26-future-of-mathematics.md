@@ -12,6 +12,8 @@ image: /assets/images/future-of-mathematics.jpg
 image_artist: Dave Bailey
 image_source: https://medium.dave-bailey.com/the-silent-cause-of-bad-business-decisions-b95d977b5ca7
 mathjax: true  
+redirect_from:
+  - /future-of-mathematics
 ---
 Mathematics creates a dilemma: most people agree that it is an important skill to have for everyday living as well as the economic future of the country, but it is socially acceptable to be ["absoulutely useless at maths"](https://www.huffingtonpost.co.uk/steve-mckevitt/maths-uk-education_b_3856365.html)?  
 

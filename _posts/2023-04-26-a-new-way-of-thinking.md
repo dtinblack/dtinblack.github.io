@@ -12,6 +12,8 @@ tags:
 image: /assets/images/a-new-way-of-thinking.jpg
 image_artist: MutualArt
 image_source: https://www.mutualart.com/Artwork/Untitled--Abstract-Geometric-Composition/03AD92D610E464D5
+redirect_from:
+  - /a-new-way-of-thinking
 ---
 In a recent [Big Issue](https://www.bigissue.com/opinion/in-the-face-of-this-emergency-revolutionary-thinking-is-required/) article,  Sir John Bird argued for a new way of thinking about the many problems that the UK is facing. But what would a new way of thinking look like?
 

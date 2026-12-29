@@ -8,6 +8,8 @@ tags:
   - mathematics
   - health
   - risk
+redirect_from:
+  - /living-with-probabilities
 ---
 <p>
 Probabilities crop up in the news, documentaries and blogs everyday.  They cover a wide range of activities:  will it rain today?, what are chances of becoming ill ?, or to place a bet or not?  They seem to cover most aspects of life.  But what is a probability?

@@ -11,6 +11,8 @@ tags:
 image: /assets/images/wittgenstein-in-books.jpg
 image_artist:
 image_source:
+redirect_from:
+  - /wittgenstein-in-books
 ---
 <p>
 There is a danger when recommending books on a subject: too difficult and the reader will not get

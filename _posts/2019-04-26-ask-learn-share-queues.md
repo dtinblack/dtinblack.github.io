@@ -12,6 +12,8 @@ tags:
 image: /assets/images/ask-learn-share-queues.jpg
 image_artist: MailOnline
 image_source: https://www.dailymail.co.uk/health/article-3261078/Are-30-fees-GP-way-cut-queues-couldn-t-controversial-patients-forced-beg-appointments-time-think-unthinkable.html
+redirect_from:
+  - /ask-learn-share-queues
 ---
 Queues are an integral part of a hospital: getting into a car park, waiting to see the clinician, collecting medication at the hospital pharmacy, making appointments, and finally getting out of the hospital car park. But my recent experience of attending a hospital started me wondering if there was a better way.
 

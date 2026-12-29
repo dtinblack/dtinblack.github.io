@@ -11,6 +11,8 @@ tags:
 image: /assets/images/armchair-campaigning.jpg
 image_artist: Wassily Kandinsky
 image_source: https://www.arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
+redirect_from:
+  - /armchair-campaigning
 ---
 Recently an email dropped into my inbox from The Big Issue. It was asking for my support for their [Big Futures Campaign](https://www.bigissue.com/campaigns/big-futures/) which required me to send a preprepared  email to my local MP. No problem - click and off it went. What happened next gave some important lessons about campaigning by email.
 

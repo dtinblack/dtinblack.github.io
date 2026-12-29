@@ -12,6 +12,8 @@ tags:
 image: /assets/images/Mrs-T-and-the-environment.jpg
 image_artist: NASA Explorer 1
 image_source: https://explorer1.jpl.nasa.gov/galleries/earth-from-space/#gallery-15
+redirect_from:
+  - /Mrs-T-and-the-environment
 ---
 Over 35 years ago a British Prime Minster took to the podium at a prestigious United Nations General Assembly meeting and delivered a warning about the oncoming global crisis. Was anybody listening?
 

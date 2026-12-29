@@ -12,6 +12,8 @@ tags:
 image: /assets/imageswittgenstein-teaches-maths.jpg
 image_artist: Maths Australia
 image_source: https://mathsaustralia.com.au/teach-maths-through-art/
+redirect_from:
+  - /wittgenstein-teaches-maths
 ---
 Teaching maths is a subject that is often put in the 'difficult but necessary box'. Over the last fifty years, UK governments have left a trail of initiatives, ranging from ["New Maths"](https://en.wikipedia.org/wiki/New_Math) to ["Maths to 18"](https://commonslibrary.parliament.uk/research-briefings/cbp-9780/), with little or no improvement in maths skills. What if the philosopher [Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein) designed a new maths curriculum?
 

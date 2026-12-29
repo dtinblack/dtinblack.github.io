@@ -11,6 +11,8 @@ tags:
 image: /assets/images/moral-distance.jpg
 image_artist: SightCall
 image_source: https://www.sightcall.com/how-to-deal-with-angry-customers/
+redirect_from:
+  - /moral-distance
 ---
 We live in a service economy but my experience is that the "service" part is sadly missing. Why is that ? Could it be that the 'moral distance' is far too long ?
 

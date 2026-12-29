@@ -11,6 +11,8 @@ tags:
 image: /assets/images/the-case-for-reading.jpg
 image_artist: Sophie Dumont
 image_source: https://www.saatchiart.com/en-de/art/Painting-the-archives/63092/9141721/view
+redirect_from:
+  - /the-case-for-reading
 ---
 The best summary of the benefits from reading is in a book about managing a football team. Reading the list of benefits, a question sprung to mind - can reading books improve [mental health](https://commonslibrary.parliament.uk/research-briefings/sn06988/)?
 

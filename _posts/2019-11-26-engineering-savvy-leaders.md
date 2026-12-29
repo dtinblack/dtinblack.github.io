@@ -12,6 +12,8 @@ tags:
 image: /assets/images/engineering-savvy-leaders.jpg
 image_artist: The University of Adelaide
 image_source: https://www.adelaide.edu.au/industry-government/news/list/2019/08/02/how-do-we-meet-our-climate-change-targets
+redirect_from:
+  - /engineering-savvy-leaders
 ---
 Many years ago in an engineering lecture, one of my fellow students put his hand up and asked the lecturer a cheeky "What is the point of this degree?" The answer has stayed with me ever since and with [climate change](https://en.wikipedia.org/wiki/Climate_crisis) starting to grip [political discussion](https://en.wikipedia.org/wiki/Climate_crisis) his reply has become more relevant.
 

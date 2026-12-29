@@ -12,6 +12,8 @@ tags:
 image: /assets/images/farming-on-a-beer-mat.jpg
 image_artist: WIRED
 image_source: https://www.wired.com/story/abandoned-farms-are-a-hidden-resource-for-restoring-biodiversity/
+redirect_from:
+  - /farming-on-a-beer-mat
 ---
 Rather than writing another post about farming I decided to set myself a challenge. Could I write a strategy for faming that would fit onto a beer mat?
 

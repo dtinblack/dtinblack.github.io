@@ -11,6 +11,8 @@ tags:
 image: /assets/images/football-and-climate-change.jpg
 image_artist: Truong Trinh
 image_source: https://www.facebook.com/photo/?fbid=25681580528154486&set=gm.3685737735025706&idorvanity=2718187445114078
+redirect_from:
+  - /football-and-climate-change
 ---
 What is the connection between climate change and football? Apart from the fans standing in the driving rain and supporting their team, there is very little. But dig a bit deeper and you will find an interesting comparison.
 

@@ -11,6 +11,8 @@ tags:
 image: /assets/images/the-benefit-from-risk.jpg
 image_artist: Hidden Art
 image_source: https://www.r4i-it.com/risks-and-benefits/
+redirect_from:
+  - /the-benefits-of-risk
 ---
 The subject of risk has hit the media in connection with the side effects of the [Oxford-AstraZenica](https://www.gov.uk/government/publications/regulatory-approval-of-covid-19-vaccine-astrazeneca) vaccine. But the benefits of the vaccine are being drowned out by the general chatter about the risk of [blood clots](https://www.bmj.com/content/372/bmj.n774). Risk makes good headlines but are we missing out when the benefits are not included in the discussion?
 

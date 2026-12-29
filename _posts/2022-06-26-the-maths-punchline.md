@@ -10,6 +10,8 @@ tags:
 image: /assets/images/the-maths-punchline.jpg
 image_artist: Yuni Lee
 image_source: https://www.artsy.net/artwork/yuni-lee-probability-current
+redirect_from:
+  - /the-maths-punchline
 ---
 Maths is the last thing you would expect to find in the middle of a popular TV programme. But during an episode of a BBC show there it was hiding behind the jokes.
 

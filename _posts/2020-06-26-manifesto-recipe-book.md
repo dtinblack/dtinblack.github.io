@@ -12,6 +12,8 @@ tags:
 image: /assets/images/manifesto-recipe-book.jpg
 image_artist: CNN Health
 image_source: https://edition.cnn.com/2016/05/05/health/healthy-vegetable-cooking/index.html
+redirect_from:
+  - /manifesto-recipe-book
 ---
 Every second of the day millions of people around the world are preparing and cooking food. It is an activity that has been going on since the beginning of time. But if we are going to win the battle against [climate change](https://www.bbc.co.uk/news/science-environment-24021772) then what we eat and how we prepare it will have to change. Could a book about cooking ignite that change?
 

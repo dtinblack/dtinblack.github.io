@@ -12,6 +12,8 @@ tags:
 image: /assets/images/back-of-the-envelope.jpg
 image_artist: Wassily Kandinsky
 image_source: https://arthistoryproject.com/artists/wassily-kandinsky/on-white-ii/
+redirect_from:
+  - /back-of-the-envelope
 ---
 [Back-of-the-envelop](https://www.merriam-webster.com/dictionary/back-of-the-envelope) calculations can be a springboard for interesting questions about a topic. It can be used to dissect government announcements or the opinions of experts. A calculation on one of the critical elements of life - food - unearthed a lack of government action.
 

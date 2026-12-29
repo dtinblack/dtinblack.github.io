@@ -12,6 +12,8 @@ tags:
 image: /assets/images/fly-fishing-on-prescription.jpg
 image_artist: BLUE RIDGE OUTDOORS MAGAZINE
 image_source: https://www.blueridgeoutdoors.com/fly-fishing/fly-females-meet-six-women-revolutionizing-the-sport/
+redirect_from:
+  - /fly-fishing-on-prescription
 ---
 A TV fishing series has opened up a conversation about men's health. But is it all talk?
 

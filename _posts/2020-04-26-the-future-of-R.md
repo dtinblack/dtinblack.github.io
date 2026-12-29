@@ -11,6 +11,8 @@ image: /assets/images/R-nought.jpg
 image_artist: THE CONVERSATION
 image_source: https://theconversation.com/how-to-flatten-the-curve-of-coronavirus-a-mathematician-explains-133514
 mathjax: true
+redirect_from:
+  - /the-future-of-R
 ---
 A simple equation has changed the way that we live. It is having a greater impact than any of the ground breaking theories from science. The reproduction number $$R$$ is being used to change our behaviours to reduce the spread of the [Covid-19](https://www.ecdc.europa.eu/en/covid-19-pandemic) virus and will leave its mark on us well into the future.
 

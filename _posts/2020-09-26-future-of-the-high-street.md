@@ -11,6 +11,8 @@ tags:
 image: /assets/images/future-of-the-high-street.jpg
 image_artist: Weston Williamson + Partners
 image_source: https://www.westonwilliamson.com/projects/letchworth-garden-city
+redirect_from:
+  - /future-of-the-high-street
 ---
 Walk around any high street in the UK and you'll be struck by two things: they all look the same and the increasing number of empty shops. It is clear that government studies and pronouncements from retail experts hasn't worked. It is time for local communities to take back their high streets.
 

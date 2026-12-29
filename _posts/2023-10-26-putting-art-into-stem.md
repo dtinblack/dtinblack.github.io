@@ -12,6 +12,8 @@ tags:
 image: /assets/images/putting-art-into-stem.jpg
 image_artist: ABC News
 image_source: https://www.abc.net.au/news/2017-12-12/what-to-do-with-all-your-childrens-drawings-school-creations-art/9246908?utm_campaign=newsweb-article-new-share-null&utm_content=link&utm_medium=content_shared&utm_source=abc_news_web
+redirect_from:
+  - /putting-art-into-stem
 ---
 Art is the poor relation of education. When [budgets](https://www.bbc.co.uk/news/entertainment-arts-57006961) need to be cut it is always the first to suffer, in particular when it is up against ([STEM](https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics)). This is short sighted. Without skills and experience in art then society suffers on a multitude of levels.
 

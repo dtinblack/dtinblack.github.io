@@ -13,6 +13,8 @@ image: /assets/images/solving-problems-like-turing.jpg
 image_alt: "ChatGPT interpretation"
 image_artist: "ChatGPT"
 image_source: "https://chatgpt.com/"
+redirect_from:
+  - /solving-problems-like-turing
 ---
 In May 1926, a thirteen-year-old boy set off from Southampton on his bicycle, heading towards the rolling hills of Dorset and his new school. The General Strike had disrupted transport, so he cycled the more than sixty miles to Sherborne School. His name was Alan Turing, and his mathematical ideas would help shape the world we live in today.
 

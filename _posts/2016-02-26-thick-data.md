@@ -11,6 +11,8 @@ tags:
 image: /assets/images/thick-data.jpg
 image_artist: Thabata Romanowski
 image_source: https://nightingaledvs.com/data-art-self-portrait/
+redirect_from:
+  - /thick-data
 ---
 <a href="https://en.wikipedia.org/wiki/Big_data" >Big Data </a> is the big news. Many businesses, universities and other organisations are investing large amounts of money into developing technology that exploits the many pieces of data that
 we generate from our lives. In amongst the marketing frenzy for Big Data I came across  

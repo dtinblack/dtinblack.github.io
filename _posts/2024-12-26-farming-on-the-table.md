@@ -12,6 +12,8 @@ tags:
 image: /assets/images/farming-on-the-table.jpg
 image_artist: Andrew Farmer ROI
 image_source: https://buyart.mallgalleries.org.uk/roi-2024/115-summers-end/
+redirect_from:
+  - /farming-on-the-table
 ---
 Farming gets a mixed press. On one hand they play a critical role in the UK's food security and then on the other, they are seen as major contributors to climate change and destroyers of biodiversity. In between, it has a chocolate box image of lambs skipping over green rolling hills. Whatever your view farming is fundamental to all our lives and therefore we need a mature discussion about its future.
 

@@ -7,6 +7,8 @@ categories:
 tags:
   - health
   - science
+redirect_from:
+  - /discovery-to-medication
 ---
 <p>Headlines regularly announce the latest scientific breakthroughs which promise radical improvements in the fight against illness.</p>
 

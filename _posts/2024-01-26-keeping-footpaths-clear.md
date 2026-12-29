@@ -12,6 +12,8 @@ tags:
 image: /assets/images/keeping-footpaths-clear.jpg
 image_artist: Sandra Haney
 image_source: https://www.saatchiart.com/art/Painting-Footpath/424842/8660243/view
+redirect_from:
+  - /keeping-footpaths-clear
 ---
 Hacking through over grown footpaths while searching for signs of a route across the countryside can feel like being in the film [Raiders of the Lost Ark](https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark). Do we need a new approach to making the countryside more accessible?
 

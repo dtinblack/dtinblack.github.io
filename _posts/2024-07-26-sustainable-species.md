@@ -12,6 +12,8 @@ tags:
 image: /assets/images/sustainable-species.jpg
 image_artist: VINTERIOR
 image_source: https://www.vinterior.co/art/wall-art/paintings/abstract-fish-painting-2000s-contemporary-sku31666050?utm_productid=1543473
+redirect_from:
+  - /sustainable-species
 ---
 Although I claim to be a fly fisherman I probably spend more time trying to locate a trout rather than hooking it. From years of studying the life of a trout, what I've learned can be applied to any other species that is facing extinction.
 

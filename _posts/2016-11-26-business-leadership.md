@@ -8,6 +8,8 @@ tags:
   - leadership
   - business
   - reading
+redirect_from:
+  - /business-leadership
 ---
 Lack of leadership is the cry that goes up when a business starts to struggle or fails. It
 is cited as the single cause that has led to its downfall ( similar cries can

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/making-poverty-history.jpg
 image_artist: Chioma Ebinama
 image_source: https://salon94.com/artists/chioma-ebinama/
+redirect_from:
+  - /making-poverty-history
 ---
 Will poverty ever be made history? [Lord Bird](https://www.bigissue.com/opinion/john-birds-all-party-parliamentary-group-is-coming-together-to-make-poverty-history/) hopes so and in an attempt to eradicate poverty he has created an all party group in Westminster to tackle the problem. However, the group must ask some searching questions about previous government policies so that the same mistakes will not be repeated.
 

@@ -12,6 +12,8 @@ tags:
 image: /assets/images/on-first-reading-wittgenstein.jpg
 image_artist: Delaware County Library
 image_source: https://www.delcolibraries.org/book-clubs-bag
+redirect_from:
+  - /on-first-reading-wittgenstein
 ---
 Over the years, a handful of books have pointed my curiosity in new directions. But there is one book that is still opening up new areas to explore.
 

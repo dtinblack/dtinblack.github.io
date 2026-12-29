@@ -12,6 +12,8 @@ tags:
 image: /assets/images/after-the-great-pause.jpg
 image_artist: Make it British
 image_source: https://makeitbritish.co.uk/opinion/manufacture-your-product-in-the-uk/
+redirect_from:
+  - /after-the-great-pause
 ---
 During [lockdown](https://en.wikipedia.org/wiki/Lockdown) our kitchen was at full steam, flour availability permitting, producing cakes, chocolate biscuits and bread. But we ran into a problem.  A cupboard door wouldn't close properly because a spring had broken. The search to find a replacement part discovered weaknesses in UK manufacturing but also created thoughts about its future after the [Great Pause](https://www.opendemocracy.net/en/oureconomy/great-pause/).
 
