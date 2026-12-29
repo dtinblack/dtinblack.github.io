@@ -31,3 +31,6 @@ gem "base64"
 gem "bigdecimal"
 gem "webrick"
 gem "jekyll-sitemap"
+gem "jekyll-redirect-from"
+gem "github-pages"   # added omn teh suggestions of ChatGPT
+# gem "untaint"        # overcoming an error from adding - github-pages
